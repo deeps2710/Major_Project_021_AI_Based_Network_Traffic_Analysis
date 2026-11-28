@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-28",
+  "checks": {
+    "python_syntax": "6 source/utility files parsed",
+    "portable_paths": "Passed configured and explicit relative path resolution from another working directory",
+    "legacy_preprocessing_preserved": "AST matches after raw-path lookup and missing-data diagnostic",
+    "legacy_training_preserved": "AST matches except final output-location messages; training not executed",
+    "preserved_artifacts": "7 moved/archived originals byte-identical; all 13 originals accounted for",
+    "historical_metrics": "Confusion-matrix count, accuracy, F1 and 70-feature schema consistent",
+    "git_ignore": "Nested data, secrets, environments, new models and logs excluded; preserved evidence visible",
+    "active_scope": "No excluded algorithms, obsolete UI imports or machine-specific absolute paths in active Python",
+    "missing_dataset_diagnostic": "Empty raw folder returns exit 1 and actionable configuration message",
+    "git_diff_check": "Passed",
+    "requirements_lock": "All 46 installed distribution versions match requirements-lock.txt; all seven direct requirements match",
+    "documentation_links": "All local Markdown links in active documentation resolve",
+    "pip_check": "No broken requirements found",
+    "dependency_imports": "BLOCKED: Windows Application Control rejects native pandas and XGBoost libraries; see environment.json",
+    "historical_model_loading": "Not verified because native dependencies are blocked; binary hash and embedded sklearn version inspected"
+  },
+  "training_performed": false,
+  "dashboard_implemented": false,
+  "remote_pushed": false,
+  "environment_ready": false,
+  "repository_cleanup_verified": true
+}

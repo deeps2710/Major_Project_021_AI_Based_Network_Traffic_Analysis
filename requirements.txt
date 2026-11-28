@@ -1,7 +1,11 @@
-
-pandas
-numpy
-scikit-learn
-joblib
-streamlit
-plotly
+# Installed on Windows x64 / Python 3.12.10. Full resolution: requirements-lock.txt.
+# Native import blocker: see results/dataset/environment.json.
+numpy==2.4.6
+pandas==3.1.0
+scikit-learn==1.9.1
+xgboost==3.4.1
+matplotlib==3.11.2
+streamlit==1.66.1
+joblib==1.6.0
+# Planned CPU Autoencoder: sklearn.neural_network.MLPRegressor (X -> X).
+# No additional deep-learning framework is required.

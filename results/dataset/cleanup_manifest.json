@@ -1,0 +1,182 @@
+{
+  "date": "2026-11-28",
+  "base_commit": "bad77971d75ec770412a40e8b4c01cbe678e321c",
+  "original_file_count": 13,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 330,
+      "sha256": "9b6a6cbbbf8e23552a13109141432545ed6a8ad1fa7c3bc80d6893f4cbd22245",
+      "action": "modified",
+      "destinations": [
+        {
+          "path": ".gitignore",
+          "bytes": 1026,
+          "sha256": "b2a8f3b249e12bb1ce0994ae0738201f325814e622d9534ad1e8ae857e72995a"
+        }
+      ]
+    },
+    {
+      "path": "AI-Based_Network_Traffic_Analysis_phase-1_Major_Project_Report.pdf",
+      "bytes": 5158145,
+      "sha256": "29970c1bc932efb6cdcb5dac5f0eca983a104e478df18fbc9d2f60d31318d913",
+      "action": "moved",
+      "destinations": [
+        {
+          "path": "report_assets/archive/AI-Based_Network_Traffic_Analysis_phase-1_Major_Project_Report.pdf",
+          "bytes": 5158145,
+          "sha256": "29970c1bc932efb6cdcb5dac5f0eca983a104e478df18fbc9d2f60d31318d913"
+        }
+      ],
+      "byte_identical": true
+    },
+    {
+      "path": "Major Project Phase-1 Report.mp4",
+      "bytes": 4285191,
+      "sha256": "310af9a0a4cfee08514338cd67e560da3ae060733d9193abf9a2a6c0eb63a0f5",
+      "action": "moved",
+      "destinations": [
+        {
+          "path": "report_assets/archive/Major Project Phase-1 Report.mp4",
+          "bytes": 4285191,
+          "sha256": "310af9a0a4cfee08514338cd67e560da3ae060733d9193abf9a2a6c0eb63a0f5"
+        }
+      ],
+      "byte_identical": true
+    },
+    {
+      "path": "PPT_AI_Based_Network_Traffic_Analysis_Phase_I_Updated_Unsupervised.pptx",
+      "bytes": 416721,
+      "sha256": "bc669c140966a21fff5d35432a6b4fa62028915ddc843786ba9ff42c3938a77c",
+      "action": "moved",
+      "destinations": [
+        {
+          "path": "report_assets/archive/PPT_AI_Based_Network_Traffic_Analysis_Phase_I_Updated_Unsupervised.pptx",
+          "bytes": 416721,
+          "sha256": "bc669c140966a21fff5d35432a6b4fa62028915ddc843786ba9ff42c3938a77c"
+        }
+      ],
+      "byte_identical": true
+    },
+    {
+      "path": "app.py",
+      "bytes": 8170,
+      "sha256": "6878d25696d87a34838f5e26bfc8ad55114f237052cb02494ae264bbb068b623",
+      "action": "archived",
+      "destinations": [
+        {
+          "path": "archive/legacy_dashboard/app.py",
+          "bytes": 8170,
+          "sha256": "6878d25696d87a34838f5e26bfc8ad55114f237052cb02494ae264bbb068b623"
+        }
+      ],
+      "byte_identical": true
+    },
+    {
+      "path": "data/README.md",
+      "bytes": 1187,
+      "sha256": "a0ef45d7b33009999ef2068ba380e3aa93b191738da0af2113af130f5d26fc5d",
+      "action": "modified",
+      "destinations": [
+        {
+          "path": "data/README.md",
+          "bytes": 1848,
+          "sha256": "88c003d5690549c1d243919385ba10f9f3585afb398749b3ba8f03ecb6fdbfa8"
+        }
+      ]
+    },
+    {
+      "path": "inspect_data.py",
+      "bytes": 854,
+      "sha256": "a3a697cdd368e9183d83f9df060eb54352ae96b4d8d28ad84f9fcfac45a4b63c",
+      "action": "moved_and_modified",
+      "destinations": [
+        {
+          "path": "scripts/inspect_data.py",
+          "bytes": 3817,
+          "sha256": "52c451c92dd550befb0c61f3d59ec1fb845a97d8232237ce21abd50a922727d0"
+        }
+      ]
+    },
+    {
+      "path": "models/traffic_model.joblib",
+      "bytes": 5852442,
+      "sha256": "4c3a86e5420f8fcdca13ab864cd8d563c564fec9452a7b17baff25a83ff9bcd7",
+      "action": "moved",
+      "destinations": [
+        {
+          "path": "models/legacy/traffic_model.joblib",
+          "bytes": 5852442,
+          "sha256": "4c3a86e5420f8fcdca13ab864cd8d563c564fec9452a7b17baff25a83ff9bcd7"
+        }
+      ],
+      "byte_identical": true
+    },
+    {
+      "path": "reports/metrics.json",
+      "bytes": 2805,
+      "sha256": "98fecb2f7021a1ead552781882e3ebc3e89ce1837d883639a51ed4aca0ad56a4",
+      "action": "moved",
+      "destinations": [
+        {
+          "path": "results/individual/legacy_random_forest/metrics.json",
+          "bytes": 2805,
+          "sha256": "98fecb2f7021a1ead552781882e3ebc3e89ce1837d883639a51ed4aca0ad56a4"
+        }
+      ],
+      "byte_identical": true
+    },
+    {
+      "path": "requirements-lock.txt",
+      "bytes": 1506,
+      "sha256": "02caa7fe18d4943deb1eb25de580995ac3dce47bd84245f1a1633581c4b2d40b",
+      "action": "archived",
+      "destinations": [
+        {
+          "path": "archive/legacy_environment/requirements-lock.txt",
+          "bytes": 1506,
+          "sha256": "02caa7fe18d4943deb1eb25de580995ac3dce47bd84245f1a1633581c4b2d40b"
+        }
+      ],
+      "byte_identical": true
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 58,
+      "sha256": "97dc4cfb3e034df7a1dc967e90f19829aea932a7a837ab214e6aa75ca4a688d2",
+      "action": "modified",
+      "destinations": [
+        {
+          "path": "requirements.txt",
+          "bytes": 387,
+          "sha256": "e024cf4abdca65554161ec1fa9558f9b135a72617eea1ff5aeb74dde23e396f3"
+        }
+      ]
+    },
+    {
+      "path": "src/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "removed_redundant_marker",
+      "destinations": []
+    },
+    {
+      "path": "train_model.py",
+      "bytes": 8051,
+      "sha256": "6d23f795b803925b26532813612954b1cb1f783ae1cb10b52fe197797568f182",
+      "action": "split_and_modified",
+      "destinations": [
+        {
+          "path": "src/preprocessing/cicids2017.py",
+          "bytes": 5175,
+          "sha256": "0e24ff2d03c501ce60fa9f5960a43d8e32d07364c1fcf53a870135deb67eb849"
+        },
+        {
+          "path": "src/models/random_forest.py",
+          "bytes": 3522,
+          "sha256": "998f50278ae009f6a0a45711ea2f448d0ddf3b26748f71fceb70aabaf63b4d0e"
+        }
+      ]
+    }
+  ]
+}
