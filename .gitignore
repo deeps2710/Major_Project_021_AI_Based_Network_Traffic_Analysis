@@ -1,25 +1,75 @@
-﻿# Virtual environment
+# Python environments, caches and build products
 .venv/
 venv/
 env/
-
-# Python artifacts
+.deps/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
 
-# Jupyter
-.ipynb_checkpoints
+# Machine-specific configuration and credentials
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+.streamlit/secrets.toml
+config/local.json
 
-# Archives
+# Raw/processed data, including nested folders
+data/**
+!data/**/
+!data/**/*.md
+!data/**/.gitkeep
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.arff
+*.pcap
+*.pcapng
 *.zip
+*.7z
+*.tar
 *.tar.gz
+*.gz
+# Small research tables can be reviewed and committed here.
+!results/**/*.csv
+!report_assets/tables/**/*.csv
 
-# Large raw datasets (files > 100MB are blocked by GitHub)
-# See data/README.md for download instructions
-data/*.csv
+# Newly trained models are local; preserve the existing useful model explicitly.
+models/**
+!models/**/
+!models/**/*.md
+*.joblib
+!models/legacy/traffic_model.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.onnx
+*.keras
 
-# System files
+# Logs, scratch files and generated predictions
+logs/**
+!logs/README.md
+tmp/
+temp/
+results/**/predictions*
+results/**/score_distributions*
+*.log
+*.tmp
 .DS_Store
 Thumbs.db
+Desktop.ini
