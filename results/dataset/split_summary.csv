@@ -1,0 +1,89 @@
+experiment,split,attack_category,binary_label,is_held_out,records,fraction_of_split
+standard,train,BENIGN,0,False,94909,0.7909083333333333
+standard,train,Bot,1,False,643,0.005358333333333333
+standard,train,DDoS,1,False,6318,0.05265
+standard,train,DoS GoldenEye,1,False,1018,0.008483333333333334
+standard,train,DoS Hulk,1,False,8331,0.069425
+standard,train,DoS Slowhttptest,1,False,790,0.006583333333333333
+standard,train,DoS slowloris,1,False,797,0.006641666666666666
+standard,train,FTP-Patator,1,False,822,0.00685
+standard,train,Heartbleed,1,False,7,5.833333333333333e-05
+standard,train,Infiltration,1,False,22,0.00018333333333333334
+standard,train,PortScan,1,False,4618,0.038483333333333335
+standard,train,SSH-Patator,1,False,700,0.005833333333333334
+standard,train,Web Attack - Brute Force,1,False,621,0.005175
+standard,train,Web Attack - Sql Injection,1,False,13,0.00010833333333333333
+standard,train,Web Attack - XSS,1,False,391,0.003258333333333333
+standard,validation,BENIGN,0,False,31636,0.7909593219491462
+standard,validation,Bot,1,False,214,0.0053504012800960074
+standard,validation,DDoS,1,False,2106,0.05265394904617846
+standard,validation,DoS GoldenEye,1,False,339,0.00847563567267545
+standard,validation,DoS Hulk,1,False,2777,0.06943020726554491
+standard,validation,DoS Slowhttptest,1,False,263,0.006575493161987149
+standard,validation,DoS slowloris,1,False,266,0.006650498787409056
+standard,validation,FTP-Patator,1,False,274,0.00685051378853414
+standard,validation,Heartbleed,1,False,2,5.0003750281271094e-05
+standard,validation,Infiltration,1,False,7,0.00017501312598444883
+standard,validation,PortScan,1,False,1539,0.03847788584143811
+standard,validation,SSH-Patator,1,False,233,0.005825436907768083
+standard,validation,Web Attack - Brute Force,1,False,207,0.005175388154111558
+standard,validation,Web Attack - Sql Injection,1,False,4,0.00010000750056254219
+standard,validation,Web Attack - XSS,1,False,130,0.003250243768282621
+standard,test,BENIGN,0,False,31636,0.7908406869484789
+standard,test,Bot,1,False,215,0.005374596905232108
+standard,test,DDoS,1,False,2106,0.05264605154613404
+standard,test,DoS GoldenEye,1,False,340,0.008499362547808914
+standard,test,DoS Hulk,1,False,2777,0.06941979351548634
+standard,test,DoS Slowhttptest,1,False,264,0.006599505037122216
+standard,test,DoS slowloris,1,False,266,0.006649501287403445
+standard,test,FTP-Patator,1,False,274,0.00684948628852836
+standard,test,Heartbleed,1,False,2,4.999625028122891e-05
+standard,test,Infiltration,1,False,7,0.00017498687598430118
+standard,test,PortScan,1,False,1540,0.03849711271654626
+standard,test,SSH-Patator,1,False,234,0.0058495612829037825
+standard,test,Web Attack - Brute Force,1,False,207,0.005174611904107192
+standard,test,Web Attack - Sql Injection,1,False,4,9.999250056245782e-05
+standard,test,Web Attack - XSS,1,False,131,0.0032747543934204936
+unseen_attack,train,BENIGN,0,False,94909,0.8348639186502701
+unseen_attack,train,Bot,1,False,643,0.005656128498794884
+unseen_attack,train,DoS GoldenEye,1,False,1018,0.008954803750813672
+unseen_attack,train,DoS Hulk,1,False,8331,0.07328336939884943
+unseen_attack,train,DoS Slowhttptest,1,False,790,0.006949209197586249
+unseen_attack,train,DoS slowloris,1,False,797,0.007010784468957267
+unseen_attack,train,FTP-Patator,1,False,822,0.007230696152425186
+unseen_attack,train,Heartbleed,1,False,7,6.15752713710174e-05
+unseen_attack,train,Infiltration,1,False,22,0.00019352228145176896
+unseen_attack,train,PortScan,1,False,4618,0.04062208617019405
+unseen_attack,train,SSH-Patator,1,False,700,0.00615752713710174
+unseen_attack,train,Web Attack - Brute Force,1,False,621,0.005462606217343115
+unseen_attack,train,Web Attack - Sql Injection,1,False,13,0.00011435407540331803
+unseen_attack,train,Web Attack - XSS,1,False,391,0.0034394187294382577
+unseen_attack,validation,BENIGN,0,False,31636,0.8349212213982212
+unseen_attack,validation,Bot,1,False,214,0.0056477791560001055
+unseen_attack,validation,DoS GoldenEye,1,False,339,0.008946715578897363
+unseen_attack,validation,DoS Hulk,1,False,2777,0.07328917157108548
+unseen_attack,validation,DoS Slowhttptest,1,False,263,0.0069409622337758305
+unseen_attack,validation,DoS slowloris,1,False,266,0.007020136707925365
+unseen_attack,validation,FTP-Patator,1,False,274,0.007231268638990789
+unseen_attack,validation,Heartbleed,1,False,2,5.2782982766356125e-05
+unseen_attack,validation,Infiltration,1,False,7,0.00018474043968224645
+unseen_attack,validation,PortScan,1,False,1539,0.04061650523871104
+unseen_attack,validation,SSH-Patator,1,False,233,0.006149217492280489
+unseen_attack,validation,Web Attack - Brute Force,1,False,207,0.005463038716317859
+unseen_attack,validation,Web Attack - Sql Injection,1,False,4,0.00010556596553271225
+unseen_attack,validation,Web Attack - XSS,1,False,130,0.003430893879813148
+unseen_attack,test,BENIGN,0,False,31636,0.6532719350775393
+unseen_attack,test,Bot,1,False,215,0.0044396720837549305
+unseen_attack,test,DDoS,1,True,10530,0.21744068391599727
+unseen_attack,test,DoS GoldenEye,1,False,340,0.007020876783612447
+unseen_attack,test,DoS Hulk,1,False,2777,0.05734404361203461
+unseen_attack,test,DoS Slowhttptest,1,False,264,0.005451504326099077
+unseen_attack,test,DoS slowloris,1,False,266,0.005492803601296797
+unseen_attack,test,FTP-Patator,1,False,274,0.005658000702087679
+unseen_attack,test,Heartbleed,1,False,2,4.129927519772028e-05
+unseen_attack,test,Infiltration,1,False,7,0.00014454746319202098
+unseen_attack,test,PortScan,1,False,1540,0.03180044190224462
+unseen_attack,test,SSH-Patator,1,False,234,0.004832015198133273
+unseen_attack,test,Web Attack - Brute Force,1,False,207,0.004274474982964049
+unseen_attack,test,Web Attack - Sql Injection,1,False,4,8.259855039544057e-05
+unseen_attack,test,Web Attack - XSS,1,False,131,0.0027051025254506782

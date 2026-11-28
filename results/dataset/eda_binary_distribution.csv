@@ -1,0 +1,5 @@
+stage,class,records
+Original,BENIGN,2273097
+Original,ATTACK,557646
+Sampled,BENIGN,158181
+Sampled,ATTACK,41819

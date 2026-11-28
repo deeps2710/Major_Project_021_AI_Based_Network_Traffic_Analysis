@@ -73,3 +73,8 @@ results/**/score_distributions*
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Small Phase 2 deliverables; full processed arrays and trained detectors stay local.
+!data/samples/dashboard_sample.csv
+!data/samples/dashboard_sample_manifest.json
+!models/preprocessing/*.joblib

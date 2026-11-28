@@ -1,0 +1,113 @@
+{
+  "seed": 42,
+  "sample_size": 200000,
+  "category_floor": 1000,
+  "chunk_size": 50000,
+  "feature_dtype": "float64",
+  "split_index_dtype": "int32",
+  "metadata_binary_label_dtype": "int8 when loaded",
+  "source_files": [
+    {
+      "file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "bytes": 77123859,
+      "sha256": "6ff1580f5f81c0ae28a26f7631721018577f5f7c5e0feac28b795fcfe7b411ee",
+      "encoding": "utf-8-sig"
+    },
+    {
+      "file": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+      "bytes": 76906168,
+      "sha256": "ca1824c51bfbb7b3c72290a11be04366ba8815878c6a1cc5c44cb1cee269e99b",
+      "encoding": "utf-8-sig"
+    },
+    {
+      "file": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+      "bytes": 58316725,
+      "sha256": "53a41c24d570ea83b7ac55b2e94df94e7a8216aeb80a2af0246b6bc8bb543000",
+      "encoding": "utf-8-sig"
+    },
+    {
+      "file": "Monday-WorkingHours.pcap_ISCX.csv",
+      "bytes": 176927918,
+      "sha256": "852c4beb34eda186f32561fa79df7a0747e92e1a6535b01270820dd9ffe17f34",
+      "encoding": "utf-8-sig"
+    },
+    {
+      "file": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+      "bytes": 83102436,
+      "sha256": "6bcda3857c2504676034e3ea57762d38393cc734cb377a726bd5cb153961b1b5",
+      "encoding": "utf-8-sig"
+    },
+    {
+      "file": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "bytes": 52023263,
+      "sha256": "d67066211fb1689c78406f1506f4c44704ecb92088353d5c96d96d6474eb819d",
+      "encoding": "utf-8-sig"
+    },
+    {
+      "file": "Tuesday-WorkingHours.pcap_ISCX.csv",
+      "bytes": 135078995,
+      "sha256": "52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851",
+      "encoding": "utf-8-sig"
+    },
+    {
+      "file": "Wednesday-workingHours.pcap_ISCX.csv",
+      "bytes": 225166395,
+      "sha256": "893c27dc968bf7a8adef1689f90be55ca4a4dc3088fb63d6ff247ac56856df2a",
+      "encoding": "utf-8-sig"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "data/processed/phase2/features.npy",
+      "bytes": 123200128,
+      "sha256": "83052d69f9cf61b91fb1991b124157dde6f49ba886a0d21aed13edcb5c837a6b"
+    },
+    {
+      "path": "data/processed/phase2/metadata.csv.gz",
+      "bytes": 9462278,
+      "sha256": "2e91b5771c384174f5073692500a1dce14cce57b5de57d7942e310485f9d5f3a"
+    },
+    {
+      "path": "data/processed/phase2/standard_split_indices.npz",
+      "bytes": 280122,
+      "sha256": "ecf2d6e374e17f82d388f3d6a03acbaff81b51fd758dc245b5448afd45c644e4"
+    },
+    {
+      "path": "data/processed/phase2/unseen_attack_split_indices.npz",
+      "bytes": 280053,
+      "sha256": "5133807e20f661cdb6ac5b2490b9d0761649160c2b9cf1b82672493459f2d48a"
+    },
+    {
+      "path": "models/preprocessing/standard.joblib",
+      "bytes": 4212,
+      "sha256": "36d068ab432ad716437bee142965461b87dbd51b13feff805c1604c54e5b22f3"
+    },
+    {
+      "path": "models/preprocessing/unseen_attack.joblib",
+      "bytes": 4240,
+      "sha256": "b09ef1a3b3ee45f76000c03b045a523098e05f766c4337faddc9846480223ef5"
+    },
+    {
+      "path": "data/samples/dashboard_sample.csv",
+      "bytes": 92485,
+      "sha256": "6debf05186e2e0392b36358990d4f33f1c5a282e463db880fe1cc6b591c7f842"
+    }
+  ],
+  "python": "3.12.10",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  },
+  "source_code_sha256": {
+    "scripts/prepare_dataset.py": "2ad574686cc5558f7d8d07d33a3490e1d2f80d96fab45f07bf64e25a22b05a7a",
+    "src/preprocessing/dataset.py": "c090ea676f7652aed13733959c7048541510d89c37c8a3347cca4cf512c49b87",
+    "src/preprocessing/inspection.py": "3c6c0303c1ee686c9f8d5afd48f5e05092139310b1aa76b4397e8d67648b6484",
+    "src/evaluation/dataset_eda.py": "b07bd14e39c17c7984c2e2079cde45052899fd7aa6f7599b9bdebf3fccc854c1"
+  },
+  "source_commit_at_run_start": "bf54f0208f8b707f0942d7a3c5722dab640f82ab",
+  "source_note": "Pipeline code may be uncommitted at run start; source file SHA-256 values identify exact code used.",
+  "eda_regenerated_after_visual_review": true
+}

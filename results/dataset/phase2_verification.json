@@ -1,0 +1,21 @@
+{
+  "binary_labels_correct": true,
+  "feature_order_consistent": true,
+  "metadata_excluded_from_inputs": true,
+  "cross_split_record_id_overlaps": 0,
+  "cross_split_raw_feature_overlaps": 0,
+  "cross_split_imputed_feature_overlaps": 0,
+  "cross_split_scaled_feature_overlaps": 0,
+  "imputer_statistics_independently_match_training_medians": true,
+  "scaler_statistics_independently_match_training_mean_and_variance": true,
+  "held_out_in_unseen_train_or_validation": 0,
+  "record_accounting_verified": true,
+  "sample_quotas_verified": true,
+  "figures_dpi": 300,
+  "detector_models_trained": 0,
+  "persisted_artifacts_independently_verified": true,
+  "raw_source_hashes_rechecked": true,
+  "synthetic_regression_tests_passed": 3,
+  "end_to_end_synthetic_smoke_check_passed": true,
+  "all_six_figures_visually_reviewed": true
+}

@@ -2,87 +2,82 @@
 
 Updated: 28 November 2026 (Asia/Kolkata). Deadline: 29 November 2026, afternoon.
 
-## Phase 1: completed
+## Phase 1: completed and pushed
 
-- Inspected all 13 files in upstream commit `bad77971d75ec770412a40e8b4c01cbe678e321c`, including scripts, dependencies, model metadata, metrics, dataset documentation, academic PDF and presentation. The MP4 was inventoried and preserved as an academic artifact; its contents were not transcribed.
-- The supplied workspace initially contained only an empty `.git`, no commits, no remote, and no uncommitted user files. Fetched the existing repository into this same directory and created local branch `codex/phase-1-cleanup` from `origin/main`.
-- Preserved the original Git history. No reset, clean, commit, push, or remote write was performed.
-- Separated reusable preprocessing and Random Forest training code; centralized portable paths and an external raw-data override.
-- Archived the old dashboard and dependency lock. Preserved all academic artifacts, the useful saved model, and historical metrics.
-- Located eight raw CICIDS2017 CSVs externally; recorded sizes, headers, five-row previews, and SHA-256 hashes. Did not copy, modify, or perform EDA on the datasets.
-- Installed dependencies in an isolated Python 3.12 environment and pinned requirements. Added read-only verification commands; native import verification exposed a Windows policy blocker.
-- Added cleanup audit, dataset inventory, experiment register, and screenshot guide. No screenshots were fabricated.
+The existing repository was fetched into the supplied empty workspace, then reorganized
+without losing user changes, datasets, historical metrics, models or academic artifacts.
+Cleanup was committed and pushed as `bf54f02` on `codex/phase-1-cleanup` after authorization.
+See `CLEANUP_SUMMARY.md` and the preserved Phase 1 evidence in `results/dataset/`.
 
-## Required work in subsequent phases
+## Phase 2: completed
 
-| Work | Status | Acceptance requirement |
-| --- | --- | --- |
-| Dataset preparation and EDA | Pending | Preserve attack categories, provenance, distributions and split manifests |
-| Leakage-safe preprocessing | Pending | Fit feature selection, imputation and scaling on training data only |
-| Random Forest | Historical implementation available | Re-run under the shared experimental protocol |
-| XGBoost | Installed; native import blocked; implementation pending | Same features, splits and evaluation protocol |
-| Isolation Forest | scikit-learn import verified; implementation pending | Define normal-only fitting and anomaly-score direction |
-| Autoencoder | CPU implementation planned; pending | Bottleneck reconstruction, normal-only fitting, train-only scaling |
-| RF + IF; XGBoost + IF; RF + AE | Pending | Fit score normalization and fusion parameters using training/validation only |
-| Threshold optimization | Pending | Tune on validation, never on final test labels |
-| Unseen attack evaluation | Pending | Exclude chosen attack categories from training and threshold tuning |
-| Comparative analysis and final selection | Pending | Precision, recall, F1, FPR, ROC/PR-AUC, time and memory on common splits |
-| Offline CSV Streamlit dashboard | Pending | Load selected model/schema; no live traffic capture |
+- Inspected every record in all eight available CICIDS2017 CSVs. No other datasets were used or downloaded.
+- Raw records: **2,830,743**; BENIGN: **2,273,097**; ATTACK: **557,646**.
+- Detected **308,381** redundant normalized labeled records. Removed **7,020** records in conflicting-category feature groups and **302,757** nonconflicting redundant records. These removal counts are disjoint; the initial duplicate diagnostic is not an additional removal step.
+- Eligible unique records: **2,520,966**. Reproducible category-aware sample: **200,000**, with a minority floor of 1,000 or all available records for smaller categories.
+- Missing values: **1,358**; nonnumeric values: **0**; infinite values: **4,376**. Missing/invalid/infinite feature values are handled by training-fitted median imputation.
+- Preserved original labels, normalized categories, binary labels, source filenames, source row numbers and group hashes outside model inputs.
+- Normalized the pre-existing malformed separator in the three known Web Attack labels while retaining original strings. Unknown categories still cause an explicit error.
+- Removed the repeated header-length feature only after checking equality across every raw record; other all-missing/constant feature decisions use training data alone.
+- Prepared standard and unseen manifests, separate imputation/scaling objects and expected input schemas. Verified zero raw, imputed or scaled exact-feature overlap across each experiment's splits.
+- Selected **DDoS** from availability before preprocessing fitting or model analysis; unseen train/validation contain zero records of this category. Unseen test retains **10,530** held-out records.
+- Generated six 300-DPI EDA figures with numerical source tables, and an input-only dashboard sample with a separate label manifest.
+- Verified persisted data, raw hashes, code hashes, training-only statistics, binary labels, feature ordering, category counts and report arithmetic. Synthetic regression and end-to-end smoke checks passed.
 
-No other individual or hybrid models are in the revised scope.
+| Experiment | Train | Validation | Test | Features |
+| --- | ---: | ---: | ---: | ---: |
+| standard | 120,000 | 39,997 | 40,003 | 69 |
+| unseen_attack | 113,682 | 37,891 | 48,427 | 69 |
 
-## Reuse caveats discovered during inspection
+## Important limitations
 
-The retained preprocessing is intentionally still a legacy baseline. It samples up to
-20,000 rows per file, taking up to 2,000 per 100,000-row chunk with seed 42. This is
-not uniform reservoir sampling and may miss rare/later attacks. It drops all-empty
-and constant columns before splitting, and returns binary labels without original
-attack categories or source-file provenance. These need revision before comparable
-or unseen-category experiments. Its label rule treats every non-BENIGN label as an attack.
+The CSV feature set lacks reliable host/session/timestamp identifiers. Splitting groups
+of identical numerical records prevents exact duplicates across partitions; it does
+not establish independence of related flows from the same capture/day. Whole-file
+splits would sacrifice known-category coverage because some attacks occur in one file.
 
-The historical script performs an 80/20 stratified random split, fits median imputation
-inside a Random Forest pipeline, and records 70 features. Deduplication includes the
-binary target, so feature-identical rows with conflicting labels can remain. It is not
-a time/group-disjoint evaluation. There is no separate validation split, threshold
-tuning, unseen-attack result, dataset hash manifest, or measured timing for that run.
+Minority categories have very small validation/test supports; consult `split_summary.csv`
+before making category-specific claims. Sampling intentionally changes the original
+class proportions. Conflicting duplicate groups are excluded rather than assigned a
+convenient label. Raw duplicate counts refer to normalized numeric records, not literal
+CSV byte equality. Float64 avoids additional rounding collisions during preparation.
 
-The raw headers repeat `Fwd Header Length`; pandas historically mangles the second
-name to `Fwd Header Length.1`. A future shared schema must resolve this consistently.
-The inspector's five-row labels are availability previews, not full class coverage.
+Standard and unseen experiments share a sampled source pool but have different split
+manifests and independently fitted preprocessing. Do not transfer standard fitted
+objects or test-selected settings into the unseen experiment. Test data is reserved
+for final evaluation; threshold and hyperparameter selection belong to validation.
 
-The archived dashboard has useful upload, feature-alignment and CSV export ideas,
-but permits absent features to be imputed and embeds an older single-model narrative.
-It is not an active entry point and has not been rewritten during Phase 1.
+## Environment
 
-## Environment and blockers
+Python 3.12.10 and the pinned preprocessing/plotting dependencies work. The earlier
+pandas import restriction no longer reproduces. **XGBoost remains blocked by Windows
+Application Control** (`results/dataset/environment_phase2.json`). No Windows security
+settings were changed. This does not block completed Phase 2, but must be resolved
+before XGBoost training. Use `.venv/Scripts/python.exe`, since the global Windows app
+alias is broken. CPU Autoencoder work can use the existing scikit-learn MLPRegressor.
 
-Python 3.12.10 is installed. Its base environment initially contained only pip 25.0.1.
-The usable interpreter was found beneath `%LOCALAPPDATA%\Python\pythoncore-3.12-64`;
-the WindowsApps `python` alias did not execute. Use the repository `.venv` directly.
-Core versions from the historical lock were retained where applicable; XGBoost and
-Matplotlib were added. Plotly is absent from active direct requirements because its
-only consumer is archived. No TensorFlow/PyTorch or CUDA setup is needed for the
-planned lightweight Autoencoder. GPU functionality was not tested.
+## Remaining phases (not started)
 
-Repository cleanup is complete. Environment readiness remains blocked: Windows
-Application Control rejected native pandas and XGBoost libraries even during approved
-execution outside the restricted sandbox. `pip check` passes, while the import verifier
-returns `ready: false` and exit code 1. scikit-learn imported in the approved check,
-but its first sandboxed import also encountered a policy restriction. No Windows
-security setting was changed. Resolve library approval through the machine's normal
-application policy or use an approved environment, then rerun the README checks.
-Full error messages are in `results/dataset/environment.json`.
+| Work | Status |
+| --- | --- |
+| Random Forest, XGBoost, Isolation Forest, Autoencoder training | Pending; legacy RF is historical only |
+| RF + IF, XGBoost + IF, RF + AE | Pending |
+| Validation-only threshold optimization | Pending |
+| Unseen attack performance evaluation | Protocol and data ready; models/evaluation pending |
+| Comparative analysis and final model selection | Pending |
+| Offline CSV Streamlit dashboard | Sample ready; implementation pending |
 
-Later experiments also depend on completing the preprocessing and evaluation protocol
-above. The raw data lives outside Git, so another machine
-must supply its own data path. The old model is historical evidence, not a selected
-final model. Loading the saved estimator and importing the pandas-dependent baseline
-were not verified because of the native-library restriction; artifact hashes and
-source syntax/structure were checked instead. All remaining research and dashboard
-work is intentionally outside Phase 1.
+No detector model was trained, no new detector performance was measured, and no
+dashboard was implemented in Phase 2. Stop here until the next phase is requested.
+Future commits use the requested email `deepshikhrani297@gmail.com` in this repository.
 
-## Verification
+## Reproduction
 
-Commands and recorded outcomes are in `CLEANUP_SUMMARY.md`. Compact evidence is in
-`results/dataset/availability.json`, `results/dataset/environment.json`, and
-`results/dataset/cleanup_manifest.json`; transient logs remain ignored under `logs/`.
+```powershell
+.\.venv\Scripts\python.exe -m scripts.prepare_dataset --sample-size 200000 --category-floor 1000
+.\.venv\Scripts\python.exe -m scripts.verify_dataset --check-raw
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+
+See `results/dataset/preprocessing_summary.md`, `dataset_manifest.json`,
+`unseen_attack_protocol.json` and `phase2_verification.json` for detailed evidence.

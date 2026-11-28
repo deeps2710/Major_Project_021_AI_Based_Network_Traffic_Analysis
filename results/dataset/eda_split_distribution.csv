@@ -1,0 +1,14 @@
+experiment,split,traffic,records
+standard,test,BENIGN,31636
+standard,test,Known attack,8367
+standard,train,BENIGN,94909
+standard,train,Known attack,25091
+standard,validation,BENIGN,31636
+standard,validation,Known attack,8361
+unseen_attack,test,BENIGN,31636
+unseen_attack,test,Held-out attack,10530
+unseen_attack,test,Known attack,6261
+unseen_attack,train,BENIGN,94909
+unseen_attack,train,Known attack,18773
+unseen_attack,validation,BENIGN,31636
+unseen_attack,validation,Known attack,6255

@@ -1,0 +1,40 @@
+{
+  "held_out_category": "DDoS",
+  "status": "prepared",
+  "seed": 42,
+  "selected_before_preprocessing_fitting": true,
+  "selected_before_model_training_or_performance_analysis": true,
+  "selection_rule": "First available category in predeclared priority DDoS, Bot, PortScan with >=1000 unique nonconflicting records, >=1000 benign records and >=1000 other attack records.",
+  "eligible_category_counts_at_selection": {
+    "BENIGN": 2095786,
+    "Bot": 1953,
+    "DDoS": 128013,
+    "DoS GoldenEye": 10286,
+    "DoS Hulk": 172719,
+    "DoS Slowhttptest": 5228,
+    "DoS slowloris": 5384,
+    "FTP-Patator": 5933,
+    "Heartbleed": 11,
+    "Infiltration": 36,
+    "PortScan": 90255,
+    "SSH-Patator": 3219,
+    "Web Attack - Brute Force": 1470,
+    "Web Attack - Sql Injection": 21,
+    "Web Attack - XSS": 652
+  },
+  "justification": "Availability-based selection preserves ample benign/known-attack data; the entire selected category is excluded from unseen training and validation. No model score informed this choice.",
+  "split_rule": "Known categories split approximately 60/20/20 by category; all sampled held-out rows are assigned to test. Test duplicates of earlier splits are excluded and counted.",
+  "preprocessing_rule": "A separately fitted imputer, train-only feature mask and scaler use only the unseen experiment training indices.",
+  "selection_and_tuning_rule": "Threshold and hyperparameter selection use only validation; test and held-out labels must never tune models.",
+  "experiment_independence": "Standard and unseen use the same sampled source pool but different manifests and separately fitted objects. Do not transfer fitted standard artifacts or test-selected settings into unseen evaluation.",
+  "training_performed": false,
+  "sampled_held_out_records": 10530,
+  "held_out_records_in_final_test": 10530,
+  "held_out_test_records_excluded_by_duplicate_policy": 0,
+  "final_split_sizes": {
+    "train": 113682,
+    "validation": 37891,
+    "test": 48427
+  },
+  "training_record_ids_sha256": "e92610c829b993a4373ecb7f30d874f115481283b941aa290b6beb0e603da76b"
+}

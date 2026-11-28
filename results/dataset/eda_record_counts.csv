@@ -1,0 +1,7 @@
+stage,records
+Original raw records,2830743
+Valid labels,2830743
+After conflicting-group removal,2823723
+Unique nonconflicting groups,2520966
+Category-aware sample,200000
+Standard experiment after preprocessing,200000

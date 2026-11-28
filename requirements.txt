@@ -1,5 +1,5 @@
 # Installed on Windows x64 / Python 3.12.10. Full resolution: requirements-lock.txt.
-# Native import blocker: see results/dataset/environment.json.
+# Remaining XGBoost import blocker: see results/dataset/environment_phase2.json.
 numpy==2.4.6
 pandas==3.1.0
 scikit-learn==1.9.1

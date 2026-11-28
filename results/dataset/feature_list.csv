@@ -1,0 +1,157 @@
+experiment,original_order,feature,included,model_order,decision_basis
+standard,0,Destination Port,True,0,retained_network_flow_feature
+standard,1,Flow Duration,True,1,retained_network_flow_feature
+standard,2,Total Fwd Packets,True,2,retained_network_flow_feature
+standard,3,Total Backward Packets,True,3,retained_network_flow_feature
+standard,4,Total Length of Fwd Packets,True,4,retained_network_flow_feature
+standard,5,Total Length of Bwd Packets,True,5,retained_network_flow_feature
+standard,6,Fwd Packet Length Max,True,6,retained_network_flow_feature
+standard,7,Fwd Packet Length Min,True,7,retained_network_flow_feature
+standard,8,Fwd Packet Length Mean,True,8,retained_network_flow_feature
+standard,9,Fwd Packet Length Std,True,9,retained_network_flow_feature
+standard,10,Bwd Packet Length Max,True,10,retained_network_flow_feature
+standard,11,Bwd Packet Length Min,True,11,retained_network_flow_feature
+standard,12,Bwd Packet Length Mean,True,12,retained_network_flow_feature
+standard,13,Bwd Packet Length Std,True,13,retained_network_flow_feature
+standard,14,Flow Bytes/s,True,14,retained_network_flow_feature
+standard,15,Flow Packets/s,True,15,retained_network_flow_feature
+standard,16,Flow IAT Mean,True,16,retained_network_flow_feature
+standard,17,Flow IAT Std,True,17,retained_network_flow_feature
+standard,18,Flow IAT Max,True,18,retained_network_flow_feature
+standard,19,Flow IAT Min,True,19,retained_network_flow_feature
+standard,20,Fwd IAT Total,True,20,retained_network_flow_feature
+standard,21,Fwd IAT Mean,True,21,retained_network_flow_feature
+standard,22,Fwd IAT Std,True,22,retained_network_flow_feature
+standard,23,Fwd IAT Max,True,23,retained_network_flow_feature
+standard,24,Fwd IAT Min,True,24,retained_network_flow_feature
+standard,25,Bwd IAT Total,True,25,retained_network_flow_feature
+standard,26,Bwd IAT Mean,True,26,retained_network_flow_feature
+standard,27,Bwd IAT Std,True,27,retained_network_flow_feature
+standard,28,Bwd IAT Max,True,28,retained_network_flow_feature
+standard,29,Bwd IAT Min,True,29,retained_network_flow_feature
+standard,30,Fwd PSH Flags,True,30,retained_network_flow_feature
+standard,31,Bwd PSH Flags,False,,constant_in_training
+standard,32,Fwd URG Flags,True,31,retained_network_flow_feature
+standard,33,Bwd URG Flags,False,,constant_in_training
+standard,34,Fwd Header Length,True,32,retained_network_flow_feature
+standard,35,Bwd Header Length,True,33,retained_network_flow_feature
+standard,36,Fwd Packets/s,True,34,retained_network_flow_feature
+standard,37,Bwd Packets/s,True,35,retained_network_flow_feature
+standard,38,Min Packet Length,True,36,retained_network_flow_feature
+standard,39,Max Packet Length,True,37,retained_network_flow_feature
+standard,40,Packet Length Mean,True,38,retained_network_flow_feature
+standard,41,Packet Length Std,True,39,retained_network_flow_feature
+standard,42,Packet Length Variance,True,40,retained_network_flow_feature
+standard,43,FIN Flag Count,True,41,retained_network_flow_feature
+standard,44,SYN Flag Count,True,42,retained_network_flow_feature
+standard,45,RST Flag Count,True,43,retained_network_flow_feature
+standard,46,PSH Flag Count,True,44,retained_network_flow_feature
+standard,47,ACK Flag Count,True,45,retained_network_flow_feature
+standard,48,URG Flag Count,True,46,retained_network_flow_feature
+standard,49,CWE Flag Count,True,47,retained_network_flow_feature
+standard,50,ECE Flag Count,True,48,retained_network_flow_feature
+standard,51,Down/Up Ratio,True,49,retained_network_flow_feature
+standard,52,Average Packet Size,True,50,retained_network_flow_feature
+standard,53,Avg Fwd Segment Size,True,51,retained_network_flow_feature
+standard,54,Avg Bwd Segment Size,True,52,retained_network_flow_feature
+standard,55,Fwd Header Length.1,False,,redundant_alias_equal_in_every_raw_record
+standard,56,Fwd Avg Bytes/Bulk,False,,constant_in_training
+standard,57,Fwd Avg Packets/Bulk,False,,constant_in_training
+standard,58,Fwd Avg Bulk Rate,False,,constant_in_training
+standard,59,Bwd Avg Bytes/Bulk,False,,constant_in_training
+standard,60,Bwd Avg Packets/Bulk,False,,constant_in_training
+standard,61,Bwd Avg Bulk Rate,False,,constant_in_training
+standard,62,Subflow Fwd Packets,True,53,retained_network_flow_feature
+standard,63,Subflow Fwd Bytes,True,54,retained_network_flow_feature
+standard,64,Subflow Bwd Packets,True,55,retained_network_flow_feature
+standard,65,Subflow Bwd Bytes,True,56,retained_network_flow_feature
+standard,66,Init_Win_bytes_forward,True,57,retained_network_flow_feature
+standard,67,Init_Win_bytes_backward,True,58,retained_network_flow_feature
+standard,68,act_data_pkt_fwd,True,59,retained_network_flow_feature
+standard,69,min_seg_size_forward,True,60,retained_network_flow_feature
+standard,70,Active Mean,True,61,retained_network_flow_feature
+standard,71,Active Std,True,62,retained_network_flow_feature
+standard,72,Active Max,True,63,retained_network_flow_feature
+standard,73,Active Min,True,64,retained_network_flow_feature
+standard,74,Idle Mean,True,65,retained_network_flow_feature
+standard,75,Idle Std,True,66,retained_network_flow_feature
+standard,76,Idle Max,True,67,retained_network_flow_feature
+standard,77,Idle Min,True,68,retained_network_flow_feature
+unseen_attack,0,Destination Port,True,0,retained_network_flow_feature
+unseen_attack,1,Flow Duration,True,1,retained_network_flow_feature
+unseen_attack,2,Total Fwd Packets,True,2,retained_network_flow_feature
+unseen_attack,3,Total Backward Packets,True,3,retained_network_flow_feature
+unseen_attack,4,Total Length of Fwd Packets,True,4,retained_network_flow_feature
+unseen_attack,5,Total Length of Bwd Packets,True,5,retained_network_flow_feature
+unseen_attack,6,Fwd Packet Length Max,True,6,retained_network_flow_feature
+unseen_attack,7,Fwd Packet Length Min,True,7,retained_network_flow_feature
+unseen_attack,8,Fwd Packet Length Mean,True,8,retained_network_flow_feature
+unseen_attack,9,Fwd Packet Length Std,True,9,retained_network_flow_feature
+unseen_attack,10,Bwd Packet Length Max,True,10,retained_network_flow_feature
+unseen_attack,11,Bwd Packet Length Min,True,11,retained_network_flow_feature
+unseen_attack,12,Bwd Packet Length Mean,True,12,retained_network_flow_feature
+unseen_attack,13,Bwd Packet Length Std,True,13,retained_network_flow_feature
+unseen_attack,14,Flow Bytes/s,True,14,retained_network_flow_feature
+unseen_attack,15,Flow Packets/s,True,15,retained_network_flow_feature
+unseen_attack,16,Flow IAT Mean,True,16,retained_network_flow_feature
+unseen_attack,17,Flow IAT Std,True,17,retained_network_flow_feature
+unseen_attack,18,Flow IAT Max,True,18,retained_network_flow_feature
+unseen_attack,19,Flow IAT Min,True,19,retained_network_flow_feature
+unseen_attack,20,Fwd IAT Total,True,20,retained_network_flow_feature
+unseen_attack,21,Fwd IAT Mean,True,21,retained_network_flow_feature
+unseen_attack,22,Fwd IAT Std,True,22,retained_network_flow_feature
+unseen_attack,23,Fwd IAT Max,True,23,retained_network_flow_feature
+unseen_attack,24,Fwd IAT Min,True,24,retained_network_flow_feature
+unseen_attack,25,Bwd IAT Total,True,25,retained_network_flow_feature
+unseen_attack,26,Bwd IAT Mean,True,26,retained_network_flow_feature
+unseen_attack,27,Bwd IAT Std,True,27,retained_network_flow_feature
+unseen_attack,28,Bwd IAT Max,True,28,retained_network_flow_feature
+unseen_attack,29,Bwd IAT Min,True,29,retained_network_flow_feature
+unseen_attack,30,Fwd PSH Flags,True,30,retained_network_flow_feature
+unseen_attack,31,Bwd PSH Flags,False,,constant_in_training
+unseen_attack,32,Fwd URG Flags,True,31,retained_network_flow_feature
+unseen_attack,33,Bwd URG Flags,False,,constant_in_training
+unseen_attack,34,Fwd Header Length,True,32,retained_network_flow_feature
+unseen_attack,35,Bwd Header Length,True,33,retained_network_flow_feature
+unseen_attack,36,Fwd Packets/s,True,34,retained_network_flow_feature
+unseen_attack,37,Bwd Packets/s,True,35,retained_network_flow_feature
+unseen_attack,38,Min Packet Length,True,36,retained_network_flow_feature
+unseen_attack,39,Max Packet Length,True,37,retained_network_flow_feature
+unseen_attack,40,Packet Length Mean,True,38,retained_network_flow_feature
+unseen_attack,41,Packet Length Std,True,39,retained_network_flow_feature
+unseen_attack,42,Packet Length Variance,True,40,retained_network_flow_feature
+unseen_attack,43,FIN Flag Count,True,41,retained_network_flow_feature
+unseen_attack,44,SYN Flag Count,True,42,retained_network_flow_feature
+unseen_attack,45,RST Flag Count,True,43,retained_network_flow_feature
+unseen_attack,46,PSH Flag Count,True,44,retained_network_flow_feature
+unseen_attack,47,ACK Flag Count,True,45,retained_network_flow_feature
+unseen_attack,48,URG Flag Count,True,46,retained_network_flow_feature
+unseen_attack,49,CWE Flag Count,True,47,retained_network_flow_feature
+unseen_attack,50,ECE Flag Count,True,48,retained_network_flow_feature
+unseen_attack,51,Down/Up Ratio,True,49,retained_network_flow_feature
+unseen_attack,52,Average Packet Size,True,50,retained_network_flow_feature
+unseen_attack,53,Avg Fwd Segment Size,True,51,retained_network_flow_feature
+unseen_attack,54,Avg Bwd Segment Size,True,52,retained_network_flow_feature
+unseen_attack,55,Fwd Header Length.1,False,,redundant_alias_equal_in_every_raw_record
+unseen_attack,56,Fwd Avg Bytes/Bulk,False,,constant_in_training
+unseen_attack,57,Fwd Avg Packets/Bulk,False,,constant_in_training
+unseen_attack,58,Fwd Avg Bulk Rate,False,,constant_in_training
+unseen_attack,59,Bwd Avg Bytes/Bulk,False,,constant_in_training
+unseen_attack,60,Bwd Avg Packets/Bulk,False,,constant_in_training
+unseen_attack,61,Bwd Avg Bulk Rate,False,,constant_in_training
+unseen_attack,62,Subflow Fwd Packets,True,53,retained_network_flow_feature
+unseen_attack,63,Subflow Fwd Bytes,True,54,retained_network_flow_feature
+unseen_attack,64,Subflow Bwd Packets,True,55,retained_network_flow_feature
+unseen_attack,65,Subflow Bwd Bytes,True,56,retained_network_flow_feature
+unseen_attack,66,Init_Win_bytes_forward,True,57,retained_network_flow_feature
+unseen_attack,67,Init_Win_bytes_backward,True,58,retained_network_flow_feature
+unseen_attack,68,act_data_pkt_fwd,True,59,retained_network_flow_feature
+unseen_attack,69,min_seg_size_forward,True,60,retained_network_flow_feature
+unseen_attack,70,Active Mean,True,61,retained_network_flow_feature
+unseen_attack,71,Active Std,True,62,retained_network_flow_feature
+unseen_attack,72,Active Max,True,63,retained_network_flow_feature
+unseen_attack,73,Active Min,True,64,retained_network_flow_feature
+unseen_attack,74,Idle Mean,True,65,retained_network_flow_feature
+unseen_attack,75,Idle Std,True,66,retained_network_flow_feature
+unseen_attack,76,Idle Max,True,67,retained_network_flow_feature
+unseen_attack,77,Idle Min,True,68,retained_network_flow_feature
