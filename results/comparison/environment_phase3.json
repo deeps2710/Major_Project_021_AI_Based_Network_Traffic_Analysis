@@ -1,0 +1,16 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "matplotlib": "3.11.2",
+    "streamlit": "1.66.1",
+    "joblib": "1.6.0"
+  },
+  "errors": {},
+  "ready": true,
+  "training_performed": false
+}

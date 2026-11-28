@@ -1,0 +1,152 @@
+{
+  "signature": "4982cec5da6fdc0ce1df64d2c6a83187adff14160af65a6423f79803ab114346",
+  "model": "autoencoder",
+  "artifacts": [
+    {
+      "path": "models/individual/autoencoder/model.joblib",
+      "bytes": 442900,
+      "sha256": "20aad0c30b1bb7f4e47dd99fa42f95b486d1e967b3c8ad4420db09dd891fa45d"
+    },
+    {
+      "path": "results/individual/autoencoder/architecture.json",
+      "bytes": 281,
+      "sha256": "c540784b1f23695b7414dcead2d1370f405f931a6ed63e7cf52993693a17527d"
+    },
+    {
+      "path": "results/individual/autoencoder/benign_training_reconstruction_errors.npz",
+      "bytes": 1156493,
+      "sha256": "ea55091b5a9c5c98ede519667882580bd584d67ea9f40232e509f35788025181"
+    },
+    {
+      "path": "results/individual/autoencoder/classification_report.csv",
+      "bytes": 351,
+      "sha256": "24ba3b4a778320f5ff5b73d1afe2fa30c2a65f281ba0f2f22fb59583ccf6f362"
+    },
+    {
+      "path": "results/individual/autoencoder/classification_report.txt",
+      "bytes": 334,
+      "sha256": "f5bbb7c46c4c9909d00068c7fe1822af4f50a225872e446a740be01d1ff630b1"
+    },
+    {
+      "path": "results/individual/autoencoder/confusion_matrix.png",
+      "bytes": 89658,
+      "sha256": "fd2371f75c0529f44b7ca0d651953567a86648b014f89abbf0123bc077189df5"
+    },
+    {
+      "path": "results/individual/autoencoder/experiment_summary.md",
+      "bytes": 2415,
+      "sha256": "07e6bf47c4d50fb9bcee35c7803dfc4a6353e0dbba6ad78d483f0de75fc1f1d7"
+    },
+    {
+      "path": "results/individual/autoencoder/frozen_threshold.json",
+      "bytes": 549,
+      "sha256": "77e75f3fbb73465ff174a08f3ed4a1a0a0e8b629bce1f9d362eb65dcc51ff4c6"
+    },
+    {
+      "path": "results/individual/autoencoder/hyperparameters.json",
+      "bytes": 784,
+      "sha256": "92c7efe972bf490244e1d7ecdbfc5e5ddd480e0daa85d7055c71e751d2a4b706"
+    },
+    {
+      "path": "results/individual/autoencoder/metrics.csv",
+      "bytes": 1458,
+      "sha256": "61b3b33e0fc2eb4f6eefa7abc14109d4ab6f2e6bdefceee38f4841110c3ad306"
+    },
+    {
+      "path": "results/individual/autoencoder/metrics.json",
+      "bytes": 3266,
+      "sha256": "ee499698d33680e5cf7789cd82c714c14c65b07ccf99d9e6d7775f76fd65d8ee"
+    },
+    {
+      "path": "results/individual/autoencoder/performance_metrics.png",
+      "bytes": 124631,
+      "sha256": "051d127e35f3ac3bedebcaf85da830bec62332bc137ccfdd472ee1accc9913f1"
+    },
+    {
+      "path": "results/individual/autoencoder/precision_recall_curve.png",
+      "bytes": 119569,
+      "sha256": "abf8f8ddbb8d58bd39f0748957105dadaeca90659c18aa77b2696bee91ca784c"
+    },
+    {
+      "path": "results/individual/autoencoder/precision_recall_curve_data.csv",
+      "bytes": 2288393,
+      "sha256": "0cd4b27501e7662c91934841b316cb4ce3a158c439d3a6f7363413ea0dc324e5"
+    },
+    {
+      "path": "results/individual/autoencoder/provenance.json",
+      "bytes": 4372,
+      "sha256": "e60afc88d5a462e226caa1cf0591fad389b6a7a3c8bd3a54dabf8cac86fc5108"
+    },
+    {
+      "path": "results/individual/autoencoder/reconstruction_error_distribution.png",
+      "bytes": 100003,
+      "sha256": "ef559d928f0f4bc3f30664a11aa7699a1f822b471a2d5744a40bf9a8ac1fa1f8"
+    },
+    {
+      "path": "results/individual/autoencoder/reconstruction_error_plot_data.csv",
+      "bytes": 157164,
+      "sha256": "aa7a5a7ed481486fa4e3011d9cb904cd026aa813f56ca6b16c090c34e49a11c7"
+    },
+    {
+      "path": "results/individual/autoencoder/reconstruction_error_threshold.png",
+      "bytes": 483197,
+      "sha256": "aa338d04ec6d602e21543db4089d7534fc84e7206685aa927ef003b89c29b4e6"
+    },
+    {
+      "path": "results/individual/autoencoder/roc_curve.png",
+      "bytes": 129672,
+      "sha256": "02fc7bb5b50e022bd32d131b3f153e92d6119e21257d3d0b9644ea7f8d04fb3d"
+    },
+    {
+      "path": "results/individual/autoencoder/roc_curve_data.csv",
+      "bytes": 402525,
+      "sha256": "583b4701fb91b0eb4d6628ec526a1a1d325f28bbc85d9c983deeb16ea6bde0b6"
+    },
+    {
+      "path": "results/individual/autoencoder/score_histogram.csv",
+      "bytes": 6606,
+      "sha256": "58d7fa2a0aafe49a809fd14c9765ca5ca987624b87b5de6d1f96b1465f03e5bd"
+    },
+    {
+      "path": "results/individual/autoencoder/test_predictions.csv",
+      "bytes": 3580204,
+      "sha256": "0dffad4019b2fae0820a2fb138fb11990b20c0cfc2762d5721c7aecbe38b96f9"
+    },
+    {
+      "path": "results/individual/autoencoder/threshold_analysis.csv",
+      "bytes": 13429,
+      "sha256": "28be179a5f3fdd742c5c0dcb7baee9bf1a7f3f8d17926c6f88dfd3e2135e7cdd"
+    },
+    {
+      "path": "results/individual/autoencoder/threshold_analysis.png",
+      "bytes": 186389,
+      "sha256": "4cca412d6d690889704a874c186fb1bfc6ebf5e7b8e863621a18df0d20b760c8"
+    },
+    {
+      "path": "results/individual/autoencoder/training_history.csv",
+      "bytes": 1456,
+      "sha256": "bb33236c529b9a7379f8a4a274dc1602646b6656ea378d26e1d74d1f5bb3777b"
+    },
+    {
+      "path": "results/individual/autoencoder/training_state.json",
+      "bytes": 539,
+      "sha256": "7ca620f79fb389001a24b7e02c90b986f5c94e736489be4a0d605fdd28934618"
+    },
+    {
+      "path": "results/individual/autoencoder/training_validation_loss.png",
+      "bytes": 182869,
+      "sha256": "65c4b0f625634c7b96f3e788ae6dae994c23810b98d3e968702d7bd044b60b04"
+    },
+    {
+      "path": "results/individual/autoencoder/validation_metrics.json",
+      "bytes": 1493,
+      "sha256": "68a9283f175d86998491be84f8a1926ba3fff120dfa189a488847ae752913a63"
+    },
+    {
+      "path": "results/individual/autoencoder/validation_predictions.csv",
+      "bytes": 3580616,
+      "sha256": "51e57dc64b3231941971f1cd50935a422023d832f89b32244d47467cad52cff6"
+    }
+  ],
+  "documentation_amendment": "Clarified measured timing scope: in-training exports/checkpoints are included. No scores, thresholds, fitted models or measured times changed. Source hashes preserve the actual training revision."
+}

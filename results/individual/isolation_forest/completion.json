@@ -1,0 +1,122 @@
+{
+  "signature": "d27ade587047ed8cc359cdee4004cbd4147c29d966d4c659fd6bd79b040b5b7c",
+  "model": "isolation_forest",
+  "artifacts": [
+    {
+      "path": "models/individual/isolation_forest/model.joblib",
+      "bytes": 424006,
+      "sha256": "7767a805e4a9cb8ecbc2258d639dd99fbbf80652d2668c66107f4c3df314413d"
+    },
+    {
+      "path": "results/individual/isolation_forest/anomaly_score_distribution.png",
+      "bytes": 104277,
+      "sha256": "446d5796b7f4ed34be060e814c8a00470189e5e6f42c61fa1a75cf0b6d0c8b31"
+    },
+    {
+      "path": "results/individual/isolation_forest/classification_report.csv",
+      "bytes": 351,
+      "sha256": "5f661a09dfab74fcff2d500ec09e7c0aa15f25dba580cfdb1c181b8f01ba7f0f"
+    },
+    {
+      "path": "results/individual/isolation_forest/classification_report.txt",
+      "bytes": 334,
+      "sha256": "64c10a03f019bd504583bb3cefed9fefc27e6c772b079c034d602baa803dfaca"
+    },
+    {
+      "path": "results/individual/isolation_forest/confusion_matrix.png",
+      "bytes": 86353,
+      "sha256": "df76328a25882eb3b961f68b8b98939d1dfdfbec3c628b446bca58bd2dea7add"
+    },
+    {
+      "path": "results/individual/isolation_forest/experiment_summary.md",
+      "bytes": 2378,
+      "sha256": "778e02a03f5ba65df02974a0cf629132512119040187ce05e5fb3a0edbb8dc8c"
+    },
+    {
+      "path": "results/individual/isolation_forest/frozen_threshold.json",
+      "bytes": 499,
+      "sha256": "f70283399e7413c10d4d84906ceec8eba27ccb10f26b8f6a3854b2ad61d79421"
+    },
+    {
+      "path": "results/individual/isolation_forest/hyperparameters.json",
+      "bytes": 334,
+      "sha256": "74d25991f24c42c2eccc2b0d1cb5d1e7c60a825caac85f98fb2f7b1ef832b8e9"
+    },
+    {
+      "path": "results/individual/isolation_forest/metrics.csv",
+      "bytes": 1344,
+      "sha256": "87fc7b381c7a982625c6e5c94bda701d81dc2f4b63d18de0dcf5e167496bd3ef"
+    },
+    {
+      "path": "results/individual/isolation_forest/metrics.json",
+      "bytes": 3143,
+      "sha256": "4b8e7aa29431d7218a61de1511ffc765e727ffeb37808408ed4eb30d90cb28f2"
+    },
+    {
+      "path": "results/individual/isolation_forest/performance_metrics.png",
+      "bytes": 128452,
+      "sha256": "a3e3a3fcf99dba3382674dbbd313ef31fa308b699856b14b5c5e7bafddf78f62"
+    },
+    {
+      "path": "results/individual/isolation_forest/precision_recall_curve.png",
+      "bytes": 121726,
+      "sha256": "23ef273bd3e309c06898574cd85b59e445c4832715eed883be80fa4ae951192b"
+    },
+    {
+      "path": "results/individual/isolation_forest/precision_recall_curve_data.csv",
+      "bytes": 1138494,
+      "sha256": "18744434e14d0045155bb0994ad644d7c439ad4184b2b4fff990eb8d45f1ac24"
+    },
+    {
+      "path": "results/individual/isolation_forest/provenance.json",
+      "bytes": 4377,
+      "sha256": "33897c1a4049bc2057311e2b3e70ba2c293431bee9271cb320ba8544d619dfa6"
+    },
+    {
+      "path": "results/individual/isolation_forest/roc_curve.png",
+      "bytes": 132885,
+      "sha256": "0665643219e5ed3c01ff8397fa2d2a495786b7f933e5c8e20c9d466eff87cd43"
+    },
+    {
+      "path": "results/individual/isolation_forest/roc_curve_data.csv",
+      "bytes": 482062,
+      "sha256": "2ff3ee6f5d2d11f3769cf8e06a213c375b7909a2f78ab858994b0a2842fcdbce"
+    },
+    {
+      "path": "results/individual/isolation_forest/score_histogram.csv",
+      "bytes": 6674,
+      "sha256": "9868ac161a3b1c0637de651dd0f15c0138f1a788a86d8bd60d392d9870be8718"
+    },
+    {
+      "path": "results/individual/isolation_forest/test_predictions.csv",
+      "bytes": 3507412,
+      "sha256": "b910f8602ac0d7068ae3583d51c04be0c3e89834588f16bd395e67c3a0e9e33c"
+    },
+    {
+      "path": "results/individual/isolation_forest/threshold_analysis.csv",
+      "bytes": 13267,
+      "sha256": "66e96969c6452e97b383f0b8426f8c926325a450e69c60c0ca88f5451a17dc52"
+    },
+    {
+      "path": "results/individual/isolation_forest/threshold_analysis.png",
+      "bytes": 188607,
+      "sha256": "b55d4f88015e940a3e6685bba3ae77bead523d7e562e0788ba030c362a9b2d1f"
+    },
+    {
+      "path": "results/individual/isolation_forest/training_state.json",
+      "bytes": 390,
+      "sha256": "edd2b2281439c6b9d9f557abf97c708ce80135d858ef6342ca830aeb1902d301"
+    },
+    {
+      "path": "results/individual/isolation_forest/validation_metrics.json",
+      "bytes": 1447,
+      "sha256": "e7117a27037e37dfdf83ffc4f415c1c0c2cba4261df00051da85eed0a8c957e1"
+    },
+    {
+      "path": "results/individual/isolation_forest/validation_predictions.csv",
+      "bytes": 3508053,
+      "sha256": "20209c45016ed0c069c2b1df487c7e71c910061b45b93b59caf4379ae90ef506"
+    }
+  ],
+  "documentation_amendment": "Clarified measured timing scope: in-training exports/checkpoints are included. No scores, thresholds, fitted models or measured times changed. Source hashes preserve the actual training revision."
+}

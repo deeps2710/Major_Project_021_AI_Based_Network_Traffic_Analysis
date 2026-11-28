@@ -1,14 +1,14 @@
 # NetSentinels: A Hybrid AI-Based Network Intrusion Detection System
 
 Development continues in the [existing repository](https://github.com/deeps2710/Major_Project_021_AI_Based_Network_Traffic_Analysis).
-Phase 2 dataset preparation, preprocessing and EDA are complete. No new detector model has been trained and the final dashboard is not implemented.
+Phase 3 is complete: four individual detectors have been trained and evaluated on identical standard test records. Hybrid and held-out experiments are next; the dashboard is not implemented.
 Project deadline: 29 November 2026, afternoon (Asia/Kolkata).
 
 ## Scope
 
 - Individual models: Random Forest, XGBoost, Isolation Forest, Autoencoder.
 - Hybrids: Random Forest + Isolation Forest; XGBoost + Isolation Forest; Random Forest + Autoencoder.
-- Subsequent work: model training, hybrid evaluation, validation-only threshold optimization, unseen-attack evaluation, comparison, final selection and an offline CSV Streamlit dashboard.
+- Subsequent work: hybrid evaluation, unseen-attack evaluation, comprehensive comparison, final selection and an offline CSV Streamlit dashboard.
 - K-Means, LOF, browser extensions, live monitoring and XAI are outside the revised implementation.
 
 ## Prepared CICIDS2017 data
@@ -41,10 +41,42 @@ The current Windows `python` app alias does not execute; use the virtual-environ
 interpreter directly. See [data configuration](data/README.md) for the external raw path.
 Raw files are referenced in place, and large processed arrays stay local and Git-ignored.
 
-Preprocessing dependencies import successfully. **Remaining environment blocker:**
-Windows Application Control rejects the XGBoost native library. Resolve this through
-the machine's approved application policy before XGBoost training; no security settings
-were changed. The Phase 2 environment record is `results/dataset/environment_phase2.json`.
+All required imports now pass, including XGBoost; no Windows security settings were changed.
+The historical Phase 2 restriction is preserved in its original environment report.
+Current evidence: `results/comparison/environment_phase3.json`.
+
+## Phase 3 results
+
+| Model | Precision | Recall | F1 | False positive rate |
+| --- | ---: | ---: | ---: | ---: |
+| Random Forest | 99.36% | 99.82% | 99.59% | 0.171% |
+| XGBoost | 99.52% | 99.73% | 99.62% | 0.126% |
+| Isolation Forest | 67.81% | 50.78% | 58.07% | 6.376% |
+| Autoencoder | 72.99% | 54.52% | 62.42% | 5.336% |
+
+All thresholds were selected on 39,997 validation records before scoring the same
+40,003 test records. Supervised detectors fit 120,000 training records; anomaly
+detectors fit 94,909 benign records. The Autoencoder completed 20 epochs and restored
+epoch 19 using independent benign-validation MSE. XGBoost's best round was 160 of 160;
+early stopping was configured but did not shorten this run.
+XGBoost and Autoencoder lead their respective groups by observed test F1; no final
+project model is selected in Phase 3. These are standard-split results, not unseen-attack evidence.
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.train_individual --model all
+.\.venv\Scripts\python.exe -m scripts.verify_individual
+.\.venv\Scripts\python.exe -m scripts.compare_individual
+.\.venv\Scripts\python.exe -m scripts.train_individual --model all --regenerate-figures
+Get-Content results/comparison/individual_model_comparison.md
+```
+
+Completed runs verify and skip fitting. Figure regeneration needs only the tracked compact
+tables; full prediction verification needs the local arrays and fitted models.
+Individual evidence is in `results/individual/<model>/`; comparison tables and figures
+are in `results/comparison/`. Large predictions and fitted models remain locally available
+under the experiment and `models/individual/<model>/` directories, excluded from Git.
+Each result includes hashes, actual logs, validation/default/optimized metrics, thresholds,
+hyperparameters, classification reports and continuous-score curve data.
 
 ## Outputs
 
