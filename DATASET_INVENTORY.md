@@ -44,3 +44,18 @@ The search was scoped, not a whole-disk audit. No UNSW-NB15 or NSL-KDD files wer
 in that search. No processed datasets or demonstration samples were present in this
 checkout. Preserve original attack categories and verify encodings, duplicate headers,
 full class distributions and split leakage in the next phase.
+
+## Phase 2 full inspection update
+
+The Phase 1 five-row availability inspection above is now supplemented by a full scan:
+**2,830,743 records**, **2,273,097 BENIGN**, and
+**557,646 ATTACK**, across 14 attack categories plus BENIGN.
+Files and raw hashes are unchanged. Original labels, per-file counts, missing/invalid
+values, duplicate statistics and feature names are in `results/dataset/dataset_summary.json`.
+The full original, cleaned and sampled category distributions are recorded separately
+in `results/dataset/dataset_distribution.csv`; original unmodified label strings are
+counted in `original_label_distribution.csv`.
+
+The sampled pool has 200,000 records. It is stored once locally under
+`data/processed/phase2/`, with separate standard/unseen row-index manifests. The compact
+dashboard CSV is in `data/samples/`. No raw CSVs were copied or altered.

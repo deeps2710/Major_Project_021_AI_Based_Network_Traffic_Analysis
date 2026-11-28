@@ -33,4 +33,16 @@ To regenerate availability evidence without preprocessing or training:
 The check reads headers and at most five rows per file, and optionally streams each
 file to compute SHA-256. It does not establish total row counts, full attack coverage,
 missing-value rates, encoding consistency across all rows, or scientific validity.
-Those are dataset preparation/EDA tasks for the next phase.
+That availability command remains intentionally lightweight. Phase 2 now performs
+the full audit, cleaning, category-aware sampling, splitting and EDA:
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.prepare_dataset --sample-size 200000 --category-floor 1000
+.\.venv\Scripts\python.exe -m scripts.verify_dataset --check-raw
+```
+
+Detailed findings are in `results/dataset/preprocessing_summary.md` and
+`dataset_summary.json`. The sampled numeric pool is stored once locally beneath
+`data/processed/phase2/`, with separate standard/unseen index manifests. Small fitted
+preprocessors and the dashboard sample are tracked; the large numeric pool is not.
+See `data/processed/README.md` and `data/samples/README.md` for their formats.

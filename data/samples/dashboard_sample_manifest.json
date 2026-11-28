@@ -1,0 +1,1009 @@
+{
+  "purpose": "Offline dashboard input fixture, not model performance evidence",
+  "seed": 42,
+  "source_split": "standard/test",
+  "rows": 200,
+  "input_feature_count": 77,
+  "records": [
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:50",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:18904",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv:38601",
+      "attack_category": "PortScan",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Friday-WorkingHours-Morning.pcap_ISCX.csv:56402",
+      "attack_category": "Bot",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv:82486",
+      "attack_category": "Infiltration",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:15239",
+      "attack_category": "Web Attack - Brute Force",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:72232",
+      "attack_category": "Web Attack - XSS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:90294",
+      "attack_category": "Web Attack - Sql Injection",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:11601",
+      "attack_category": "FTP-Patator",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:162173",
+      "attack_category": "SSH-Patator",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:26739",
+      "attack_category": "DoS slowloris",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:69342",
+      "attack_category": "DoS Slowhttptest",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:74865",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:331046",
+      "attack_category": "DoS GoldenEye",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:597131",
+      "attack_category": "Heartbleed",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:154499",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:99435",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:353276",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:185694",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:10254",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv:153816",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:598157",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:17992",
+      "attack_category": "FTP-Patator",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Friday-WorkingHours-Morning.pcap_ISCX.csv:162197",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:54168",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:683784",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:473696",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:277673",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:179724",
+      "attack_category": "SSH-Patator",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:48794",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:15971",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:16503",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:132282",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:8881",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv:26165",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:391423",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:139997",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv:78735",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:338690",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:151076",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv:282806",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Morning.pcap_ISCX.csv:160361",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:256948",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv:70196",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:29557",
+      "attack_category": "FTP-Patator",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:177128",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:467754",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:81082",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv:133967",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:677051",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:417811",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv:94651",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:9930",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv:238204",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:184240",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:238828",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Friday-WorkingHours-Morning.pcap_ISCX.csv:47254",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:44300",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:165033",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv:191109",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:71553",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:268953",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:411207",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:78264",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:422119",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Morning.pcap_ISCX.csv:81356",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv:128510",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:257832",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:53778",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:522896",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:127458",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:78785",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:458605",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv:139585",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:12184",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Morning.pcap_ISCX.csv:48939",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:79799",
+      "attack_category": "Web Attack - XSS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:257031",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:90228",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:379481",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:208161",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:177681",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Friday-WorkingHours-Morning.pcap_ISCX.csv:39519",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:157098",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:8249",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv:273454",
+      "attack_category": "PortScan",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:231890",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:57499",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:252522",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:74440",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:177000",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:548651",
+      "attack_category": "DoS GoldenEye",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:174506",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:362098",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:329588",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:266617",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:352000",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:85277",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv:255092",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Morning.pcap_ISCX.csv:163043",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv:221390",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:284844",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:6848",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:66143",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Morning.pcap_ISCX.csv:160135",
+      "attack_category": "Bot",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:28805",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Friday-WorkingHours-Morning.pcap_ISCX.csv:137939",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:58474",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:389770",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:497630",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:73054",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:331",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:158473",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:71733",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv:171479",
+      "attack_category": "PortScan",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:530704",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:115559",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Friday-WorkingHours-Morning.pcap_ISCX.csv:102887",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:630026",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:201363",
+      "attack_category": "SSH-Patator",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:50689",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:68115",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:173712",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:424573",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Morning.pcap_ISCX.csv:187790",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:268719",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:48297",
+      "attack_category": "Web Attack - Brute Force",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:260438",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:441739",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:497889",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:13825",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv:137328",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv:58561",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:445339",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv:223677",
+      "attack_category": "PortScan",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:354892",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:131725",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:317856",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv:282899",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:404570",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv:16986",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:76899",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:173604",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:168626",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv:232342",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:131005",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:73351",
+      "attack_category": "DoS Slowhttptest",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:335148",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:470773",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:124477",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:135872",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:182657",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:29053",
+      "attack_category": "DoS slowloris",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:342971",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:111746",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:106167",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:388891",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:497783",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv:87783",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:366597",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:76340",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv:283543",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:75488",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:294931",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv:80860",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv:201018",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:77891",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Morning.pcap_ISCX.csv:189896",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:23653",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv:75342",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:282503",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:301636",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:3714",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:212597",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:340596",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv:246783",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:63020",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:573254",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:155454",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:148718",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:210526",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:73896",
+      "attack_category": "DoS Slowhttptest",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv:124025",
+      "attack_category": "PortScan",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv:39663",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:45532",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv:55573",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv:43501",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:391663",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:665185",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:397391",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:345997",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:194342",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:97044",
+      "attack_category": "DoS Hulk",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:183629",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:82742",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Wednesday-workingHours.pcap_ISCX.csv:572118",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Morning.pcap_ISCX.csv:82299",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    },
+    {
+      "record_id": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv:125816",
+      "attack_category": "DDoS",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Tuesday-WorkingHours.pcap_ISCX.csv:374670",
+      "attack_category": "SSH-Patator",
+      "binary_label": 1
+    },
+    {
+      "record_id": "Monday-WorkingHours.pcap_ISCX.csv:454810",
+      "attack_category": "BENIGN",
+      "binary_label": 0
+    }
+  ]
+}

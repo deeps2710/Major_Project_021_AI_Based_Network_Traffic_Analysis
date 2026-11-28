@@ -1,0 +1,16 @@
+attack_category,original,sampled
+Heartbleed,11,11
+Web Attack - Sql Injection,21,21
+Infiltration,36,36
+Web Attack - XSS,652,652
+Web Attack - Brute Force,1507,1035
+Bot,1966,1072
+DoS Slowhttptest,5499,1317
+DoS slowloris,5796,1329
+SSH-Patator,5897,1167
+FTP-Patator,7938,1370
+DoS GoldenEye,10293,1697
+DDoS,128027,10530
+PortScan,158930,7697
+DoS Hulk,231073,13885
+BENIGN,2273097,158181
