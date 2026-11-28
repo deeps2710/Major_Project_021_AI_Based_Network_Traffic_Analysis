@@ -1,0 +1,4 @@
+2026-11-28T23:08:52.406716+00:00 START Isolation Forest: fit rows=94,909; validation=37,891; features=69; seed=42; workers=4
+2026-11-28T23:08:53.904755+00:00 Training checkpoint saved after 1.252 seconds
+2026-11-28T23:08:58.394101+00:00 FROZEN threshold=0.492860235; validation F1=54.1566%; no test metrics used
+2026-11-28T23:09:09.061013+00:00 COMPLETE Isolation Forest (unseen_attack): precision=84.1213%; recall=49.0620%; F1=61.9771%; FPR=4.9153%; threshold=0.49286024; fit=1.252s; inference=0.690867s; saved results/unseen_attack/individual/isolation_forest/

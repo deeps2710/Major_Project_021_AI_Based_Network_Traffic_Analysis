@@ -1,0 +1,2 @@
+accuracy,precision,recall,f1_score,specificity,balanced_accuracy,roc_auc,average_precision,false_positive_rate,false_negative_rate,true_positives,true_negatives,false_positives,false_negatives,selected_threshold,records,threshold,selected,is_reference
+0.97762001530706499,0.88222819171497247,0.99760191846522783,0.93637454981992796,0.97366923757744339,0.98563557802133561,0.99862996187952902,0.98376140377643795,0.026330762422556581,0.0023980815347721821,6240,30803,833,15,0,37891,0,True,True

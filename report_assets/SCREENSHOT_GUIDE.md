@@ -190,3 +190,70 @@ experiment directories and `models/individual/<model>/`. They are Git-ignored; r
 this workspace through report collection. `completion.json` records their hashes.
 Compact curve/histogram tables, metrics, configuration, logs, histories and figures
 are committed. Never label these standard results as held-out or real-world zero-day detection.
+
+## Phase 4 evidence (collect after Phase 6)
+
+No screenshot collection is needed now. Every row is **essential**. Recommended chapter:
+**Experimental Results and Analysis**, with final model selection also used in
+**Conclusion and Future Work**. Original figures should be inserted directly into the report.
+`RF`, `XGB`, `IF` and `AE` mean Random Forest, XGBoost, Isolation Forest and Autoencoder.
+
+| No. / title | Exact command or original file | Expected visible output | Suggested filename | Suggested figure caption |
+| --- | --- | --- | --- | --- |
+| P4-01 Original RF + IF hybrid | `Get-Content results/hybrid/rf_if/evaluation_log.txt; Get-Content results/hybrid/rf_if/experiment_summary.md` | Frozen weighted_075 configuration, actual completion, test F1 99.5820%, full combined timing | `phase4_01_rf_if_evaluation.png` | Original proposed Random Forest–Isolation Forest hybrid evaluated on the standard split. |
+| P4-02 XGB + IF hybrid | `Get-Content results/hybrid/xgb_if/evaluation_log.txt; Get-Content results/hybrid/xgb_if/experiment_summary.md` | Actual weighted_075 completion, test F1 99.6358%, inference about 0.212 s | `phase4_02_xgb_if_evaluation.png` | XGBoost–Isolation Forest hybrid using independently validation-selected score fusion. |
+| P4-03 RF + AE hybrid | `Get-Content results/hybrid/rf_ae/evaluation_log.txt; Get-Content results/hybrid/rf_ae/experiment_summary.md` | Actual completion, frozen configuration, metrics and cost | `phase4_03_rf_ae_evaluation.png` | Random Forest–Autoencoder hybrid evaluated without refitting its standard components. |
+| P4-04 All fusion strategies | `Import-Csv results/comparison/phase4/fusion_strategy_comparison.csv | Format-Table experiment, model, configuration_id, f1_score_validation, f1_score_test, false_positive_rate_test -AutoSize` | 30 configuration results across two experiments, including poor OR/AND cases | `phase4_04_fusion_strategies.png` | OR, AND and three weighted-fusion settings, with all unfavorable outcomes retained. |
+| P4-05 Weight and threshold selection | `results/hybrid/xgb_if/weight_threshold_comparison.png`; configuration: `Get-Content results/hybrid/xgb_if/frozen_configuration.json` | Validation F1 curves for three weights; selected 0.75 supervised weight and threshold 0.55 | `phase4_05_weight_threshold.png` | Validation-only weighted-fusion threshold selection for XGBoost–Isolation Forest. |
+| P4-06 Seven-model comparison table | `Import-Csv results/comparison/phase4/model_comparison.csv | Format-Table model_display_name, precision, recall, f1_score, false_positive_rate -AutoSize` | Four individual and three selected hybrids on 40,003 identical standard test records | `phase4_06_seven_model_table.png` | Standard-test comparison of all seven primary detection configurations. |
+| P4-07 Performance comparison | `results/comparison/phase4/figures/precision_recall_f1_comparison.png` | Original 300-DPI precision, recall and F1 bars for all seven models | `phase4_07_performance_comparison.png` | Individual and hybrid performance at validation-selected operating thresholds. |
+| P4-08 Combined ROC curves | `results/comparison/phase4/figures/combined_roc_curves.png` | Seven continuous-score ROC curves with AUC values | `phase4_08_combined_roc.png` | Continuous threat-score ROC curves on the common standard test set. |
+| P4-09 False positive rates | `results/comparison/phase4/figures/false_positive_rate_comparison.png` | Benign false-positive rate for all seven primary configurations | `phase4_09_false_positives.png` | False-alert cost of individual and hybrid detection. |
+| P4-10 Held-out DDoS results | `Import-Csv results/unseen_attack/unseen_attack_comparison.csv | Format-Table model_display_name, unseen_attacks_detected, unseen_attacks_missed, unseen_attack_recall, known_attack_recall, false_positive_rate -AutoSize` | 10,530 DDoS records per model, detected/missed counts and known/unseen recall | `phase4_10_held_out_ddos.png` | Held-out DDoS category evaluation with the category excluded from training and validation. |
+| P4-11 Final validation selection | `Get-Content results/comparison/phase4/final_model_selection.md` | XGB + IF recommendation, separate best groups, observed RF held-out lead, costs and selection rule | `phase4_11_final_selection.png` | Final offline-dashboard recommendation based on standard validation performance; held-out results reported independently. |
+
+Additional **essential original figures**, chapter Experimental Results and Analysis:
+
+- Hybrid confusion matrices: `results/hybrid/rf_if/confusion_matrix.png`,
+  `results/hybrid/xgb_if/confusion_matrix.png`, `results/hybrid/rf_ae/confusion_matrix.png`.
+  Suggested report names: `phase4_12_rf_if_cm.png`, `phase4_13_xgb_if_cm.png`,
+  `phase4_14_rf_ae_cm.png`. Caption: **[Model] standard-test confusion matrix at the frozen validation-selected threshold.**
+- Held-out recall: `results/comparison/phase4/figures/unseen_attack_recall_comparison.png`.
+  Suggested name: `phase4_15_unseen_recall.png`. Caption: **Recall on 10,530 held-out DDoS records for seven independently calibrated configurations.**
+- Known versus held-out recall: `results/comparison/phase4/figures/known_vs_unseen_recall.png`.
+  Suggested name: `phase4_16_known_unseen.png`. Caption: **Known-attack and held-out DDoS recall within the separate withholding experiment.**
+- Recall/FPR tradeoff: `results/comparison/phase4/figures/unseen_recall_vs_false_positive_rate.png`.
+  Suggested name: `phase4_17_unseen_tradeoff.png`. Caption: **Held-out DDoS recall against benign false-positive rate; FPR uses a logarithmic axis.**
+
+Optional original images in the same comparison figures directory: accuracy,
+precision-recall curves, false negatives, training cost, inference time, attack-category
+recall and seven confusion matrices. Their filenames identify the exact metric;
+use the filename as the suggested report-copy name and describe the standard test split
+in the caption. Category supports are shown; do not generalize rare-category percentages.
+
+The separate held-out individual logs, metrics, losses and original figures are under
+`results/unseen_attack/individual/<model>/`; held-out hybrid evidence is under
+`results/unseen_attack/hybrid/<hybrid>/`. Configuration subdirectories retain every
+OR/AND/weighted candidate's metrics, reports, predictions and continuous curve tables.
+No standard model or standard preprocessing object is used to fit the held-out models.
+
+Redisplay all saved results, without retraining:
+
+```powershell
+Get-Content results/comparison/phase4/phase4_summary.md
+Get-Content results/comparison/phase4/evaluation_log.txt
+Get-Content results/comparison/phase4/research_findings.md
+Get-Content results/comparison/phase4/phase4_verification.json
+Get-Content results/unseen_attack/individual/autoencoder/training_log.txt
+```
+
+Regenerate Phase 4 figures from saved compact numerical results only:
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.regenerate_phase4_figures
+```
+
+This command loads neither raw data nor trained models. Full per-record prediction files
+and large fitted models remain local and Git-ignored. Preserve the workspace for report
+collection; committed source, hashes and compact evidence support reproducibility.
+The final sequential guide will be completed after Phase 6, including dashboard evidence.

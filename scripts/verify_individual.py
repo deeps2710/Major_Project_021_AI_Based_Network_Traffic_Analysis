@@ -24,12 +24,15 @@ def main():
         sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", choices=(*MODELS, "all"), default="all")
+    parser.add_argument("--experiment", choices=("standard", "unseen_attack"), default="standard")
     args = parser.parse_args()
     names = MODELS if args.model == "all" else (args.model,)
-    data = StandardData()
+    data = StandardData(args.experiment)
+    result_root = "results/individual" if args.experiment == "standard" else "results/unseen_attack/individual"
+    model_root = "models/individual" if args.experiment == "standard" else "models/unseen_attack/individual"
     results = {}
     for name in names:
-        directory = ROOT / "results/individual" / name
+        directory = ROOT / result_root / name
         complete = json.loads((directory / "completion.json").read_text())
         for artifact in complete["artifacts"]:
             path = ROOT / artifact["path"]
@@ -74,7 +77,7 @@ def main():
         assert metrics["training_time_seconds"] > 0 and metrics["inference_time_seconds"] > 0
         assert np.isclose(metrics["inference_throughput_records_per_second"], len(frames["test"]) / metrics["inference_time_seconds"])
         # Independently score a fixed subset from the fitted artifact; no fitting.
-        model = joblib.load(ROOT / "models/individual" / name / "model.joblib")
+        model = joblib.load(ROOT / model_root / name / "model.joblib")
         values, _, _, _ = data.split("test", scaled=name == "autoencoder")
         positions = np.linspace(0, len(values) - 1, 257, dtype=int)
         with threadpool_limits(limits=4):
@@ -103,7 +106,8 @@ def main():
     if args.model == "all":
         assert len({row["test_ids_sha256"] for row in results.values()}) == 1
         (ROOT / "results/comparison").mkdir(exist_ok=True)
-        (ROOT / "results/comparison/phase3_verification.json").write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
+        destination = "results/comparison/phase3_verification.json" if args.experiment == "standard" else "results/unseen_attack/individual_verification.json"
+        (ROOT / destination).write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

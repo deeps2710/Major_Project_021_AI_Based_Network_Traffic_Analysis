@@ -1,0 +1,84 @@
+{
+  "selection_basis": "Standard validation only: F1 descending, FPR ascending, recall descending; exact quality ties prefer fewer components as a compute-cost proxy, then fixed model ID. Test performance never changes the recommendation.",
+  "final_recommended_model": "xgb_if",
+  "best_supervised_model": "xgboost",
+  "best_unsupervised_model": "autoencoder",
+  "best_hybrid_model": "xgb_if",
+  "candidates": [
+    {
+      "model": "random_forest",
+      "model_display_name": "Random Forest",
+      "validation_f1_score": 0.9956984108017685,
+      "validation_false_positive_rate": 0.0013908205841446453,
+      "validation_recall": 0.9966511182872863,
+      "component_count": 1
+    },
+    {
+      "model": "xgboost",
+      "model_display_name": "XGBoost",
+      "validation_f1_score": 0.997490739634365,
+      "validation_false_positive_rate": 0.0009166772031862435,
+      "validation_recall": 0.9984451620619543,
+      "component_count": 1
+    },
+    {
+      "model": "isolation_forest",
+      "model_display_name": "Isolation Forest",
+      "validation_f1_score": 0.5832938147821963,
+      "validation_false_positive_rate": 0.06622202554052345,
+      "validation_recall": 0.5148905633297453,
+      "component_count": 1
+    },
+    {
+      "model": "autoencoder",
+      "model_display_name": "Autoencoder",
+      "validation_f1_score": 0.6263803265361425,
+      "validation_false_positive_rate": 0.05617018586420534,
+      "validation_recall": 0.552924291352709,
+      "component_count": 1
+    },
+    {
+      "model": "rf_if",
+      "model_display_name": "Random Forest + Isolation Forest",
+      "validation_f1_score": 0.9954496467488924,
+      "validation_false_positive_rate": 0.0008850676444556834,
+      "validation_recall": 0.9942590599210621,
+      "component_count": 2
+    },
+    {
+      "model": "xgb_if",
+      "model_display_name": "XGBoost + Isolation Forest",
+      "validation_f1_score": 0.9975503375754317,
+      "validation_false_positive_rate": 0.0008850676444556834,
+      "validation_recall": 0.9984451620619543,
+      "component_count": 2
+    },
+    {
+      "model": "rf_ae",
+      "model_display_name": "Random Forest + Autoencoder",
+      "validation_f1_score": 0.9953922565974508,
+      "validation_false_positive_rate": 0.001043115438108484,
+      "validation_recall": 0.9947374715943069,
+      "component_count": 2
+    }
+  ],
+  "frozen_at_utc": "2026-11-28T23:13:04.641576+00:00",
+  "selected_before_comprehensive_test_comparison": true,
+  "best_observed_unseen_attack_detection_model": "random_forest",
+  "best_observed_unseen_attack_recall": 0.6364672364672365,
+  "unseen_ranking_is_descriptive_test_evidence_only": true,
+  "held_out_category": "DDoS",
+  "selected_model_measured_inference_seconds": 0.21208659998956136,
+  "dashboard_implemented": false,
+  "scope": "Offline CICIDS2017-compatible CSV inference; no real-world zero-day guarantee.",
+  "deployment_artifacts": {
+    "preprocessor": "models/preprocessing/standard.joblib",
+    "feature_schema": "results/dataset/standard_feature_schema.json",
+    "components": {
+      "xgboost": "models/individual/xgboost/model.joblib",
+      "isolation_forest": "models/individual/isolation_forest/model.joblib"
+    },
+    "operating_configuration": "results/hybrid/xgb_if/frozen_configuration.json",
+    "models_are_local_git_ignored": true
+  }
+}

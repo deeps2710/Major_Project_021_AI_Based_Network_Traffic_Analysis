@@ -1,0 +1,14 @@
+SKIP Random Forest: verified completed results; no retraining.
+SKIP Isolation Forest: verified completed results; no retraining.
+SKIP XGBoost: verified completed results; no retraining.
+SKIP Autoencoder: verified completed results; no retraining.
+SKIP Random Forest: verified completed results; no retraining.
+SKIP Isolation Forest: verified completed results; no retraining.
+SKIP XGBoost: verified completed results; no retraining.
+SKIP Autoencoder: verified completed results; no retraining.
+SKIP standard/rf_if: verified completed experiment
+SKIP standard/xgb_if: verified completed experiment
+SKIP standard/rf_ae: verified completed experiment
+SKIP unseen_attack/rf_if: verified completed experiment
+SKIP unseen_attack/xgb_if: verified completed experiment
+SKIP unseen_attack/rf_ae: verified completed experiment

@@ -1,0 +1,10 @@
+{
+  "best_iteration": 159,
+  "best_validation_logloss": 0.00667952258733623,
+  "training_time_seconds": 9.893413300000248,
+  "signature": "eec0f9f4f3fc1be8f51cd8fe04135d7abb047420ae35af7862bfa348f79bac58",
+  "model_sha256": "308c46e353b19acd193a3c9dc260e459a28cf094d8d08e586816b5b4d9fb3bb2",
+  "fitted_record_ids_sha256": "e92610c829b993a4373ecb7f30d874f115481283b941aa290b6beb0e603da76b",
+  "num_training_records": 113682,
+  "benign_training_only": false
+}

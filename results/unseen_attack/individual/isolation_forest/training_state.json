@@ -1,0 +1,8 @@
+{
+  "training_time_seconds": 1.251650399994105,
+  "signature": "61e386edf1494a48f828ffbdd5b64712e03495180ccf77f832fcf7e2113fee75",
+  "model_sha256": "7767a805e4a9cb8ecbc2258d639dd99fbbf80652d2668c66107f4c3df314413d",
+  "fitted_record_ids_sha256": "b45c7da89472626b476794b66a04677271524a5eb3d82381892eb9ab8383b559",
+  "num_training_records": 94909,
+  "benign_training_only": true
+}

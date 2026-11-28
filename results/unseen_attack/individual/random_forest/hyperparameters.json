@@ -1,0 +1,13 @@
+{
+  "random_state": 42,
+  "cpu_workers": 4,
+  "input_features": 69,
+  "n_estimators": 120,
+  "max_depth": 20,
+  "min_samples_leaf": 2,
+  "max_features": "sqrt",
+  "class_weight": "balanced_subsample",
+  "max_samples": 0.8,
+  "bootstrap": true,
+  "training_population": "all labeled unseen_attack training records"
+}

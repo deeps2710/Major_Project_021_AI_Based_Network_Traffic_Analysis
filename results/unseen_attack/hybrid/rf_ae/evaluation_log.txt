@@ -1,0 +1,3 @@
+2026-11-28T23:12:40.021498+00:00 START Random Forest + Autoencoder (unseen_attack); reuse ('random_forest', 'autoencoder'); validation=37,891
+2026-11-28T23:12:44.197892+00:00 FROZEN weighted_075; validation F1=99.5042%; configuration search=4.170s
+2026-11-28T23:12:50.029534+00:00 COMPLETE rf_ae: weighted_075, test F1=86.8998%, recall=77.0174%, FPR=0.1264%, combined scoring=0.191241s; results/unseen_attack/hybrid/rf_ae

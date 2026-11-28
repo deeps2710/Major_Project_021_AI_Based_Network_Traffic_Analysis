@@ -1,0 +1,21 @@
+{
+  "configuration_id": "and",
+  "strategy": "and",
+  "supervised_weight": null,
+  "accuracy": 0.9120107677284843,
+  "precision": 0.9993162393162394,
+  "recall": 0.46730615507593926,
+  "f1_score": 0.6368191721132898,
+  "specificity": 0.9999367808825389,
+  "balanced_accuracy": 0.7336214679792391,
+  "roc_auc": 0.8234107845851274,
+  "average_precision": 0.6850345964980078,
+  "false_positive_rate": 6.321911746112024e-05,
+  "false_negative_rate": 0.5326938449240608,
+  "true_positives": 2923,
+  "true_negatives": 31634,
+  "false_positives": 2,
+  "false_negatives": 3332,
+  "selected_threshold": 0.0,
+  "records": 37891
+}

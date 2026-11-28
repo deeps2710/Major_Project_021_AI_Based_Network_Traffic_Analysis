@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+      BENIGN   0.886524  0.949267  0.916823     31636
+      ATTACK   0.889706  0.771068  0.826149     16791
+
+    accuracy                       0.887480     48427
+   macro avg   0.888115  0.860167  0.871486     48427
+weighted avg   0.887627  0.887480  0.885384     48427

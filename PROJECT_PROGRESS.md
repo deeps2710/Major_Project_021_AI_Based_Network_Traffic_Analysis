@@ -54,7 +54,7 @@ The former native-library restriction did not reproduce in Phase 3; no security
 settings were changed. See `results/comparison/environment_phase3.json`.
 Use `.venv/Scripts/python.exe`; the global Windows alias is broken.
 
-## Phase 3: completed
+## Phase 3: completed and pushed (`946e692`)
 
 Four real fits completed sequentially: RF, IF, XGBoost, Autoencoder. Each experiment
 saved its outputs and updated this progress record immediately. Verification recomputed
@@ -66,12 +66,33 @@ group. The latter still misses 45.48% of attacks at its validation-selected thre
 No final overall model selection or held-out evaluation was performed in Phase 3.
 Full results and timing definitions: `results/comparison/individual_model_comparison.md`.
 
+## Phase 4: completed
+
+Three standard hybrids reuse Phase 3 models. Four new held-out-category individual
+fits and three held-out hybrids also completed. All 30 OR/AND/weighted configurations
+are preserved across the two experiments. Fresh held-out preprocessing fits only
+113,682 training rows; DDoS is absent from training and validation. All seven models
+share the 48,427 held-out-experiment test records, including 10,530 DDoS flows.
+
+Validation selected weighted fusion (0.75 supervised / 0.25 anomaly) for all hybrids.
+XGBoost + Isolation Forest is recommended for the future dashboard by standard
+validation F1. Its advantage over XGBoost is very small, with higher inference cost.
+Random Forest has the highest observed held-out DDoS recall; that separate test
+finding did not change the standard recommendation. Full numerical findings and
+limitations: `results/comparison/phase4/phase4_summary.md`.
+
+All individual artifacts and 30 fusion configurations passed recomputation checks.
+Nine unit tests passed. The 79 Phase 4 figures were checked for 300-DPI metadata and
+visually reviewed; a crowded comparison legend was corrected without changing data.
+Training, prediction, threshold and configuration evidence remains saved separately.
+No experiments are incomplete. No dashboard was implemented in Phase 4.
+
 ## Remaining work
 
-The user authorized Phase 4 after the Phase 3 commit and push: three hybrids, separate
-held-out-category fits, seven-model comparison and validation-based final recommendation.
-Dashboard implementation remains outside Phase 4. Screenshots will be collected by the
-user after Phase 6; logs, numerical evidence and original figures are retained now.
+Stop after Phase 4. Dashboard and final integration/report work await their phase
+instructions. The user will collect screenshots after Phase 6; no intermediate
+screenshots are requested. The accumulating guide supplies exact saved logs, paths,
+original figures, captions, expected output, chapter and essential/optional status.
 
 ## Reproduction
 
@@ -99,3 +120,24 @@ Each row is updated only after that model's artifacts and figures are saved. No 
 Results: `results/individual/<model>/`. Models and full per-record predictions remain local; compact metrics, curve data, figures and provenance are tracked.
 The standard 40,003 test record IDs are identical across models. IF/AE fit only benign training rows; validation labels calibrate their anomaly thresholds.
 <!-- PHASE3_RESULTS_END -->
+
+<!-- PHASE4_RESULTS_START -->
+## Phase 4 persisted experiments
+
+Rows appear after outputs are saved; standard Phase 3 evidence is preserved separately.
+
+| Experiment | Model | Status | Test F1 | Test FPR |
+| --- | --- | --- | ---: | ---: |
+| standard | Random Forest + Autoencoder | Completed | 99.61% | 0.136% |
+| standard | Random Forest + Isolation Forest | Completed | 99.58% | 0.133% |
+| standard | XGBoost + Isolation Forest | Completed | 99.64% | 0.123% |
+| unseen_attack | Autoencoder | Completed | 69.36% | 2.497% |
+| unseen_attack | Isolation Forest | Completed | 61.98% | 4.915% |
+| unseen_attack | Random Forest | Completed | 86.92% | 0.168% |
+| unseen_attack | XGBoost | Completed | 85.96% | 0.107% |
+| unseen_attack | Random Forest + Autoencoder | Completed | 86.90% | 0.126% |
+| unseen_attack | Random Forest + Isolation Forest | Completed | 86.89% | 0.120% |
+| unseen_attack | XGBoost + Isolation Forest | Completed | 86.65% | 0.120% |
+
+Full configuration and prediction evidence is in each experiment directory. Only validation selects operating settings.
+<!-- PHASE4_RESULTS_END -->

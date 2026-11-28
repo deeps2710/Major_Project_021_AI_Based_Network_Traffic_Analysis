@@ -43,7 +43,11 @@ def save_csv(frame, path):
     frame.to_csv(path, index=False, float_format="%.17g", lineterminator="\n")
 
 
-def update_progress():
+def update_progress(experiment="standard"):
+    if experiment != "standard":
+        from src.evaluation.phase4_artifacts import update_progress as update_phase4
+        update_phase4()
+        return
     rows = []
     for name in MODELS:
         path = ROOT / "results/individual" / name / "metrics.json"
@@ -71,8 +75,11 @@ def update_progress():
 
 
 def run_model(name, data, workers=4):
-    output = ROOT / "results/individual" / name
-    model_dir = ROOT / "models/individual" / name
+    experiment = data.experiment
+    result_root = "results/individual" if experiment == "standard" else "results/unseen_attack/individual"
+    fitted_root = "models/individual" if experiment == "standard" else "models/unseen_attack/individual"
+    output = ROOT / result_root / name
+    model_dir = ROOT / fitted_root / name
     output.mkdir(parents=True, exist_ok=True)
     model_dir.mkdir(parents=True, exist_ok=True)
     log_path = output / "training_log.txt"
@@ -87,6 +94,8 @@ def run_model(name, data, workers=4):
     train_x, train_y, train_meta, train_prep_time = data.split("train", scaled)
     validation_x, validation_y, validation_meta, val_prep_time = data.split("validation", scaled)
     params = configuration(name, train_y, workers)
+    if experiment != "standard":
+        params = {k: v.replace("standard", "unseen_attack") if isinstance(v, str) else v for k, v in params.items()}
     if len(data.feature_names) != params["input_features"]:
         raise ValueError("Model configuration must match the verified input feature count")
     signature = hashlib.sha256(json.dumps({"model": name, "hyperparameters": params,
@@ -230,8 +239,9 @@ def run_model(name, data, workers=4):
     provenance = {
         "model": name, "seed": 42, "cpu_workers": workers, "data_artifact_sha256": data.artifact_hashes,
         "split_record_ids_sha256": data.split_hashes, "fitted_record_ids_sha256": ids_hash(fit_ids),
-        "preprocessing": "models/preprocessing/standard.joblib (unchanged Phase 2 object)",
-        "preprocessing_fit_population": "all standard training rows, reused; detector fit population is specified separately",
+        "experiment": experiment,
+        "preprocessing": data.preprocessing_path,
+        "preprocessing_fit_population": f"all {experiment} training rows only; detector fit population is specified separately",
         "detector_fit_population": params["training_population"], "input_features": data.feature_names,
         "source_commit_at_start": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
         "source_sha256": {str(p.relative_to(ROOT)).replace("\\", "/"): file_hash(p) for p in
@@ -245,7 +255,7 @@ def run_model(name, data, workers=4):
     generate_model_figures(output)
     text = f"""# {DISPLAY[name]} individual experiment
 
-Completed on the prepared standard split; ATTACK is the positive class. No hybrid or unseen-category performance is measured here.
+Completed on the prepared {experiment} split; ATTACK is the positive class. This file reports overall individual metrics; category-specific held-out results are reported separately in Phase 4.
 
 - Detector training records: {len(fit_x):,}; validation: {len(validation_y):,}; test: {len(test_y):,}; features: {len(data.feature_names)}.
 - Fit population: {params['training_population']}.
@@ -258,22 +268,22 @@ Completed on the prepared standard split; ATTACK is the positive class. No hybri
 
 {TIMING}
 
-The saved Phase 2 standard preprocessor is reused without refitting. IF/AE detector fitting uses benign rows only; validation labels are used to calibrate anomaly thresholds, so this is not a label-free end-to-end evaluation. The Autoencoder also uses independent benign validation for early stopping. No test labels influence training, early stopping or threshold selection.
+Preprocessing: `{data.preprocessing_path}`, fitted on this experiment's training rows only. IF/AE detector fitting uses benign rows only; validation labels are used to calibrate anomaly thresholds, so this is not a label-free end-to-end evaluation. The Autoencoder also uses independent benign validation for early stopping. No test labels influence training, early stopping or threshold selection.
 
 Full predictions and fitted detectors are retained locally and ignored by Git. Their hashes are in completion.json. Compact curve tables, histograms, metrics, training history and provenance are tracked. Figures can be regenerated without models/prediction files using:
 
 ```powershell
-.\\.venv\\Scripts\\python.exe -m scripts.train_individual --model {name} --regenerate-figures
+.\\.venv\\Scripts\\python.exe -m scripts.train_individual --model {name} --experiment {experiment} --regenerate-figures
 ```
 
 To execute/resume this experiment, omit `--regenerate-figures`. A completed run is verified and skipped; a saved training checkpoint avoids refitting. Related-flow/day correlation may remain despite exact duplicate separation. Rare-category supports are small, and standard-split results do not establish unseen-attack performance or final system selection.
 """
     (output / "experiment_summary.md").write_text(text, encoding="utf-8")
-    log(f"COMPLETE {DISPLAY[name]}: precision={metrics['precision']:.4%}; recall={metrics['recall']:.4%}; F1={metrics['f1_score']:.4%}; FPR={metrics['false_positive_rate']:.4%}; threshold={threshold:.8g}; fit={details['training_time_seconds']:.3f}s; inference={inference_time:.6f}s; saved results/individual/{name}/")
+    log(f"COMPLETE {DISPLAY[name]} ({experiment}): precision={metrics['precision']:.4%}; recall={metrics['recall']:.4%}; F1={metrics['f1_score']:.4%}; FPR={metrics['false_positive_rate']:.4%}; threshold={threshold:.8g}; fit={details['training_time_seconds']:.3f}s; inference={inference_time:.6f}s; saved {result_root}/{name}/")
     artifacts = [model_path, *sorted(p for p in output.iterdir() if p.is_file() and p.name not in ("completion.json", "training_log.txt"))]
     write_json(completed, {"signature": signature, "model": name, "artifacts": [
         {"path": p.relative_to(ROOT).as_posix(), "bytes": p.stat().st_size, "sha256": file_hash(p)} for p in artifacts]})
-    update_progress()
+    update_progress(experiment)
     return metrics
 
 
@@ -284,13 +294,15 @@ def main():
     parser.add_argument("--model", choices=(*MODELS, "all"), required=True)
     parser.add_argument("--workers", type=int, default=4, choices=range(1, 5))
     parser.add_argument("--regenerate-figures", action="store_true")
+    parser.add_argument("--experiment", choices=("standard", "unseen_attack"), default="standard")
     args = parser.parse_args()
     names = MODELS if args.model == "all" else (args.model,)
     if args.regenerate_figures:
         for name in names:
-            generate_model_figures(ROOT / "results/individual" / name)
+            result_root = "results/individual" if args.experiment == "standard" else "results/unseen_attack/individual"
+            generate_model_figures(ROOT / result_root / name)
         return
-    data = StandardData()
+    data = StandardData(args.experiment)
     for name in names:
         run_model(name, data, args.workers)
 

@@ -38,7 +38,7 @@ These scores must not be presented as unseen-attack performance or final model s
 
 Threshold optimization belongs to validation for these seven configurations;
 unseen-category evaluation belongs in `results/unseen_attack/`, and common-split
-comparisons in `results/comparison/`. The four individual runs completed in Phase 3. The three hybrid destinations remain pending.
+comparisons in `results/comparison/`. The four individual runs completed in Phase 3. The three standard hybrids and their separately trained held-out counterparts completed in Phase 4.
 
 Each future run must record its ID, time, code commit, environment lock, dataset hashes,
 sampling settings, seed, original attack categories, train/validation/test membership,
@@ -64,7 +64,7 @@ recorded in `results/dataset/dataset_manifest.json`. Large local arrays/manifest
 reconstructed with `python -m scripts.prepare_dataset`; verify with
 `python -m scripts.verify_dataset --check-raw`. Small preprocessing objects and a
 dashboard fixture are retained in Git. Figures and `eda_*.csv` data are dataset EDA,
-not model performance evidence. The four individual models subsequently completed in Phase 3; hybrid experiments remain pending.
+not model performance evidence. The four individual models subsequently completed in Phase 3; the three hybrid combinations subsequently completed in Phase 4.
 
 The held-out category was chosen by a predeclared availability rule before fitting
 preprocessing. Unseen test contains benign, known-attack and held-out-attack records.
@@ -104,3 +104,47 @@ Redisplay without fitting: `Get-Content results/individual/<model>/training_log.
 and `Get-Content results/comparison/individual_model_comparison.md`.
 Regenerate plots: `python -m scripts.train_individual --model all --regenerate-figures`
 and `python -m scripts.compare_individual`.
+
+<!-- PHASE4_RESULTS_START -->
+## Phase 4 persisted experiments
+
+Rows appear after outputs are saved; standard Phase 3 evidence is preserved separately.
+
+| Experiment | Model | Status | Test F1 | Test FPR |
+| --- | --- | --- | ---: | ---: |
+| standard | Random Forest + Autoencoder | Completed | 99.61% | 0.136% |
+| standard | Random Forest + Isolation Forest | Completed | 99.58% | 0.133% |
+| standard | XGBoost + Isolation Forest | Completed | 99.64% | 0.123% |
+| unseen_attack | Autoencoder | Completed | 69.36% | 2.497% |
+| unseen_attack | Isolation Forest | Completed | 61.98% | 4.915% |
+| unseen_attack | Random Forest | Completed | 86.92% | 0.168% |
+| unseen_attack | XGBoost | Completed | 85.96% | 0.107% |
+| unseen_attack | Random Forest + Autoencoder | Completed | 86.90% | 0.126% |
+| unseen_attack | Random Forest + Isolation Forest | Completed | 86.89% | 0.120% |
+| unseen_attack | XGBoost + Isolation Forest | Completed | 86.65% | 0.120% |
+
+Full configuration and prediction evidence is in each experiment directory. Only validation selects operating settings.
+<!-- PHASE4_RESULTS_END -->
+
+## Phase 4 experiment records
+
+| IDs | Population | Evidence |
+| --- | --- | --- |
+| HYB-RF-IF, HYB-XGB-IF, HYB-RF-AE | Standard, reused Phase 3 components | `results/hybrid/<hybrid>/` |
+| UNSEEN-IND-RF, UNSEEN-IND-IF, UNSEEN-IND-XGB, UNSEEN-IND-AE | Fresh fits without DDoS in training/validation | `results/unseen_attack/individual/<model>/` |
+| UNSEEN-HYB-RF-IF, UNSEEN-HYB-XGB-IF, UNSEEN-HYB-RF-AE | Reused held-out-experiment components | `results/unseen_attack/hybrid/<hybrid>/` |
+| COMP-PHASE4 | Exactly seven primary configurations per experiment | `results/comparison/phase4/` |
+
+Each hybrid retains five candidate configurations; each candidate has validation/test
+metrics, predictions, classification reports and continuous ROC/PR source tables.
+`frozen_configuration.json` records normalization, original component thresholds,
+all weights/thresholds, selection rule, freeze timestamp and component provenance.
+`completion.json` hashes local and tracked evidence. Logs and checkpointed individual
+fits remain accessible; no Phase 3 result was replaced.
+
+Validation recommendation: XGBoost + Isolation Forest. Descriptive best held-out
+DDoS recall: Random Forest. These answer different research questions; the latter
+does not influence standard model selection. See `final_model_selection.json`,
+`research_findings.md`, `experimental_protocol.md`, and `phase4_verification.json`
+in the Phase 4 comparison directory. Nine unit tests and full artifact/metric audits
+passed; none of the requested experiments remain incomplete.

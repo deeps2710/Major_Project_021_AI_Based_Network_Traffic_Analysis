@@ -1,0 +1,19 @@
+{
+  "random_state": 42,
+  "cpu_workers": 4,
+  "input_features": 69,
+  "n_estimators": 160,
+  "max_depth": 5,
+  "learning_rate": 0.08,
+  "min_child_weight": 3,
+  "subsample": 0.8,
+  "colsample_bytree": 0.8,
+  "reg_lambda": 1.0,
+  "objective": "binary:logistic",
+  "tree_method": "hist",
+  "device": "cpu",
+  "eval_metric": "logloss",
+  "early_stopping_rounds": 15,
+  "scale_pos_weight": 5.055611782879668,
+  "training_population": "all labeled unseen_attack training records"
+}

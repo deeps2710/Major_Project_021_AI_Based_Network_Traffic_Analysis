@@ -1,0 +1,382 @@
+{
+  "experiment": "standard",
+  "model": "rf_ae",
+  "completed_at_utc": "2026-11-28T23:12:13.863544+00:00",
+  "source_sha256": {
+    "scripts/evaluate_hybrids.py": "e0766d4bc262215a3aaca6b682775dd23fe1174f993f8b85edee8ac033169b25",
+    "src/models/hybrid.py": "18eaa886bc43eba024aa1f036c7e480be31e2a09ab01d1d9746b91ef931e6e64",
+    "src/evaluation/metrics.py": "0494d884b628f7ed24b877bf412b450871bf0356fc0fc8b42f24dee6447e606b"
+  },
+  "artifacts": [
+    {
+      "path": "results/hybrid/rf_ae/classification_report.csv",
+      "bytes": 349,
+      "sha256": "56ddbf0af9c284834fa64477cb7f3726b2e7069c46acb349dd29c4f6b155ed6a"
+    },
+    {
+      "path": "results/hybrid/rf_ae/classification_report.txt",
+      "bytes": 334,
+      "sha256": "d7d63d6f31a065710dc88b77aa7316b83731133c502e7c7006c7454f77efe13f"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/and/classification_report.csv",
+      "bytes": 349,
+      "sha256": "4006af096876ca840ae7fcf7765c48bc0366820a30125abbe64757dcad1dec2f"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/and/classification_report.txt",
+      "bytes": 334,
+      "sha256": "94c4d3c002d1e9cba3ecee8fad8a5ae64eba928409dd582b0b4c45fe2513b4a5"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/and/configuration.json",
+      "bytes": 719,
+      "sha256": "ce34c4ec8ce87eb0f2f6bb1fa3b9f58851236fdd1c4d1090f76b1dc400d534ed"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/and/metrics.json",
+      "bytes": 782,
+      "sha256": "92940c80c27dec1380c8f6bbea4d1470d7567397b37ac2adee2113d298943343"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/and/precision_recall_curve_data.csv",
+      "bytes": 575681,
+      "sha256": "c2582c3a49c42740778fb9c53bcb37cd8d1efb9c287a51598979004227fd3769"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/and/roc_curve_data.csv",
+      "bytes": 57420,
+      "sha256": "5f93503ed577abf037a7903e4a81618cba732e8997926d11ec72a7bcfda25393"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/and/test_predictions.csv",
+      "bytes": 3551066,
+      "sha256": "4eb2d848af2be18ea339280112864f6b4071da3558df237dc8c890022910929d"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/and/threshold_analysis.csv",
+      "bytes": 492,
+      "sha256": "e8ec8a2902dd855bd10512da1eb67485bbe572284a387999dcc31942cc33b20a"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/and/validation_metrics.json",
+      "bytes": 639,
+      "sha256": "f9ba9bfdb19e57373bc7d63e8f3e1ea2780ac8e7c097df88a99b423b55662938"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/and/validation_predictions.csv",
+      "bytes": 3551543,
+      "sha256": "8b84da8a38d0acb8a92f8f35fcbb66f04cdac87ee973dd91eb42756556471cd6"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/or/classification_report.csv",
+      "bytes": 348,
+      "sha256": "2de4a9aec1e209c4281f74018bea97d46c6194be3e0be4f10092793e17e57e76"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/or/classification_report.txt",
+      "bytes": 334,
+      "sha256": "34a30cf34489e78c04f359a420b73f9c7742decd5f1a26df0088857dc026cc18"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/or/configuration.json",
+      "bytes": 717,
+      "sha256": "2e175e370b0f9301b8df0f92f7163efff77c547bbcfd395b92a61e4d2396691b"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/or/metrics.json",
+      "bytes": 782,
+      "sha256": "89b0a1b8045549267fa3c9769628c7499b7800c437404917fc4d6122bc8aeab4"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/or/precision_recall_curve_data.csv",
+      "bytes": 1903136,
+      "sha256": "7df0429610b5cfd8c74ddb13aa5818302a2e33ca733e2105340e7ac4430f179c"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/or/roc_curve_data.csv",
+      "bytes": 39803,
+      "sha256": "4a07d7576af897b7a94125319d99912a75abe53a97d537481a5283801481de4b"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/or/test_predictions.csv",
+      "bytes": 3569670,
+      "sha256": "1850488ec840087916d136273fc5c73b7b14dfdc4d529546692e5b03a4d3cb6f"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/or/threshold_analysis.csv",
+      "bytes": 492,
+      "sha256": "52e6af1bb316b116847ad0c68b8d074a291eecf0dfd9beae11c8a41d6f941fac"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/or/validation_metrics.json",
+      "bytes": 639,
+      "sha256": "d4809f40a7a41a69b7a5d12aa778173e11e5baea7ad2a81574deea42bb13b529"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/or/validation_predictions.csv",
+      "bytes": 3570171,
+      "sha256": "a6fc57486105e1686c81b2f225602a11e08f90908c54a5a0bd8e542a912cc2f1"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_025/classification_report.csv",
+      "bytes": 350,
+      "sha256": "d57afd24056af23c750f154df2b5e38a13db82de70f89caec38a5746baeb0ca9"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_025/classification_report.txt",
+      "bytes": 334,
+      "sha256": "abfccaf97a2a4aceff2fb45c7a5382e11a8ed0bfad13fdd2d761232e538750b7"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_025/configuration.json",
+      "bytes": 733,
+      "sha256": "2b4773d73de27f4b600d4e6ccc70d4cf76920cdbe7ea3e5ff38dafd52dd47af8"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_025/metrics.json",
+      "bytes": 794,
+      "sha256": "1889b0d46756e58daf00ba7deb822e4df1ac53bd7d38e3ca6c79e98258f7d5c4"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_025/precision_recall_curve_data.csv",
+      "bytes": 1951363,
+      "sha256": "8d28ebdc44d61c97cd12b56fae5c2bf2c469ed4eb98902984d640712bfa89360"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_025/roc_curve_data.csv",
+      "bytes": 25687,
+      "sha256": "a04356f696fd7ca47a77eb18d763aafef40c90115295ef7ea0cdfb2ed05d64e7"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_025/test_predictions.csv",
+      "bytes": 3566718,
+      "sha256": "d3a674224842e83876ff910ff20561d1e4952b3fb2ee589fdadab1addd886fc1"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_025/threshold_analysis.csv",
+      "bytes": 17115,
+      "sha256": "f11794bb46b900d9d796c6ab80d342addea751b5de725654692281c664831a33"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_025/validation_metrics.json",
+      "bytes": 656,
+      "sha256": "24dd8033adf8f3f6fa84ff9f59c709b3aa324dd5c073ad285a77f2ae94228ca8"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_025/validation_predictions.csv",
+      "bytes": 3566519,
+      "sha256": "b1688fdd8747e5718681d2a906c868a165886ce3798f1ef03d6ea204d1a93dfa"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_050/classification_report.csv",
+      "bytes": 349,
+      "sha256": "912cdef1acb4bdcbc9c067b7b49924150fa3854f474f07221b0e399baeeb372b"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_050/classification_report.txt",
+      "bytes": 334,
+      "sha256": "7f772f14ba7641b39131b01224af70e9d2039836cdb9e6b0c6df4ac62e445665"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_050/configuration.json",
+      "bytes": 731,
+      "sha256": "e3c3cc2deeb07bc1554ba1aedcb655d05720dcaa90851dd2c69efa3a5fce0bde"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_050/metrics.json",
+      "bytes": 794,
+      "sha256": "73fdb86b9524125a0a29d33c6b747febf4eb6a50312dc92621f019ed4b864625"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_050/precision_recall_curve_data.csv",
+      "bytes": 1919088,
+      "sha256": "1cbbed71c48d4b04426be03ef845129622a7dbb4d835dd3cff2223f03d4326e4"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_050/roc_curve_data.csv",
+      "bytes": 10776,
+      "sha256": "199afcb07e83febc6018b60de4be3c7d91e49a70138f79208b2e9749c619a1b1"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_050/test_predictions.csv",
+      "bytes": 3569203,
+      "sha256": "f78af1f72c82d67612eb202443d7fcc01e9d7da5fddd611bf8c28de7d04ecfe4"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_050/threshold_analysis.csv",
+      "bytes": 16630,
+      "sha256": "0ccc813050ab8a5332bef07f0cb18f15b61703e3e68a8328536a7ed32410fcb6"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_050/validation_metrics.json",
+      "bytes": 652,
+      "sha256": "ea127752e2f56eed66a19b7acbfc5518d1827f7fbdd9ea60ff85847b7637089b"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_050/validation_predictions.csv",
+      "bytes": 3568749,
+      "sha256": "2870f459415006f2131012a4bc1c1d61c6827f2eaecda0f76009a292ab4143d7"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_075/classification_report.csv",
+      "bytes": 349,
+      "sha256": "56ddbf0af9c284834fa64477cb7f3726b2e7069c46acb349dd29c4f6b155ed6a"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_075/classification_report.txt",
+      "bytes": 334,
+      "sha256": "d7d63d6f31a065710dc88b77aa7316b83731133c502e7c7006c7454f77efe13f"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_075/configuration.json",
+      "bytes": 734,
+      "sha256": "34eabd382ec8829c1703d8d8625f5c07259516f2661ce04779d9389574126675"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_075/metrics.json",
+      "bytes": 791,
+      "sha256": "1161243fdf18927684a5dd4c2f38531c967cacc3f58f798afa1ec1c2b8305d1e"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_075/precision_recall_curve_data.csv",
+      "bytes": 1858244,
+      "sha256": "243d0bbafd805c90da4bb0df8213bdd30bab8def84b2bb9eef330a2b48e92169"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_075/roc_curve_data.csv",
+      "bytes": 7420,
+      "sha256": "3ed752e1f921e669329487e702ef01486ad01dd7dc1852e8b9a476716eabf449"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_075/test_predictions.csv",
+      "bytes": 3572683,
+      "sha256": "f266df54f0f3c566c8a4374d5e526876cf24318a93d425df21ed69a772e2cabc"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_075/threshold_analysis.csv",
+      "bytes": 16584,
+      "sha256": "164cc8e40f787a34418845503004c3401c799dda121efb05bb3bcfe4283c45ab"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_075/validation_metrics.json",
+      "bytes": 655,
+      "sha256": "ac7ed2f434eeeb33228108806b37c556f3864af330278df2508c9dac2f6071f2"
+    },
+    {
+      "path": "results/hybrid/rf_ae/configurations/weighted_075/validation_predictions.csv",
+      "bytes": 3572315,
+      "sha256": "7000e612808706f918d2cbe2bdd0338d31ac4b131419baff359a23175e873e6a"
+    },
+    {
+      "path": "results/hybrid/rf_ae/confusion_matrix.png",
+      "bytes": 89693,
+      "sha256": "c400c5d3309253341febbaf02d6280a6cc43a4326c76daeb7860a5990f412c43"
+    },
+    {
+      "path": "results/hybrid/rf_ae/evaluation_log.txt",
+      "bytes": 406,
+      "sha256": "aaeb05ab4853bf0b2c31a80f08c473c104b61f010400070a73183f02f4c671cc"
+    },
+    {
+      "path": "results/hybrid/rf_ae/experiment_summary.md",
+      "bytes": 1279,
+      "sha256": "764cc2a546e658a5c801a74642548f1353ab71b224221e3d496381d3bf556da7"
+    },
+    {
+      "path": "results/hybrid/rf_ae/frozen_configuration.json",
+      "bytes": 5533,
+      "sha256": "3e07c760792baac68d02d7937e2d939ce2057510aa911021df66dd173f2f9afc"
+    },
+    {
+      "path": "results/hybrid/rf_ae/fusion_strategy_comparison.png",
+      "bytes": 131401,
+      "sha256": "47bb50cc9727edc9b4e12db482194068dd7a9f6cc39883a9e2103a6279c56b42"
+    },
+    {
+      "path": "results/hybrid/rf_ae/hyperparameters.json",
+      "bytes": 734,
+      "sha256": "34eabd382ec8829c1703d8d8625f5c07259516f2661ce04779d9389574126675"
+    },
+    {
+      "path": "results/hybrid/rf_ae/metrics.csv",
+      "bytes": 1456,
+      "sha256": "9534c4b32727677205147330cab7167ea27076f3ddf6f0f50a1394f57ab65c02"
+    },
+    {
+      "path": "results/hybrid/rf_ae/metrics.json",
+      "bytes": 1902,
+      "sha256": "7258a243bdc4b464b0aac228787f650840c03e4acfad2c4cbcbc6958aec9c37c"
+    },
+    {
+      "path": "results/hybrid/rf_ae/normalization.json",
+      "bytes": 445,
+      "sha256": "ea8dba0c13e6c8cf9d0e5a5e28aab3fcb98ba541b21e82259804920c20b5ea16"
+    },
+    {
+      "path": "results/hybrid/rf_ae/performance_metrics.png",
+      "bytes": 120026,
+      "sha256": "163cadb0dc136961a95c445b3f4d9dcdf71bdfd65d46843a6b23cfc67dee4daa"
+    },
+    {
+      "path": "results/hybrid/rf_ae/precision_recall_curve.png",
+      "bytes": 100703,
+      "sha256": "ea06de299bcc92ef228a0134f37cf935d47710a671545edff8bf89deda2a6e4f"
+    },
+    {
+      "path": "results/hybrid/rf_ae/precision_recall_curve_data.csv",
+      "bytes": 1858244,
+      "sha256": "243d0bbafd805c90da4bb0df8213bdd30bab8def84b2bb9eef330a2b48e92169"
+    },
+    {
+      "path": "results/hybrid/rf_ae/roc_curve.png",
+      "bytes": 117322,
+      "sha256": "841bd7ccae46c191f6e1573bd3a169019014182ac6ecfb9be690046ac9d98cd9"
+    },
+    {
+      "path": "results/hybrid/rf_ae/roc_curve_data.csv",
+      "bytes": 7420,
+      "sha256": "3ed752e1f921e669329487e702ef01486ad01dd7dc1852e8b9a476716eabf449"
+    },
+    {
+      "path": "results/hybrid/rf_ae/test_configurations.csv",
+      "bytes": 1866,
+      "sha256": "3dfe4b5837b640b87d4ddaf1f3f17c7d09b499f4d2e5c64fefddb0bea20e4e58"
+    },
+    {
+      "path": "results/hybrid/rf_ae/test_predictions.csv",
+      "bytes": 3572683,
+      "sha256": "f266df54f0f3c566c8a4374d5e526876cf24318a93d425df21ed69a772e2cabc"
+    },
+    {
+      "path": "results/hybrid/rf_ae/threshold_analysis.csv",
+      "bytes": 16584,
+      "sha256": "164cc8e40f787a34418845503004c3401c799dda121efb05bb3bcfe4283c45ab"
+    },
+    {
+      "path": "results/hybrid/rf_ae/threshold_analysis.png",
+      "bytes": 163702,
+      "sha256": "301ed49f9bd3c8057a0f27f80b7c8d306145b3974b5765cfabc926f8f5726f89"
+    },
+    {
+      "path": "results/hybrid/rf_ae/validation_configurations.csv",
+      "bytes": 1555,
+      "sha256": "e8f50e5330abfa5390833dca042249b357072ad33d02988211793828f9787e5f"
+    },
+    {
+      "path": "results/hybrid/rf_ae/validation_metrics.json",
+      "bytes": 716,
+      "sha256": "ae7d35e5b1ce8f3ead2aca760b894ede34f2dc5900e4373a6441ecbb4e08d24b"
+    },
+    {
+      "path": "results/hybrid/rf_ae/validation_predictions.csv",
+      "bytes": 3572315,
+      "sha256": "7000e612808706f918d2cbe2bdd0338d31ac4b131419baff359a23175e873e6a"
+    },
+    {
+      "path": "results/hybrid/rf_ae/weight_threshold_comparison.png",
+      "bytes": 213019,
+      "sha256": "b93be0a892c0d6625fe1fe88aa0d15ab96bac55fcf7b044ed9d46f4af6748b2c"
+    }
+  ]
+}

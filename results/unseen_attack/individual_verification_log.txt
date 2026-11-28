@@ -1,0 +1,22 @@
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_individual.py:56: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(directory / f"{split}_predictions.csv", float_precision="round_trip")
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_individual.py:56: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(directory / f"{split}_predictions.csv", float_precision="round_trip")
+PASS random_forest: saved hashes, identical test IDs, metrics, validation threshold, fit population, model scoring, and 5 figures.
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_individual.py:56: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(directory / f"{split}_predictions.csv", float_precision="round_trip")
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_individual.py:56: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(directory / f"{split}_predictions.csv", float_precision="round_trip")
+PASS isolation_forest: saved hashes, identical test IDs, metrics, validation threshold, fit population, model scoring, and 6 figures.
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_individual.py:56: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(directory / f"{split}_predictions.csv", float_precision="round_trip")
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_individual.py:56: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(directory / f"{split}_predictions.csv", float_precision="round_trip")
+PASS xgboost: saved hashes, identical test IDs, metrics, validation threshold, fit population, model scoring, and 5 figures.
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_individual.py:56: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(directory / f"{split}_predictions.csv", float_precision="round_trip")
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_individual.py:56: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame = pd.read_csv(directory / f"{split}_predictions.csv", float_precision="round_trip")
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_individual.py:92: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  history = pd.read_csv(directory / "training_history.csv", float_precision="round_trip")
+PASS autoencoder: saved hashes, identical test IDs, metrics, validation threshold, fit population, model scoring, and 8 figures.

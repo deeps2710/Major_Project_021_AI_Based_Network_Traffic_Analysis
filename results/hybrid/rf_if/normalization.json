@@ -1,0 +1,17 @@
+{
+  "fitted_on": "validation scores only",
+  "quantiles": [
+    0.01,
+    0.99
+  ],
+  "supervised": {
+    "lower": 0.0,
+    "scale": 1.0
+  },
+  "anomaly": {
+    "lower": 0.31365909787098617,
+    "scale": 0.3487760151720602
+  },
+  "weighted_normalization": "clip((anomaly-lower)/scale, 0, 1); supervised probability unchanged",
+  "rule_margin": "(score-component_threshold)/validation_1st_to_99th_percentile_range; no clipping"
+}

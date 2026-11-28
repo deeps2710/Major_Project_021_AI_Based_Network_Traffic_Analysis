@@ -1,0 +1,151 @@
+{
+  "signature": "6f1663421a98938190560128441722168be5d9e2b7dcbf516ef8e688f0ab6923",
+  "model": "autoencoder",
+  "artifacts": [
+    {
+      "path": "models/unseen_attack/individual/autoencoder/model.joblib",
+      "bytes": 442978,
+      "sha256": "6d12eea20eb0734ad33b9a1b0fe5b2064ca08e50fdde253fdf34b2f440da9018"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/architecture.json",
+      "bytes": 281,
+      "sha256": "c540784b1f23695b7414dcead2d1370f405f931a6ed63e7cf52993693a17527d"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/benign_training_reconstruction_errors.npz",
+      "bytes": 1156096,
+      "sha256": "ba9b6169835c1d57b2da6a0cba6b3f2612983129bdaf5ece18fb0f7632bbf364"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/classification_report.csv",
+      "bytes": 346,
+      "sha256": "0f6acd3f96b6e169d8e29b9adf3f6e8a3015a8242d347176451790bedf1c07c4"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/classification_report.txt",
+      "bytes": 334,
+      "sha256": "2b1149989519ae44d083efec00479ae3cbc6b56a7860b9d78d71757f6a4a547a"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/confusion_matrix.png",
+      "bytes": 91661,
+      "sha256": "82e532dc87cfe0d74a7e504478526999188432ea0921e8a818d049c686089e31"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/experiment_summary.md",
+      "bytes": 2549,
+      "sha256": "e603667da33f31716c574b9ee7f7f5914d68227268eba19479013e44b8d29f1a"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/frozen_threshold.json",
+      "bytes": 549,
+      "sha256": "e418f61567839c9400cbda98ac0b77f912104e3716e0f0d5db01f7e09823312c"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/hyperparameters.json",
+      "bytes": 794,
+      "sha256": "64eec0e9595346ecae6455cf46659f1b2a0682814e2007d37285e4d0d5fcab40"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/metrics.csv",
+      "bytes": 1453,
+      "sha256": "b03a890c1a89d9ccad188e873b4e11e7754c072dc0fc4fd7d3887e5c2d013e60"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/metrics.json",
+      "bytes": 3278,
+      "sha256": "74699a6407d8d28e8c028d5e49e5c9bc2be8b830428f5d420ed2e3f3fda5816f"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/performance_metrics.png",
+      "bytes": 125049,
+      "sha256": "1294e68c29b6c31578a97e2417f8dab940b3ba286f3a5ae30a2e6c01465c8eb6"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/precision_recall_curve.png",
+      "bytes": 118208,
+      "sha256": "cdeeb351d9b950b2e289cde3be3ed556bd791cf0038c6bacc41d0e493b913452"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/precision_recall_curve_data.csv",
+      "bytes": 2767060,
+      "sha256": "16dea0134511dd91613abd200db74f13eaa5772574cb26d1df7ae12726f94e7b"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/provenance.json",
+      "bytes": 4528,
+      "sha256": "4cc94de1ea441ea1e85a898758d3a67e17682a6bb1c0804b84abdfb6867adf4d"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/reconstruction_error_distribution.png",
+      "bytes": 102756,
+      "sha256": "1c907d422dac30278e00f0d4aa67162d7ae153116a0c0b1ed962044484227ba8"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/reconstruction_error_plot_data.csv",
+      "bytes": 158072,
+      "sha256": "758dff30de9ed43134e295cfed798e50fbce67a06a09580b188e10a22fbb46f3"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/reconstruction_error_threshold.png",
+      "bytes": 485420,
+      "sha256": "26e11addc1e4d40a310fc7f25aacb9ce8f7a612e47442f4c253bca3ac46b4749"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/roc_curve.png",
+      "bytes": 129171,
+      "sha256": "8bc8cef3b412ed9f237a2f85152b4754e81d21a97f99ac729a5749f7466aae91"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/roc_curve_data.csv",
+      "bytes": 590844,
+      "sha256": "13e6d8eff81757d2000a0b20d3e852b8c608166b2154712445f618536bfad31c"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/score_histogram.csv",
+      "bytes": 6043,
+      "sha256": "1ee7b47f939b9c7b61e7afbb603acc78594e739bdd74c8dd3c4e7a876e05a598"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/test_predictions.csv",
+      "bytes": 4333143,
+      "sha256": "263320e5b1c8dd1c80bf2006c7a9581210052a9a7176d30e239936d08118e2fe"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/threshold_analysis.csv",
+      "bytes": 13382,
+      "sha256": "04c4b1f624f01bc6be26687231e14025f158aa8015282e2357e57f904daaf418"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/threshold_analysis.png",
+      "bytes": 185967,
+      "sha256": "4e3fcde63c720fcb5c661759f36758bcdea16d78a786e95fd9793bc4760ecd38"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/training_history.csv",
+      "bytes": 1455,
+      "sha256": "19792147f36ef93092a434216685061f9403be39192cbdee9a6e01f793a00253"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/training_state.json",
+      "bytes": 540,
+      "sha256": "b814bec35d95f8aae0148a0d8124b52ac4963c7b339c97a9b308906ce0268c57"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/training_validation_loss.png",
+      "bytes": 188659,
+      "sha256": "379e0d1918e0f77ec7efcfb3b21d234ed8d9ccd1b57a3a455088497c4fdc61cb"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/validation_metrics.json",
+      "bytes": 1506,
+      "sha256": "01d14bffd5d04eb31cc4fb2e74eab059bcad55eeaa636c2a66a18214a536636e"
+    },
+    {
+      "path": "results/unseen_attack/individual/autoencoder/validation_predictions.csv",
+      "bytes": 3388937,
+      "sha256": "079f491ace580567de93c58336ee1a0de5f2abfbbe48898c6bcfc4f8f21a53f1"
+    }
+  ]
+}

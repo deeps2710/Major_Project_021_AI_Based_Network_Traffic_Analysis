@@ -1,14 +1,14 @@
 # NetSentinels: A Hybrid AI-Based Network Intrusion Detection System
 
 Development continues in the [existing repository](https://github.com/deeps2710/Major_Project_021_AI_Based_Network_Traffic_Analysis).
-Phase 3 is complete: four individual detectors have been trained and evaluated on identical standard test records. Hybrid and held-out experiments are next; the dashboard is not implemented.
+Phases 1–4 are complete. Four individual detectors and three hybrids have been evaluated on standard and held-out DDoS splits. Validation recommends XGBoost + Isolation Forest for the future offline dashboard; the dashboard is not implemented.
 Project deadline: 29 November 2026, afternoon (Asia/Kolkata).
 
 ## Scope
 
 - Individual models: Random Forest, XGBoost, Isolation Forest, Autoencoder.
 - Hybrids: Random Forest + Isolation Forest; XGBoost + Isolation Forest; Random Forest + Autoencoder.
-- Subsequent work: hybrid evaluation, unseen-attack evaluation, comprehensive comparison, final selection and an offline CSV Streamlit dashboard.
+- Subsequent work: offline CSV Streamlit dashboard and final project/report integration, when requested.
 - K-Means, LOF, browser extensions, live monitoring and XAI are outside the revised implementation.
 
 ## Prepared CICIDS2017 data
@@ -80,6 +80,9 @@ hyperparameters, classification reports and continuous-score curve data.
 
 ## Outputs
 
+- [Phase 4 seven-model and held-out results](results/comparison/phase4/phase4_summary.md), [final recommendation](results/comparison/phase4/final_model_selection.md), and [research findings](results/comparison/phase4/research_findings.md).
+- [Phase 4 research figures](results/comparison/phase4/figures/), [standard hybrids](results/hybrid/), and [separate held-out experiments](results/unseen_attack/).
+
 - [Preprocessing report](results/dataset/preprocessing_summary.md), [dataset summary](results/dataset/dataset_summary.json), and [verification](results/dataset/phase2_verification.json).
 - [EDA figures](results/dataset/figures/) and corresponding `eda_*.csv` source tables.
 - Small fitted bundles in `models/preprocessing/`; schemas and protocols in `results/dataset/`.
@@ -89,3 +92,40 @@ hyperparameters, classification reports and continuous-score curve data.
 Exact duplicate groups are kept apart across splits, but file/day-related flow correlation
 may remain. Rare-category test supports are small. The retained historical Random Forest
 trainer and scores are separate from this new protocol and are not Phase 2 performance results.
+
+## Phase 4 execution and evidence
+
+All three hybrids selected weighted fusion with **0.75 supervised / 0.25 anomaly**
+weight using validation only. Every OR, AND and weighted candidate is retained,
+including unfavorable outcomes. XGBoost + Isolation Forest achieved **99.6358%**
+standard-test F1. Its validation F1 exceeds XGBoost alone by only **0.00596 percentage
+points**; this is a small observed difference, not evidence of statistical significance.
+Measured combined scoring took **0.212087 s** for 40,003 records, approximately **8.91x**
+the earlier XGBoost-only measurement. Preprocessing is excluded from both timings.
+
+The separate experiment freshly fitted preprocessing and four detectors on 113,682
+training records, with DDoS absent from training and validation. On 10,530 held-out
+DDoS records, Random Forest had the highest observed recall (**63.65%**). XGB + IF
+recalled **62.87%**, compared with XGBoost's **61.17%**. This is held-out category
+evaluation; it does not establish real-world zero-day detection. The held-out result
+did not change the standard validation-based recommendation.
+
+```powershell
+# Execute/resume; completed experiments verify and skip fitting.
+.\.venv\Scripts\python.exe -m scripts.train_individual --model all --experiment unseen_attack
+.\.venv\Scripts\python.exe -m scripts.evaluate_hybrids --experiment standard
+.\.venv\Scripts\python.exe -m scripts.evaluate_hybrids --experiment unseen_attack
+.\.venv\Scripts\python.exe -m scripts.compare_phase4
+# Verify local artifacts and independently recompute evaluation.
+.\.venv\Scripts\python.exe -m scripts.verify_individual --experiment unseen_attack
+.\.venv\Scripts\python.exe -m scripts.verify_phase4
+# Report use: no experiments or models required.
+Get-Content results/comparison/phase4/phase4_summary.md
+.\.venv\Scripts\python.exe -m scripts.regenerate_phase4_figures
+```
+
+Phase 3 results are preserved; Phase 4 comparisons use the separate `phase4/` directory.
+Full prediction files and fitted models remain local and Git-ignored. Keep this workspace
+for report collection after Phase 6. The [screenshot guide](report_assets/SCREENSHOT_GUIDE.md)
+lists commands, original PNGs, expected outputs, captions and report chapters; no screenshots
+are needed during implementation. No Phase 4 experiments are incomplete.

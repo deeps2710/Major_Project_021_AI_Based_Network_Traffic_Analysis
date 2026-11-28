@@ -1,0 +1,111 @@
+{
+  "signature": "66b87a6441f28efc1cbf0d410f7dc5b91f4584fbea63378e90879f5e4ebdcd8a",
+  "model": "random_forest",
+  "artifacts": [
+    {
+      "path": "models/unseen_attack/individual/random_forest/model.joblib",
+      "bytes": 2769006,
+      "sha256": "8212b05833060fb11f639a9ba7de9477521419eb17ff34473b82e4fb9d316d7a"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/classification_report.csv",
+      "bytes": 352,
+      "sha256": "ca665ea46543b67960a8fa7815d46e2721b66600e7bfec95cb421f78c93c7ad0"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/classification_report.txt",
+      "bytes": 334,
+      "sha256": "41a6ecde6f4c2b75b95642c0c30230de8a61c239976deb385d5b3aa9667eeed9"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/confusion_matrix.png",
+      "bytes": 91438,
+      "sha256": "9e6bde7cef7d6259523b4a712bf37793f3d7c7b07b978ea89460571ca4198256"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/experiment_summary.md",
+      "bytes": 2514,
+      "sha256": "96866a9acd208ac8c6241c2e9fb0c8c92b655a05ebd32327e418fe48f5334a07"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/frozen_threshold.json",
+      "bytes": 484,
+      "sha256": "3cda33c23ddfcece934faccc172e00eb6699752e5511afc5890daeb6d0ab17d9"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/hyperparameters.json",
+      "bytes": 329,
+      "sha256": "058f98101a12c78d4667ac2354b3ff608dfdbae06072e2e7d9077a0845311d65"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/metrics.csv",
+      "bytes": 1337,
+      "sha256": "820591101131e22fdbe14bc0166a3102cfa6ec2437a3238924d37c4685a356b6"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/metrics.json",
+      "bytes": 3104,
+      "sha256": "ff104f46ce6c1e5fd99e2996be57435f1b00a2e2aa67ab8d234742bd8994529a"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/performance_metrics.png",
+      "bytes": 125348,
+      "sha256": "2574297ebbcfa0e84a4a7f6eb3df57ae3c89302a783dab6b49541b188f09803a"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/precision_recall_curve.png",
+      "bytes": 101318,
+      "sha256": "89ad530efb02c8c56b458aa4d0524df9d6d4e77ecfad021568d02dec5dcd0589"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/precision_recall_curve_data.csv",
+      "bytes": 360735,
+      "sha256": "d75832e25cdd99b57b757d86d3660fba7a57709d29dbaa282fbf12ffeaefbe06"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/provenance.json",
+      "bytes": 4544,
+      "sha256": "9b4822acfdee9aeaefc0a569703830f50dfd4b662c69d1bc4ac8fef930baebf0"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/roc_curve.png",
+      "bytes": 118135,
+      "sha256": "eaf74027cd0130fd34a821764889c2df6df7ba9ef49d89f47e4c885b63450324"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/roc_curve_data.csv",
+      "bytes": 170935,
+      "sha256": "699b9d0f7d9fce8ac18680fc75177d24b60e99fa1999c654b88e1a72ae33e65f"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/test_predictions.csv",
+      "bytes": 3792842,
+      "sha256": "6075746f288b813311f6aac992980ab6dbe3c65587de423e9b439d77d847148a"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/threshold_analysis.csv",
+      "bytes": 9461,
+      "sha256": "e5fb27bbae840a2519e0cee071d1e5a4c6d3a5eabde6dfd2955e1fe248a13540"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/threshold_analysis.png",
+      "bytes": 129566,
+      "sha256": "99a8ca125e73922d236d2422424127b94b2a46d637f71c10064485866745de9b"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/training_state.json",
+      "bytes": 392,
+      "sha256": "8a32cab6aeaf79b4ce4eca85c9751552ff4712634364c422b68933fd3cb9ded4"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/validation_metrics.json",
+      "bytes": 1438,
+      "sha256": "4244e4cc1a795dbce8803b0d591e05b6ff64b6c91824ce22590baf82448384d9"
+    },
+    {
+      "path": "results/unseen_attack/individual/random_forest/validation_predictions.csv",
+      "bytes": 2853980,
+      "sha256": "f9941a35caf28f2f440e8327817760b2a6ae190f88dcc002ec6edbc0dc61fb95"
+    }
+  ]
+}
