@@ -1,0 +1,9 @@
+{
+  "selected_threshold": 0.05916343928661262,
+  "reference_threshold": 0.24306158068516212,
+  "reference_name": "training_benign_99th_percentile_reference",
+  "selection_rule": "Validation F1 maximum; ties: lower false-positive rate, higher attack recall, then lower threshold. All predictions use score >= threshold. At most 73 candidates.",
+  "validation_record_ids_sha256": "d7c08b1003d4d583dc9b12157507f5566dcd4028fa64ffb6be6ade6df1c94a9d",
+  "frozen_before_test_scoring": true,
+  "frozen_at_utc": "2026-11-28T18:42:59.955568+00:00"
+}

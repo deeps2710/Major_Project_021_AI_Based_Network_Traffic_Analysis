@@ -1,0 +1,112 @@
+{
+  "signature": "79a8547737134c3a88e4421beac5e33d0ffbfecb32201a0af44ad7e0831c1090",
+  "model": "random_forest",
+  "artifacts": [
+    {
+      "path": "models/individual/random_forest/model.joblib",
+      "bytes": 2876989,
+      "sha256": "d9925263d4440a4f9d2cd7ffc0dc27b669f9d7dc18bb80cca0296857dd448f81"
+    },
+    {
+      "path": "results/individual/random_forest/classification_report.csv",
+      "bytes": 351,
+      "sha256": "e56c6fe23c008587c98343842aa2d76d306a3e69718aee12410a3cd2f082261b"
+    },
+    {
+      "path": "results/individual/random_forest/classification_report.txt",
+      "bytes": 334,
+      "sha256": "63e9f134b2f2be455b83b297a14b418d274115e924dcdda74fc25351625fdf38"
+    },
+    {
+      "path": "results/individual/random_forest/confusion_matrix.png",
+      "bytes": 87517,
+      "sha256": "f8caa96c02e1e072819f085eb07814736eea7778cdc3a554b099c22b19f9d0a7"
+    },
+    {
+      "path": "results/individual/random_forest/experiment_summary.md",
+      "bytes": 2371,
+      "sha256": "d8c07d994b333046860bae586b6c61c27e00f1eceda8d8f3350f864f800f3635"
+    },
+    {
+      "path": "results/individual/random_forest/frozen_threshold.json",
+      "bytes": 484,
+      "sha256": "3aed65bd92d6cd297f2eba6d00d6592929c6a21625b87a9f3597c839460946bc"
+    },
+    {
+      "path": "results/individual/random_forest/hyperparameters.json",
+      "bytes": 324,
+      "sha256": "03bd502704e27ff4f339d1f67c772b0629aea38693ba3dca5b266fc120df4402"
+    },
+    {
+      "path": "results/individual/random_forest/metrics.csv",
+      "bytes": 1340,
+      "sha256": "c5dff9ad025d4fb8056e9032fbc1239047f30219fb0266c96ea5b6ae277e63e5"
+    },
+    {
+      "path": "results/individual/random_forest/metrics.json",
+      "bytes": 3103,
+      "sha256": "78b71e0156cc7873c2b1e0ffb16675c7fdf6c0d0cbe3244024cdd94e5f6ab3e4"
+    },
+    {
+      "path": "results/individual/random_forest/performance_metrics.png",
+      "bytes": 119150,
+      "sha256": "fda750fa0edf4da64cd79fedb8b6cfb94890fd07dd70908b67ef73ac13f6b1e6"
+    },
+    {
+      "path": "results/individual/random_forest/precision_recall_curve.png",
+      "bytes": 98224,
+      "sha256": "e828e7b4bfe01fb8677fc2020fc014ac4a2fea76f7ae9b31c18be5eb5764b12a"
+    },
+    {
+      "path": "results/individual/random_forest/precision_recall_curve_data.csv",
+      "bytes": 243575,
+      "sha256": "e32e82958f66b0883c68f88c0a7039e5e06c2058d993b912939411dd90a4825c"
+    },
+    {
+      "path": "results/individual/random_forest/provenance.json",
+      "bytes": 4383,
+      "sha256": "fcb9065bd23ae2467f327d4741d5b18293f2aac8df7e745a3ea5c7d868470d4a"
+    },
+    {
+      "path": "results/individual/random_forest/roc_curve.png",
+      "bytes": 115305,
+      "sha256": "5de6c0c3d5c4189eaaf7f7952f0ce32312165619d04ade18f94b5632ac9292cc"
+    },
+    {
+      "path": "results/individual/random_forest/roc_curve_data.csv",
+      "bytes": 78476,
+      "sha256": "ee6de49dc25ccd91b0ffc2d04cae2257afe6db98d36287d57d411c4aa5b15f9a"
+    },
+    {
+      "path": "results/individual/random_forest/test_predictions.csv",
+      "bytes": 2995296,
+      "sha256": "5bfad8881b20e29daac6dbea7b3eb2339c13be4cb5b59cf67323b8a36f03ba7e"
+    },
+    {
+      "path": "results/individual/random_forest/threshold_analysis.csv",
+      "bytes": 9060,
+      "sha256": "f20a18a19dea9a3474f5796e8bd5391bc992b18d30c691cee84805e3cff513ec"
+    },
+    {
+      "path": "results/individual/random_forest/threshold_analysis.png",
+      "bytes": 128515,
+      "sha256": "6a2fb19358992b95dcd9d093f5633c4dc9596f14e5d6617ed3b554d4b5c582c8"
+    },
+    {
+      "path": "results/individual/random_forest/training_state.json",
+      "bytes": 391,
+      "sha256": "971d3a42cd89ce0d6fd8aa8762f997680c111642a031c2a8547eb30d7ef131f3"
+    },
+    {
+      "path": "results/individual/random_forest/validation_metrics.json",
+      "bytes": 1438,
+      "sha256": "7c74de6539a23c10ddc0a1c3800a67c4d8970c5cb24fe0a7fda9a9ce35039b42"
+    },
+    {
+      "path": "results/individual/random_forest/validation_predictions.csv",
+      "bytes": 2997195,
+      "sha256": "b4b96929f918e0a4ea6afcb1cbd39dcc3e4fa4dc9a98385da3e8286ddc6d2614"
+    }
+  ],
+  "documentation_amendment": "Clarified measured timing scope: in-training exports/checkpoints are included. No scores, thresholds, fitted models or measured times changed. Source hashes preserve the actual training revision."
+}

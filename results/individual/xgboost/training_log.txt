@@ -1,0 +1,4 @@
+2026-11-28T18:42:22.732654+00:00 START XGBoost: fit rows=120,000; validation=39,997; features=69; seed=42; workers=4
+2026-11-28T18:42:28.897048+00:00 Training checkpoint saved after 5.841 seconds
+2026-11-28T18:42:30.333656+00:00 FROZEN threshold=0.7; validation F1=99.7491%; no test metrics used
+2026-11-28T18:42:32.552382+00:00 COMPLETE XGBoost: precision=99.5229%; recall=99.7251%; F1=99.6239%; FPR=0.1264%; threshold=0.7; fit=5.841s; inference=0.023802s; saved results/individual/xgboost/

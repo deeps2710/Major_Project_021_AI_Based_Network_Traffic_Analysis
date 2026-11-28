@@ -1,6 +1,6 @@
 # Experiment index
 
-Updated: 28 November 2026. Phases 1 and 2 performed no detector training and created no new model evaluation results.
+Updated: 29 November 2026. Phases 1 and 2 performed no detector training and created no new model evaluation results.
 
 ## Preserved historical experiment
 
@@ -24,7 +24,7 @@ not prove their exact input files, run date, split membership, or source commit 
 training time. Current dataset hashes must not be retroactively attributed to this run.
 These scores must not be presented as unseen-attack performance or final model selection.
 
-## Planned experiments (not run)
+## Experiment destinations
 
 | ID | Individual model / hybrid | Destination |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ These scores must not be presented as unseen-attack performance or final model s
 
 Threshold optimization belongs to validation for these seven configurations;
 unseen-category evaluation belongs in `results/unseen_attack/`, and common-split
-comparisons in `results/comparison/`. Reserved paths do not imply completed experiments.
+comparisons in `results/comparison/`. The four individual runs completed in Phase 3. The three hybrid destinations remain pending.
 
 Each future run must record its ID, time, code commit, environment lock, dataset hashes,
 sampling settings, seed, original attack categories, train/validation/test membership,
@@ -64,9 +64,43 @@ recorded in `results/dataset/dataset_manifest.json`. Large local arrays/manifest
 reconstructed with `python -m scripts.prepare_dataset`; verify with
 `python -m scripts.verify_dataset --check-raw`. Small preprocessing objects and a
 dashboard fixture are retained in Git. Figures and `eda_*.csv` data are dataset EDA,
-not model performance evidence. All seven planned model configurations remain untrained.
+not model performance evidence. The four individual models subsequently completed in Phase 3; hybrid experiments remain pending.
 
 The held-out category was chosen by a predeclared availability rule before fitting
 preprocessing. Unseen test contains benign, known-attack and held-out-attack records.
 Do not reuse the standard experiment's fitted objects in the unseen experiment or
 use either test split to choose thresholds/hyperparameters.
+
+<!-- PHASE3_RESULTS_START -->
+## Phase 3 individual experiments
+
+Each row is updated only after that model's artifacts and figures are saved. No hybrid or dashboard work is included.
+
+| Model | Status | Test F1 | Test FPR | Validation-selected threshold | Fit seconds |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Random Forest | Completed | 99.59% | 0.17% | 0.35 | 6.50 |
+| Isolation Forest | Completed | 58.07% | 6.38% | 0.475617 | 0.49 |
+| XGBoost | Completed | 99.62% | 0.13% | 0.7 | 5.84 |
+| Autoencoder | Completed | 62.42% | 5.34% | 0.059163439 | 20.13 |
+
+Results: `results/individual/<model>/`. Models and full per-record predictions remain local; compact metrics, curve data, figures and provenance are tracked.
+The standard 40,003 test record IDs are identical across models. IF/AE fit only benign training rows; validation labels calibrate their anomaly thresholds.
+<!-- PHASE3_RESULTS_END -->
+
+## Phase 3 audit and reproduction
+
+Actual per-model training times, thresholds, fitted populations, feature order, split
+ID hashes and package/source versions are recorded in each experiment directory.
+`completion.json` inventories the local/tracked artifacts. The source commit field
+identifies the Phase 2 parent; source hashes identify the uncommitted code used to fit.
+A later documentation-only amendment clarified timing scope without changing numbers.
+`results/comparison/phase3_verification.json` records the independent artifact checks.
+All four runs used seed 42 and four CPU workers. XGBoost completed its 160-round budget;
+Autoencoder completed 20 epochs, selecting epoch 19 by benign-validation MSE.
+Phase 2 standard preprocessing was reused unchanged. Anomaly detectors fit benign rows
+only; their thresholds use labeled validation, so this is not label-free evaluation.
+
+Redisplay without fitting: `Get-Content results/individual/<model>/training_log.txt`
+and `Get-Content results/comparison/individual_model_comparison.md`.
+Regenerate plots: `python -m scripts.train_individual --model all --regenerate-figures`
+and `python -m scripts.compare_individual`.

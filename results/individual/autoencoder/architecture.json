@@ -1,0 +1,16 @@
+{
+  "layers": [
+    69,
+    64,
+    32,
+    16,
+    32,
+    64,
+    69
+  ],
+  "hidden_activation": "relu",
+  "output_activation": "linear",
+  "framework": "scikit-learn MLPRegressor",
+  "objective": "input reconstruction",
+  "reported_loss": "mean squared error"
+}

@@ -1,0 +1,117 @@
+{
+  "signature": "a4e7a39d75f2cc1d7266878d49f266f384252dcf0cc944478db86b0dde9134b4",
+  "model": "xgboost",
+  "artifacts": [
+    {
+      "path": "models/individual/xgboost/model.joblib",
+      "bytes": 96399,
+      "sha256": "dd2ee6660019233b4129a8ce0686ba26bab7cc21258bb0a96582110c76467129"
+    },
+    {
+      "path": "results/individual/xgboost/classification_report.csv",
+      "bytes": 351,
+      "sha256": "f5e9a9de894664285852f843f5a9fc8306cbb706dddedf926ba9b1666c120c19"
+    },
+    {
+      "path": "results/individual/xgboost/classification_report.txt",
+      "bytes": 334,
+      "sha256": "189e5fc92a0b8233c11c70bae658a04fb3d496eda5b3ca9016face8af2336c8a"
+    },
+    {
+      "path": "results/individual/xgboost/confusion_matrix.png",
+      "bytes": 87621,
+      "sha256": "e5fcf51921e88e72ca0d0855d55f97b607c7669b0a02abdccc81044ef26c7270"
+    },
+    {
+      "path": "results/individual/xgboost/experiment_summary.md",
+      "bytes": 2360,
+      "sha256": "0784c4c1d3a997a3a9b31a7a7da193795e5ac8684e4d5ebe80a4f8837c10197a"
+    },
+    {
+      "path": "results/individual/xgboost/frozen_threshold.json",
+      "bytes": 483,
+      "sha256": "a714b5f0c962778a844aec5e018d7433bb756e605cfba7454d24641303990a2c"
+    },
+    {
+      "path": "results/individual/xgboost/hyperparameters.json",
+      "bytes": 492,
+      "sha256": "59c8a97eb5c7804c066b95f03434d64c505c42c55847c1a5cb8285ac54ff7388"
+    },
+    {
+      "path": "results/individual/xgboost/metrics.csv",
+      "bytes": 1349,
+      "sha256": "473b5e903c5e0b31ab73069b4474bdb4f15dfc02e9ce03f0b6911476d97a9ac0"
+    },
+    {
+      "path": "results/individual/xgboost/metrics.json",
+      "bytes": 3122,
+      "sha256": "bbf8b142e99d005c556ed2d0c904fb362cebf99227e43c1bd17b9228c675c8c5"
+    },
+    {
+      "path": "results/individual/xgboost/performance_metrics.png",
+      "bytes": 117660,
+      "sha256": "c5bfc2921955927a23c8d6c5f8f66838103a759520c215c2fbc65ba64e29aaa9"
+    },
+    {
+      "path": "results/individual/xgboost/precision_recall_curve.png",
+      "bytes": 96869,
+      "sha256": "d2b79f782e815fbb44ed8baba360980df7555009328794efe7c614eee4d45b90"
+    },
+    {
+      "path": "results/individual/xgboost/precision_recall_curve_data.csv",
+      "bytes": 711733,
+      "sha256": "c556435b39975b1e94b5324ecfdcc3d9f715f9a11647c630af554c221ae7837d"
+    },
+    {
+      "path": "results/individual/xgboost/provenance.json",
+      "bytes": 4377,
+      "sha256": "d579084263aa6c9f5bdc1cd8bd541dac405bc99917651eeaee6436b2ba092fe3"
+    },
+    {
+      "path": "results/individual/xgboost/roc_curve.png",
+      "bytes": 114604,
+      "sha256": "d53afcda0139ca4349f589d91c6f81ed08ed804f6e2d578708d860585495538f"
+    },
+    {
+      "path": "results/individual/xgboost/roc_curve_data.csv",
+      "bytes": 297732,
+      "sha256": "0471c563e3678ab41be59ea844b5111a85f2536460a9b263ba26e0006c11dabe"
+    },
+    {
+      "path": "results/individual/xgboost/test_predictions.csv",
+      "bytes": 3591625,
+      "sha256": "76409aff364aa6539fea9a7e23f45051997206285b00393396fe06ceb11cae12"
+    },
+    {
+      "path": "results/individual/xgboost/threshold_analysis.csv",
+      "bytes": 16735,
+      "sha256": "6eb89cbb668e7ae6b4f95d186e66d965644ba02a956a9c8f7c258f7c6263ead5"
+    },
+    {
+      "path": "results/individual/xgboost/threshold_analysis.png",
+      "bytes": 127756,
+      "sha256": "595cef2238113d622dddde1063986326827393d0ef200213bcf27a90990fad1b"
+    },
+    {
+      "path": "results/individual/xgboost/training_history.csv",
+      "bytes": 3869,
+      "sha256": "f06e4fceb283725751a1d7987f7ed177b5bab72ee8f5d8535195c0f9a0d9c489"
+    },
+    {
+      "path": "results/individual/xgboost/training_state.json",
+      "bytes": 468,
+      "sha256": "be60525b4ca71a38846e8a4d879a3956863d8a6b0a12e19765b8cd0bbf421a90"
+    },
+    {
+      "path": "results/individual/xgboost/validation_metrics.json",
+      "bytes": 1441,
+      "sha256": "0f50602da0ad252e1ee8af1129ce74ce4c6e5c59f953bf33e965adc1fd0e57ba"
+    },
+    {
+      "path": "results/individual/xgboost/validation_predictions.csv",
+      "bytes": 3592685,
+      "sha256": "7430546d7a13d561d3be3436a58728d273b5ab7dec69afdbb540565f1fbf5ff8"
+    }
+  ],
+  "documentation_amendment": "Clarified measured timing scope: in-training exports/checkpoints are included. No scores, thresholds, fitted models or measured times changed. Source hashes preserve the actual training revision."
+}

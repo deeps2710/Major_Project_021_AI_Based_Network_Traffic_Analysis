@@ -78,3 +78,8 @@ Desktop.ini
 !data/samples/dashboard_sample.csv
 !data/samples/dashboard_sample_manifest.json
 !models/preprocessing/*.joblib
+
+# Phase 3 full per-record outputs stay local; compact metric/curve tables are tracked.
+results/individual/*/validation_predictions.csv
+results/individual/*/test_predictions.csv
+results/individual/*/benign_training_reconstruction_errors.npz

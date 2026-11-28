@@ -1,4 +1,9 @@
-# Phase 1 screenshot guide
+# NetSentinels evidence and screenshot guide
+
+Collect screenshots after Phase 6. No intermediate screenshot action is required.
+The sections for earlier phases describe their historical state. For graphs and confusion
+matrices, use the original 300-DPI PNG files listed here directly in the report.
+Saved logs redisplay actual output without training. All commands use the repository root.
 
 Capture real output with Windows Snipping Tool (`Win+Shift+S`) and save PNGs into
 `report_assets/screenshots/`. No screenshots have been generated for you. Run the
@@ -134,3 +139,54 @@ Caption: **Held-out attack category selected from availability before preprocess
 Additional report figures: `03_missing_invalid_values.png` and
 `06_preprocessing_record_counts.png` in the same figures directory. Their corresponding
 `eda_quality_summary.csv` and `eda_record_counts.csv` contain all plotted values.
+
+## Phase 3 evidence (collect after Phase 6)
+
+Every item below is **essential**; recommended chapter: **Experimental Results and
+Analysis**, except item 7, whose architecture also belongs in **Methodology**.
+The title, expected output and caption are supplied separately for reproducible collection.
+Images are original exports; their suggested filenames are report-copy names.
+
+| No. / title | Exact command or original file | Expected visible output | Suggested filename | Suggested caption |
+| --- | --- | --- | --- | --- |
+| P3-01 RF training/evaluation | `Get-Content results/individual/random_forest/training_log.txt` | Actual START, frozen threshold 0.35, COMPLETE, test F1 99.5886%, timings and output path | `phase3_01_rf_completion.png` | Random Forest execution and validation-selected operating threshold on the standard split. |
+| P3-02 RF confusion matrix | `results/individual/random_forest/confusion_matrix.png` | BENIGN/ATTACK test counts; rows actual, columns predicted | `phase3_02_rf_confusion_matrix.png` | Random Forest confusion matrix on the common 40,003-record test set. |
+| P3-03 XGBoost training/evaluation | `Get-Content results/individual/xgboost/training_log.txt` | Actual threshold 0.7, test F1 99.6239%, timings and output path | `phase3_03_xgboost_completion.png` | XGBoost execution using CPU histogram training and validation threshold calibration. |
+| P3-04 XGBoost confusion matrix | `results/individual/xgboost/confusion_matrix.png` | Actual benign and malicious test counts | `phase3_04_xgboost_confusion_matrix.png` | XGBoost confusion matrix at its frozen validation-selected threshold. |
+| P3-05 IF training/evaluation | `Get-Content results/individual/isolation_forest/training_log.txt` | 94,909 benign fit records, actual completion and test F1 58.0742% | `phase3_05_if_completion.png` | Isolation Forest fitted on benign records and calibrated using labeled validation traffic. |
+| P3-06 IF anomaly distribution | `results/individual/isolation_forest/anomaly_score_distribution.png` | Benign/malicious score distributions with the selected threshold | `phase3_06_if_scores.png` | Continuous Isolation Forest threat scores on the standard test set. |
+| P3-07 AE architecture/completion | `Get-Content results/individual/autoencoder/architecture.json; Get-Content results/individual/autoencoder/training_log.txt` | 69-64-32-16-32-64-69 network, 20 actual epochs, best epoch 19, threshold and completion | `phase3_07_ae_completion.png` | CPU Autoencoder architecture and independently validated training completion. |
+| P3-08 AE loss curve | `results/individual/autoencoder/training_validation_loss.png` | Per-epoch training and independent benign-validation MSE; best epoch marked | `phase3_08_ae_loss.png` | Reconstruction MSE during 20 epochs, with epoch 19 restored by benign-validation loss. |
+| P3-09 AE error distribution | `results/individual/autoencoder/reconstruction_error_distribution.png` | Benign/malicious log-scale MSE distributions and selected threshold | `phase3_09_ae_errors.png` | Test reconstruction errors at the validation-calibrated anomaly threshold. |
+| P3-10 Consolidated comparison | `Get-Content results/comparison/individual_model_comparison.md` | Four actual models, precision/recall/F1/AP/FPR, timings, limitations | `phase3_10_individual_comparison.png` | Individual detector comparison on identical standard test records; no final system selected in Phase 3. |
+
+Optional original report images: each model's `roc_curve.png`,
+`precision_recall_curve.png`, `performance_metrics.png`, `threshold_analysis.png`, and
+Autoencoder `reconstruction_error_threshold.png`. Recommended chapter: Experimental
+Results and Analysis. Captions should name the model, standard split and plotted metric.
+Combined originals are in `results/comparison/`: `individual_model_performance.png`,
+`combined_roc_curves.png`, `combined_precision_recall_curves.png`,
+`false_positive_rate_comparison.png`, `training_inference_time_comparison.png`.
+Average precision (AP) is not trapezoidal PR-AUC.
+
+Redisplay saved summaries without fitting:
+
+```powershell
+Get-Content results/individual/autoencoder/experiment_summary.md
+Import-Csv results/comparison/individual_model_comparison.csv | Format-Table model_display_name, precision, recall, f1_score, false_positive_rate -AutoSize
+Get-Content results/comparison/phase3_verification.json
+```
+
+Regenerate all original figures from compact saved numerical outputs, without models,
+raw datasets or retraining:
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.train_individual --model all --regenerate-figures
+.\.venv\Scripts\python.exe -m scripts.compare_individual
+```
+
+Actual validation/test prediction CSVs and fitted model files remain in their local
+experiment directories and `models/individual/<model>/`. They are Git-ignored; retain
+this workspace through report collection. `completion.json` records their hashes.
+Compact curve/histogram tables, metrics, configuration, logs, histories and figures
+are committed. Never label these standard results as held-out or real-world zero-day detection.
