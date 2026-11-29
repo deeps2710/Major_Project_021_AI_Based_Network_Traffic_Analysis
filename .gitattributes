@@ -10,5 +10,9 @@
 *.pdf binary
 *.pptx binary
 *.mp4 binary
+data/raw/*.csv filter=lfs diff=lfs merge=lfs -text
+data/processed/phase2/features.npy filter=lfs diff=lfs merge=lfs -text
+data/processed/phase2/metadata.csv.gz filter=lfs diff=lfs merge=lfs -text
+data/processed/phase2/*_split_indices.npz filter=lfs diff=lfs merge=lfs -text
 # Historical sources retain their original bytes, including line endings.
 archive/** -text

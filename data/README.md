@@ -5,12 +5,14 @@ locally during Phase 1; see `../DATASET_INVENTORY.md` and
 `../results/dataset/availability.json` for observed sizes and checksums.
 Original source reference: [UNB CICIDS2017](https://www.unb.ca/cic/datasets/ids-2017.html).
 
-- `raw/`: original immutable inputs, or leave empty when using an external folder.
-- `processed/`: subsequent-phase transformed data and split manifests; ignored by Git.
+- `raw/`: the eight original CSV inputs, now committed through Git LFS.
+- `processed/`: the four Phase 2 arrays/metadata/split files, now committed through Git LFS.
 - `samples/`: subsequent-phase small reproducible demonstration inputs; ignored by default.
 
 No dataset was downloaded, copied, modified or deleted during Phase 1.
-Keep the existing external files in place on this machine. The ignored
+The raw files were copied into `data/raw/` after Phase 6 at the user's request and
+verified byte for byte against the Phase 2 source manifest. Keep the original external
+files in place on this machine. The ignored
 `config/local.json` points to `%USERPROFILE%\Downloads\MachineLearningCSV\MachineLearningCVE`.
 
 For another machine, either place CSVs beneath `data/raw/` or set a session override:
@@ -44,5 +46,8 @@ the full audit, cleaning, category-aware sampling, splitting and EDA:
 Detailed findings are in `results/dataset/preprocessing_summary.md` and
 `dataset_summary.json`. The sampled numeric pool is stored once locally beneath
 `data/processed/phase2/`, with separate standard/unseen index manifests. Small fitted
-preprocessors and the dashboard sample are tracked; the large numeric pool is not.
+preprocessors and the dashboard sample are tracked. The Phase 2 numeric pool,
+metadata and split indices are now also tracked with Git LFS;
+their sizes and SHA-256 values match `results/dataset/dataset_manifest.json`.
+Use `git lfs pull` after cloning if Git LFS objects were not downloaded automatically.
 See `data/processed/README.md` and `data/samples/README.md` for their formats.

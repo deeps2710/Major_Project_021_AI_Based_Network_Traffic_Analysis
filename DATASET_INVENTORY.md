@@ -1,6 +1,7 @@
 # Dataset availability inventory
 
-Observed on 28 November 2026. No raw datasets are tracked in this repository.
+Observed on 28 November 2026. At that time no raw datasets were tracked. The eight
+verified copies were later added under `data/raw/` through Git LFS at the user's request.
 The selected external source is `%USERPROFILE%\Downloads\MachineLearningCSV\MachineLearningCVE`,
 referenced by ignored `config/local.json`. It contains all eight CSVs documented by
 the original repository as CICIDS2017. These are locally observed copies; their hashes

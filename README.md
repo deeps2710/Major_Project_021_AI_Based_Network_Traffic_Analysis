@@ -30,7 +30,7 @@ CSV → validation → saved training-fitted selection/imputation → individual
 | [scripts](scripts/) | Preparation, experiments, audits and asset regeneration |
 | [dashboard](dashboard/) | Five Streamlit pages and presentation helpers |
 | [tests](tests/) | Dataset, metric, fusion, inference and dashboard checks |
-| [data](data/) | Setup, sample input and ignored processed arrays |
+| [data](data/) | Setup, sample input and raw/processed Phase 2 data in Git LFS |
 | [models](models/) | Small fitted preprocessing bundles; ignored detectors |
 | [results](results/) | Actual metrics, numerical source tables, logs and figures |
 | [report_assets](report_assets/README.md) | Fourteen CSV/Markdown table pairs, 30 original 300-DPI PNGs, three SVG diagrams and screenshot guide |
@@ -47,7 +47,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-lock.txt
 ```
 
-Use the eight CICIDS2017 **MachineLearningCSV** files listed in [the manifest](results/dataset/dataset_manifest.json). Keep raw data outside Git. Configure `--data-dir`, `NETSENTINELS_DATA_DIR`, or ignored `config/local.json`, in that priority order; otherwise `data/raw/` is used. Replace this example path with your own:
+The eight CICIDS2017 **MachineLearningCSV** files and four Phase 2 processed files are tracked through Git LFS. After cloning, run `git lfs pull` if the objects were not downloaded automatically. Sizes and SHA-256 hashes are in [the manifest](results/dataset/dataset_manifest.json). Configure `--data-dir`, `NETSENTINELS_DATA_DIR`, or ignored `config/local.json`, in that priority order; otherwise `data/raw/` is used. A local override may still point to the original external copy. Replace this example path with your own only if using an external copy:
 
 ```powershell
 $env:NETSENTINELS_DATA_DIR = 'D:\datasets\MachineLearningCSV\MachineLearningCVE'

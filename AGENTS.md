@@ -19,9 +19,12 @@ Use commit email `deepshikhrani297@gmail.com`. Verify push success and report co
 branch and GitHub repository link. Never force-push, rewrite history, discard existing
 work or overwrite unrelated changes. Report merge conflicts or authentication failures.
 
-Exclude credentials, environments, caches, raw/large processed datasets and large model
-artifacts from Git. Preserve useful compact experimental evidence. Keep large per-record
-outputs locally with hashes and reproducible generation code where practical.
+Exclude credentials, environments, caches and large model artifacts from Git. The user
+explicitly requested the eight CICIDS2017 raw CSVs in `data/raw/` and the four Phase 2
+processed artifacts in `data/processed/phase2/` be pushed; track only those dataset
+files through Git LFS, with hashes from the saved dataset manifest. Preserve useful
+compact experimental evidence. Keep large per-record prediction outputs locally with
+hashes and reproducible generation code where practical.
 
 Preserve readable training/evaluation logs, predictions, hyperparameters, thresholds,
 loss histories and 300-DPI figures separately for every experiment. Never overwrite

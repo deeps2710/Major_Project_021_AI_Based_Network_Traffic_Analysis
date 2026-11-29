@@ -79,6 +79,13 @@ Desktop.ini
 !data/samples/dashboard_sample_manifest.json
 !models/preprocessing/*.joblib
 
+# User-requested CICIDS2017 raw and Phase 2 processed data are tracked through Git LFS.
+!data/raw/*.csv
+!data/processed/phase2/features.npy
+!data/processed/phase2/metadata.csv.gz
+!data/processed/phase2/standard_split_indices.npz
+!data/processed/phase2/unseen_attack_split_indices.npz
+
 # Phase 3 full per-record outputs stay local; compact metric/curve tables are tracked.
 results/individual/*/validation_predictions.csv
 results/individual/*/test_predictions.csv
