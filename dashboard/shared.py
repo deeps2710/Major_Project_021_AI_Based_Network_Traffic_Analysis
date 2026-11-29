@@ -50,6 +50,13 @@ def original_image(relative, caption=None):
     st.image(str(require_file(ROOT / relative)), caption=caption, width="stretch")
 
 
+def page_intro(title, description, context):
+    with st.container(key="page_intro"):
+        st.html(f'<div class="ns-eyebrow">{context}</div>')
+        st.header(title)
+        st.caption(description)
+
+
 def metrics_panel(metrics):
     with st.container(border=True, key="model_metrics"):
         for col, key in zip(st.columns(4), ("accuracy", "precision", "recall", "f1_score")):

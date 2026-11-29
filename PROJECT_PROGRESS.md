@@ -232,3 +232,11 @@ copied into `data/raw/`, and the four already generated Phase 2 processed files 
 sizes and SHA-256 hashes in `results/dataset/dataset_manifest.json`. They are tracked
 through Git LFS because multiple files exceed GitHub's ordinary Git file limit.
 The original external source files and prior experimental evidence remain intact.
+
+## Dashboard visual follow-up
+
+The five Streamlit pages gained a consistent sidebar brand, selected navigation state,
+page introductions and clearer metric panels. The changes are presentation-only.
+All 12 dashboard tests passed, including saved prediction parity, upload validation
+and all-page rendering. The overview, traffic form and model comparison were visually
+checked in the local browser; the narrower desktop layout showed no document overflow.

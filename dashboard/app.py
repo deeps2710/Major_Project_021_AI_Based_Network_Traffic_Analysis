@@ -11,18 +11,17 @@ from dashboard.pages import PAGES
 from src.inference import ArtifactError, InputError
 
 st.set_page_config(page_title="NetSentinels", layout="wide", initial_sidebar_state="expanded")
-st.html("""<style>
-h1,h2,h3 {font-weight:600; letter-spacing:-0.02em} p {line-height:1.5}
-.st-key-research_stats,.st-key-model_metrics,.st-key-traffic_summary,.st-key-dataset_counts
-{background:#FFFFFF; border-radius:4px}
-</style>""")
+st.html(f"<style>{(ROOT / 'dashboard/style.css').read_text(encoding='utf-8')}</style>")
 with st.sidebar:
-    st.header("NetSentinels")
-    st.caption("Network Intrusion Detection and Analysis")
+    st.html('<div class="ns-brand"><div class="ns-brand-mark">NS</div><div>'
+            '<div class="ns-brand-name">NetSentinels</div>'
+            '<div class="ns-brand-subtitle">Intrusion detection workspace</div>'
+            '</div></div>')
     st.divider()
     page = st.radio("Navigation", list(PAGES), label_visibility="collapsed", key="page")
     st.divider()
-    st.caption("CICIDS2017 · saved experiments\n\nLocal offline CSV analysis")
+    st.html('<div class="ns-sidebar-note">CICIDS2017 research evidence<br>'
+            'Seven saved detectors · local CSV analysis</div>')
 try:
     PAGES[page]()
 except (ArtifactError, InputError) as exc:
