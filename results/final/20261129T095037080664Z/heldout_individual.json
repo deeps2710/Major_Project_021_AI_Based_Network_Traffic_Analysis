@@ -1,0 +1,50 @@
+{
+  "random_forest": {
+    "passed": true,
+    "test_records": 48427,
+    "test_ids_sha256": "8b920311a8b31bc232ff9256c5b892cdc143f6ed455c502a931e1313d498eded",
+    "predictions_and_all_metrics_recomputed": true,
+    "threshold_selection_recomputed_from_validation_only": true,
+    "fit_population_verified": true,
+    "model_scores_independently_checked": true,
+    "independently_scored_test_records": 48427,
+    "saved_artifact_hashes_verified": true,
+    "figures_300_dpi": 5
+  },
+  "isolation_forest": {
+    "passed": true,
+    "test_records": 48427,
+    "test_ids_sha256": "8b920311a8b31bc232ff9256c5b892cdc143f6ed455c502a931e1313d498eded",
+    "predictions_and_all_metrics_recomputed": true,
+    "threshold_selection_recomputed_from_validation_only": true,
+    "fit_population_verified": true,
+    "model_scores_independently_checked": true,
+    "independently_scored_test_records": 48427,
+    "saved_artifact_hashes_verified": true,
+    "figures_300_dpi": 6
+  },
+  "xgboost": {
+    "passed": true,
+    "test_records": 48427,
+    "test_ids_sha256": "8b920311a8b31bc232ff9256c5b892cdc143f6ed455c502a931e1313d498eded",
+    "predictions_and_all_metrics_recomputed": true,
+    "threshold_selection_recomputed_from_validation_only": true,
+    "fit_population_verified": true,
+    "model_scores_independently_checked": true,
+    "independently_scored_test_records": 48427,
+    "saved_artifact_hashes_verified": true,
+    "figures_300_dpi": 5
+  },
+  "autoencoder": {
+    "passed": true,
+    "test_records": 48427,
+    "test_ids_sha256": "8b920311a8b31bc232ff9256c5b892cdc143f6ed455c502a931e1313d498eded",
+    "predictions_and_all_metrics_recomputed": true,
+    "threshold_selection_recomputed_from_validation_only": true,
+    "fit_population_verified": true,
+    "model_scores_independently_checked": true,
+    "independently_scored_test_records": 48427,
+    "saved_artifact_hashes_verified": true,
+    "figures_300_dpi": 8
+  }
+}

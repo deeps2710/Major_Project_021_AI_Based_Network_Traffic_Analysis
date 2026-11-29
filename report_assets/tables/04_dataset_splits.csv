@@ -1,0 +1,7 @@
+experiment,split,records
+standard,train,120000
+standard,validation,39997
+standard,test,40003
+unseen_attack,train,113682
+unseen_attack,validation,37891
+unseen_attack,test,48427

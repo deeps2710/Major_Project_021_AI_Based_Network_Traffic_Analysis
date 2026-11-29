@@ -1,6 +1,7 @@
 """Audit all hybrid configurations, held-out counts and validation-only selection."""
 import argparse
 import json
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -23,6 +24,9 @@ def compare_metrics(expected,actual):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output',type=Path,help='Separate audit destination; preserve historical verification')
+    args = parser.parse_args()
     output=ROOT/'results/comparison/phase4'
     records={}
     for experiment in ('standard','unseen_attack'):
@@ -108,7 +112,10 @@ def main():
     audit={'hybrids':records,'seven_model_comparison_verified':True,'held_out_category':heldout,
         'unseen_counts_and_recalls_recomputed':True,'final_selection_recomputed_from_validation_only':True,
         'figures_300_dpi_verified':len(figures),'all_experiments_complete':True}
-    write_json(output/'phase4_verification.json',audit)
+    destination = args.output or output/'phase4_verification.json'
+    if args.output and destination.exists():
+        raise FileExistsError('Audit output already exists; choose a new destination')
+    write_json(destination,audit)
     print(f'PASS seven-model comparison, 10,530 held-out DDoS records per model, validation-only final selection and {len(figures)} 300-DPI figures.',flush=True)
 
 

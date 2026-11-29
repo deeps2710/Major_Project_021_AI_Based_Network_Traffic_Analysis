@@ -1,0 +1,385 @@
+{
+  "tables": [
+    {
+      "id": "01_dataset_summary",
+      "title": "Dataset summary",
+      "csv": "tables/01_dataset_summary.csv",
+      "markdown": "tables/01_dataset_summary.md",
+      "source_files": [
+        "results/dataset/dataset_summary.json"
+      ]
+    },
+    {
+      "id": "02_attack_categories",
+      "title": "Attack category distribution",
+      "csv": "tables/02_attack_categories.csv",
+      "markdown": "tables/02_attack_categories.md",
+      "source_files": [
+        "results/dataset/dataset_distribution.csv"
+      ]
+    },
+    {
+      "id": "03_data_cleaning",
+      "title": "Data cleaning accounting",
+      "csv": "tables/03_data_cleaning.csv",
+      "markdown": "tables/03_data_cleaning.md",
+      "source_files": [
+        "results/dataset/data_cleaning_summary.csv"
+      ]
+    },
+    {
+      "id": "04_dataset_splits",
+      "title": "Experimental split sizes",
+      "csv": "tables/04_dataset_splits.csv",
+      "markdown": "tables/04_dataset_splits.md",
+      "source_files": [
+        "results/dataset/split_summary.csv"
+      ]
+    },
+    {
+      "id": "05_model_hyperparameters",
+      "title": "Executed model and hybrid configurations",
+      "csv": "tables/05_model_hyperparameters.csv",
+      "markdown": "tables/05_model_hyperparameters.md",
+      "source_files": [
+        "results/individual/random_forest/hyperparameters.json",
+        "results/individual/isolation_forest/hyperparameters.json",
+        "results/individual/xgboost/hyperparameters.json",
+        "results/individual/autoencoder/hyperparameters.json",
+        "results/hybrid/rf_if/hyperparameters.json",
+        "results/hybrid/xgb_if/hyperparameters.json",
+        "results/hybrid/rf_ae/hyperparameters.json",
+        "results/unseen_attack/individual/random_forest/hyperparameters.json",
+        "results/unseen_attack/individual/isolation_forest/hyperparameters.json",
+        "results/unseen_attack/individual/xgboost/hyperparameters.json",
+        "results/unseen_attack/individual/autoencoder/hyperparameters.json",
+        "results/unseen_attack/hybrid/rf_if/hyperparameters.json",
+        "results/unseen_attack/hybrid/xgb_if/hyperparameters.json",
+        "results/unseen_attack/hybrid/rf_ae/hyperparameters.json"
+      ]
+    },
+    {
+      "id": "06_individual_results",
+      "title": "Four individual standard-test results",
+      "csv": "tables/06_individual_results.csv",
+      "markdown": "tables/06_individual_results.md",
+      "source_files": [
+        "results/comparison/phase4/model_comparison.csv"
+      ]
+    },
+    {
+      "id": "07_hybrid_results",
+      "title": "Three selected hybrid standard-test results",
+      "csv": "tables/07_hybrid_results.csv",
+      "markdown": "tables/07_hybrid_results.md",
+      "source_files": [
+        "results/comparison/phase4/model_comparison.csv"
+      ]
+    },
+    {
+      "id": "09_seven_model_comparison",
+      "title": "Seven-model standard-test comparison",
+      "csv": "tables/09_seven_model_comparison.csv",
+      "markdown": "tables/09_seven_model_comparison.md",
+      "source_files": [
+        "results/comparison/phase4/model_comparison.csv"
+      ]
+    },
+    {
+      "id": "08_fusion_comparison",
+      "title": "All fusion candidates in both protocols",
+      "csv": "tables/08_fusion_comparison.csv",
+      "markdown": "tables/08_fusion_comparison.md",
+      "source_files": [
+        "results/comparison/phase4/fusion_strategy_comparison.csv"
+      ]
+    },
+    {
+      "id": "10_attack_wise_detection",
+      "title": "Attack-category detection and benign false positives",
+      "csv": "tables/10_attack_wise_detection.csv",
+      "markdown": "tables/10_attack_wise_detection.md",
+      "source_files": [
+        "results/comparison/phase4/attack_wise_performance.csv"
+      ]
+    },
+    {
+      "id": "11_heldout_results",
+      "title": "Held-out DDoS experiment",
+      "csv": "tables/11_heldout_results.csv",
+      "markdown": "tables/11_heldout_results.md",
+      "source_files": [
+        "results/comparison/phase4/unseen_attack_comparison.csv"
+      ]
+    },
+    {
+      "id": "14_hybrid_advantages",
+      "title": "Measured hybrid changes against supervised baselines",
+      "csv": "tables/14_hybrid_advantages.csv",
+      "markdown": "tables/14_hybrid_advantages.md",
+      "source_files": [
+        "results/comparison/phase4/hybrid_advantage_analysis.csv"
+      ]
+    },
+    {
+      "id": "12_final_selection",
+      "title": "Validation-only final model selection",
+      "csv": "tables/12_final_selection.csv",
+      "markdown": "tables/12_final_selection.md",
+      "source_files": [
+        "results/comparison/phase4/final_model_selection.json"
+      ]
+    },
+    {
+      "id": "13_computational_cost",
+      "title": "Computational cost accounting",
+      "csv": "tables/13_computational_cost.csv",
+      "markdown": "tables/13_computational_cost.md",
+      "source_files": [
+        "results/comparison/phase4/model_comparison.csv"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "figure": "dataset_class_distribution.png",
+      "source": "results/dataset/figures/01_benign_vs_malicious.png",
+      "sha256": "591f8b8dbfc18378eff539bf779a01426267231892abdffb9d985725681d2ca9",
+      "dpi": 300
+    },
+    {
+      "figure": "dataset_attack_categories.png",
+      "source": "results/dataset/figures/02_attack_categories.png",
+      "sha256": "3222a2c590fdeb05c0089d6999e7fbb3dd6cf80287e8dc1a2d90ba7c90003f0c",
+      "dpi": 300
+    },
+    {
+      "figure": "feature_correlation.png",
+      "source": "results/dataset/figures/04_feature_correlation.png",
+      "sha256": "58b9faf4bb53d9e1fa88ae1b995b0de7c57ffc572400b585445c6a4722779a96",
+      "dpi": 300
+    },
+    {
+      "figure": "preprocessing_counts.png",
+      "source": "results/dataset/figures/06_preprocessing_record_counts.png",
+      "sha256": "2baad141482dfc5865865f137bbb0e20a5a8fb8273a9f5acf45afe3c03ad2316",
+      "dpi": 300
+    },
+    {
+      "figure": "autoencoder_training_validation_loss.png",
+      "source": "results/individual/autoencoder/training_validation_loss.png",
+      "sha256": "65c4b0f625634c7b96f3e788ae6dae994c23810b98d3e968702d7bd044b60b04",
+      "dpi": 300
+    },
+    {
+      "figure": "isolation_forest_anomaly_distribution.png",
+      "source": "results/individual/isolation_forest/anomaly_score_distribution.png",
+      "sha256": "446d5796b7f4ed34be060e814c8a00470189e5e6f42c61fa1a75cf0b6d0c8b31",
+      "dpi": 300
+    },
+    {
+      "figure": "autoencoder_reconstruction_distribution.png",
+      "source": "results/individual/autoencoder/reconstruction_error_distribution.png",
+      "sha256": "ef559d928f0f4bc3f30664a11aa7699a1f822b471a2d5744a40bf9a8ac1fa1f8",
+      "dpi": 300
+    },
+    {
+      "figure": "standard_random_forest_confusion_matrix.png",
+      "source": "results/individual/random_forest/confusion_matrix.png",
+      "sha256": "f8caa96c02e1e072819f085eb07814736eea7778cdc3a554b099c22b19f9d0a7",
+      "dpi": 300
+    },
+    {
+      "figure": "standard_isolation_forest_confusion_matrix.png",
+      "source": "results/individual/isolation_forest/confusion_matrix.png",
+      "sha256": "df76328a25882eb3b961f68b8b98939d1dfdfbec3c628b446bca58bd2dea7add",
+      "dpi": 300
+    },
+    {
+      "figure": "standard_xgboost_confusion_matrix.png",
+      "source": "results/individual/xgboost/confusion_matrix.png",
+      "sha256": "e5fcf51921e88e72ca0d0855d55f97b607c7669b0a02abdccc81044ef26c7270",
+      "dpi": 300
+    },
+    {
+      "figure": "standard_autoencoder_confusion_matrix.png",
+      "source": "results/individual/autoencoder/confusion_matrix.png",
+      "sha256": "fd2371f75c0529f44b7ca0d651953567a86648b014f89abbf0123bc077189df5",
+      "dpi": 300
+    },
+    {
+      "figure": "standard_rf_if_confusion_matrix.png",
+      "source": "results/hybrid/rf_if/confusion_matrix.png",
+      "sha256": "032e4bdddc48d2fa931a64894f9caf76c39eb3e5d4d902b7f1abe3a85330f460",
+      "dpi": 300
+    },
+    {
+      "figure": "standard_xgb_if_confusion_matrix.png",
+      "source": "results/hybrid/xgb_if/confusion_matrix.png",
+      "sha256": "ff390c79d4348fe613d65024927287c71fb1eea998c8875653006f59f1e3091e",
+      "dpi": 300
+    },
+    {
+      "figure": "standard_rf_ae_confusion_matrix.png",
+      "source": "results/hybrid/rf_ae/confusion_matrix.png",
+      "sha256": "c400c5d3309253341febbaf02d6280a6cc43a4326c76daeb7860a5990f412c43",
+      "dpi": 300
+    },
+    {
+      "figure": "standard_rf_if_fusion_comparison.png",
+      "source": "results/hybrid/rf_if/fusion_strategy_comparison.png",
+      "sha256": "ac2ce9396fe5a9a7efc1083d2e6d4691bc755d3f21ca58b77a02e208cf9db599",
+      "dpi": 300
+    },
+    {
+      "figure": "standard_xgb_if_fusion_comparison.png",
+      "source": "results/hybrid/xgb_if/fusion_strategy_comparison.png",
+      "sha256": "9f37ad52842bfa74405a6b3f9f00e9d7cdb0bfbac11bb2cd659e7eb190f6c016",
+      "dpi": 300
+    },
+    {
+      "figure": "standard_rf_ae_fusion_comparison.png",
+      "source": "results/hybrid/rf_ae/fusion_strategy_comparison.png",
+      "sha256": "47bb50cc9727edc9b4e12db482194068dd7a9f6cc39883a9e2103a6279c56b42",
+      "dpi": 300
+    },
+    {
+      "figure": "accuracy_comparison.png",
+      "source": "results/comparison/phase4/figures/accuracy_comparison.png",
+      "sha256": "fa3daf3874a02671ad7fccc8b53a06f38074c59e40cc7a870dff1318d1963d3e",
+      "dpi": 300
+    },
+    {
+      "figure": "precision_recall_f1_comparison.png",
+      "source": "results/comparison/phase4/figures/precision_recall_f1_comparison.png",
+      "sha256": "133427797628a7c21a5a0fbd51cdcb654101b827671e7183ee73127337484943",
+      "dpi": 300
+    },
+    {
+      "figure": "combined_roc_curves.png",
+      "source": "results/comparison/phase4/figures/combined_roc_curves.png",
+      "sha256": "ad19e37715df60a1a3ec9127f1d7c8b53f062faf4c399f6fe921f1aae41c7d2b",
+      "dpi": 300
+    },
+    {
+      "figure": "combined_precision_recall_curves.png",
+      "source": "results/comparison/phase4/figures/combined_precision_recall_curves.png",
+      "sha256": "5953ae4b5acf7863d095610d7b349d43dc5d36c128ea40d25b159a1d113e8512",
+      "dpi": 300
+    },
+    {
+      "figure": "false_positive_rate_comparison.png",
+      "source": "results/comparison/phase4/figures/false_positive_rate_comparison.png",
+      "sha256": "ee8f9f92c49fd18dd7abd3b7c0e8832b5d761494bd2a1e4e98ac7da5e32dfeeb",
+      "dpi": 300
+    },
+    {
+      "figure": "false_negative_rate_comparison.png",
+      "source": "results/comparison/phase4/figures/false_negative_rate_comparison.png",
+      "sha256": "43a4ad29cdad3d07d3c3026cb4ee8b6f182fea93fa3b672548c69fbe7b73cb65",
+      "dpi": 300
+    },
+    {
+      "figure": "inference_time_comparison.png",
+      "source": "results/comparison/phase4/figures/inference_time_comparison.png",
+      "sha256": "8453e95cdbcd1ac15111e010f6ddf9e396c4148208e5d5dd69072516894993ff",
+      "dpi": 300
+    },
+    {
+      "figure": "unseen_attack_recall_comparison.png",
+      "source": "results/comparison/phase4/figures/unseen_attack_recall_comparison.png",
+      "sha256": "2a19fce74fa818065565601207a8df28598b6d03fec9282a2047b8da31e07b26",
+      "dpi": 300
+    },
+    {
+      "figure": "known_vs_unseen_recall.png",
+      "source": "results/comparison/phase4/figures/known_vs_unseen_recall.png",
+      "sha256": "7570d2c993e295eada28f89da0d3ea1c9267b1d0606007e3fdb17375bea6d943",
+      "dpi": 300
+    },
+    {
+      "figure": "unseen_recall_vs_false_positive_rate.png",
+      "source": "results/comparison/phase4/figures/unseen_recall_vs_false_positive_rate.png",
+      "sha256": "a0ec1524e75be744d2c97d0634752d2a8bd4c5cc56dffdd1ea05ad3a8b3cb7ae",
+      "dpi": 300
+    },
+    {
+      "figure": "system_architecture.png",
+      "source": "scripts/build_report_assets.py",
+      "sha256": "11707ecf73e7723d483b68bbd6de322c786a48e6fd6e563333f692ab6e0f785d",
+      "dpi": 300
+    },
+    {
+      "figure": "system_preprocessing.png",
+      "source": "scripts/build_report_assets.py",
+      "sha256": "5414a29924026e2a22329a720371f7c88c5960655d86d9bb69544c7c76283500",
+      "dpi": 300
+    },
+    {
+      "figure": "system_hybrid.png",
+      "source": "scripts/build_report_assets.py",
+      "sha256": "4d8c581ea17b13425e25b6a691568bc0d1ae9bb15c5f8366e9bdbbb0e904c784",
+      "dpi": 300
+    }
+  ],
+  "source_sha256": {
+    "results/comparison/phase4/attack_wise_performance.csv": "ec5af7750e3ab161bf3fd074c3ba0ab064bf9c484f9fdae966fe0ea3bcc049ba",
+    "results/comparison/phase4/figures/accuracy_comparison.png": "fa3daf3874a02671ad7fccc8b53a06f38074c59e40cc7a870dff1318d1963d3e",
+    "results/comparison/phase4/figures/combined_precision_recall_curves.png": "5953ae4b5acf7863d095610d7b349d43dc5d36c128ea40d25b159a1d113e8512",
+    "results/comparison/phase4/figures/combined_roc_curves.png": "ad19e37715df60a1a3ec9127f1d7c8b53f062faf4c399f6fe921f1aae41c7d2b",
+    "results/comparison/phase4/figures/false_negative_rate_comparison.png": "43a4ad29cdad3d07d3c3026cb4ee8b6f182fea93fa3b672548c69fbe7b73cb65",
+    "results/comparison/phase4/figures/false_positive_rate_comparison.png": "ee8f9f92c49fd18dd7abd3b7c0e8832b5d761494bd2a1e4e98ac7da5e32dfeeb",
+    "results/comparison/phase4/figures/inference_time_comparison.png": "8453e95cdbcd1ac15111e010f6ddf9e396c4148208e5d5dd69072516894993ff",
+    "results/comparison/phase4/figures/known_vs_unseen_recall.png": "7570d2c993e295eada28f89da0d3ea1c9267b1d0606007e3fdb17375bea6d943",
+    "results/comparison/phase4/figures/precision_recall_f1_comparison.png": "133427797628a7c21a5a0fbd51cdcb654101b827671e7183ee73127337484943",
+    "results/comparison/phase4/figures/unseen_attack_recall_comparison.png": "2a19fce74fa818065565601207a8df28598b6d03fec9282a2047b8da31e07b26",
+    "results/comparison/phase4/figures/unseen_recall_vs_false_positive_rate.png": "a0ec1524e75be744d2c97d0634752d2a8bd4c5cc56dffdd1ea05ad3a8b3cb7ae",
+    "results/comparison/phase4/final_model_selection.json": "e95e5eea553a0a835f0238905a49323ab95796ad7d840ef7f4d24f09df2dd4a6",
+    "results/comparison/phase4/fusion_strategy_comparison.csv": "cf623876fcdb7f52814f2d3ae9d9fe6387d49e17cdc70c8cc163f00464495fa5",
+    "results/comparison/phase4/hybrid_advantage_analysis.csv": "32578c1ac4ec2db28bbf4a825af0783c4588938b1da88d9580ee0a3333cc1f88",
+    "results/comparison/phase4/model_comparison.csv": "641b71517eb0cab5d69a4f1f955bd758b58bf0e04ec7d89d3e7b91d8ad3f399b",
+    "results/comparison/phase4/unseen_attack_comparison.csv": "eec6ba0d472f31f814568547f8238ef7854d7c7879bb098c7506a966672cf277",
+    "results/dataset/data_cleaning_summary.csv": "a4d25ac56839d44b39a5c1389d448179fcbcf1321452256bdad112d0dd9a5a0c",
+    "results/dataset/dataset_distribution.csv": "b4079ba64113ccde0332934bcc191cb005a4967be81a1890b01c666b1a4f41f3",
+    "results/dataset/dataset_summary.json": "301778b2c8bf326d49cc45298b9458edcac5aa47b67b59d8e0b373c5769dc314",
+    "results/dataset/figures/01_benign_vs_malicious.png": "591f8b8dbfc18378eff539bf779a01426267231892abdffb9d985725681d2ca9",
+    "results/dataset/figures/02_attack_categories.png": "3222a2c590fdeb05c0089d6999e7fbb3dd6cf80287e8dc1a2d90ba7c90003f0c",
+    "results/dataset/figures/04_feature_correlation.png": "58b9faf4bb53d9e1fa88ae1b995b0de7c57ffc572400b585445c6a4722779a96",
+    "results/dataset/figures/06_preprocessing_record_counts.png": "2baad141482dfc5865865f137bbb0e20a5a8fb8273a9f5acf45afe3c03ad2316",
+    "results/dataset/split_summary.csv": "9cecab04451f5ad64060e27f9b2bd055a1070066446c8b693f05bca3b6bbd64e",
+    "results/hybrid/rf_ae/confusion_matrix.png": "c400c5d3309253341febbaf02d6280a6cc43a4326c76daeb7860a5990f412c43",
+    "results/hybrid/rf_ae/fusion_strategy_comparison.png": "47bb50cc9727edc9b4e12db482194068dd7a9f6cc39883a9e2103a6279c56b42",
+    "results/hybrid/rf_ae/hyperparameters.json": "522bd8d1da6dad43150e6e654bbb70630ab5896cd87f788816c04ef725c6a1df",
+    "results/hybrid/rf_if/confusion_matrix.png": "032e4bdddc48d2fa931a64894f9caf76c39eb3e5d4d902b7f1abe3a85330f460",
+    "results/hybrid/rf_if/fusion_strategy_comparison.png": "ac2ce9396fe5a9a7efc1083d2e6d4691bc755d3f21ca58b77a02e208cf9db599",
+    "results/hybrid/rf_if/hyperparameters.json": "3d932ee3851d5134cc40587b16b43a8c440b1d235dc6a18a9bf8341bf2c94eb5",
+    "results/hybrid/xgb_if/confusion_matrix.png": "ff390c79d4348fe613d65024927287c71fb1eea998c8875653006f59f1e3091e",
+    "results/hybrid/xgb_if/fusion_strategy_comparison.png": "9f37ad52842bfa74405a6b3f9f00e9d7cdb0bfbac11bb2cd659e7eb190f6c016",
+    "results/hybrid/xgb_if/hyperparameters.json": "a7060efcfbc24511f2c37050cd1555dd4a345c3317325322b6da814c7e9f87aa",
+    "results/individual/autoencoder/confusion_matrix.png": "fd2371f75c0529f44b7ca0d651953567a86648b014f89abbf0123bc077189df5",
+    "results/individual/autoencoder/hyperparameters.json": "c68d7145e1be1fe877533e57ec0713d002d4d1b437dfa4e360cd534be44b6e09",
+    "results/individual/autoencoder/reconstruction_error_distribution.png": "ef559d928f0f4bc3f30664a11aa7699a1f822b471a2d5744a40bf9a8ac1fa1f8",
+    "results/individual/autoencoder/training_validation_loss.png": "65c4b0f625634c7b96f3e788ae6dae994c23810b98d3e968702d7bd044b60b04",
+    "results/individual/isolation_forest/anomaly_score_distribution.png": "446d5796b7f4ed34be060e814c8a00470189e5e6f42c61fa1a75cf0b6d0c8b31",
+    "results/individual/isolation_forest/confusion_matrix.png": "df76328a25882eb3b961f68b8b98939d1dfdfbec3c628b446bca58bd2dea7add",
+    "results/individual/isolation_forest/hyperparameters.json": "47b7eade73f7aa1b15fa61b3f329a0852241c568c494afaca06247923eb6e007",
+    "results/individual/random_forest/confusion_matrix.png": "f8caa96c02e1e072819f085eb07814736eea7778cdc3a554b099c22b19f9d0a7",
+    "results/individual/random_forest/hyperparameters.json": "8e11c0c214dc20ebf6978d6984cbae480f29ae92fadab7639cbb99787982a050",
+    "results/individual/xgboost/confusion_matrix.png": "e5fcf51921e88e72ca0d0855d55f97b607c7669b0a02abdccc81044ef26c7270",
+    "results/individual/xgboost/hyperparameters.json": "be3caf3a5cd01daefac44cd6dd6226c705ed113aed54d2211d913483c703a8fd",
+    "results/unseen_attack/hybrid/rf_ae/hyperparameters.json": "0ba4a15817f44d1b82fda74eccfc4f9f17f18e33b11f63d63d1002460a40b029",
+    "results/unseen_attack/hybrid/rf_if/hyperparameters.json": "c88c8852dd7b42254daa034ed310ab6fb17a8d10429d2b0ea98bf96cb481a7c7",
+    "results/unseen_attack/hybrid/xgb_if/hyperparameters.json": "6f054c82cd19bab57694e0f63d91c70a34386a71d6b08d24fae5551623ec3a43",
+    "results/unseen_attack/individual/autoencoder/hyperparameters.json": "68910ab87320dfd66965a75d26e4bb2aa78d5144fcc86f075efc4c42d95e5907",
+    "results/unseen_attack/individual/isolation_forest/hyperparameters.json": "47b7eade73f7aa1b15fa61b3f329a0852241c568c494afaca06247923eb6e007",
+    "results/unseen_attack/individual/random_forest/hyperparameters.json": "47cad87022f4f3d0bbf84ea5c1c893d0ed363019227c407593f03382a7711a60",
+    "results/unseen_attack/individual/xgboost/hyperparameters.json": "f676c3cd20f661e96e68aebd3bb38f6ac62754ed41c6a6c8678e9525245f36fb",
+    "scripts/build_report_assets.py": "01a5af0f698023ef102e6b1053b3b009c45fb931937fe4278ec488b9dccf6455",
+    "src/inference.py": "c09501aa828fbc0a0d01d2a6b4b2e6c929cc9ca92c59857066d674c0ab1ce5c5",
+    "src/models/hybrid.py": "18eaa886bc43eba024aa1f036c7e480be31e2a09ab01d1d9746b91ef931e6e64",
+    "src/preprocessing/dataset.py": "c090ea676f7652aed13733959c7048541510d89c37c8a3347cca4cf512c49b87"
+  },
+  "source_hash_convention": "JSON/CSV/Python: SHA-256 after CRLF-to-LF normalization, matching Git text checkout; PNG: exact bytes. Original experiment files are unchanged.",
+  "training_performed": false,
+  "diagrams": "Based on implemented local code; source in scripts/build_report_assets.py"
+}

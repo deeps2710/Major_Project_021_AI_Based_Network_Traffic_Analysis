@@ -1,0 +1,3 @@
+PASS report package: 14 CSV/Markdown tables, 30 original 300-DPI PNGs, 3 SVGs, 351 local links.
+PASS screenshot guide: 24 sequential entries; 15 essential / 9 optional; captions, commands/pages and chapters recorded.
+PASS source hashes and preservation of original figures. Regeneration compared: True.

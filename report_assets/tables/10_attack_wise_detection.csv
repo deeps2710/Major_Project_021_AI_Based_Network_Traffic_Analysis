@@ -1,0 +1,211 @@
+experiment,model,model_display_name,attack_category,records,flagged_malicious,missed_attacks,detection_recall,benign_false_positive_rate,held_out_category
+standard,random_forest,Random Forest,BENIGN,31636,54,0,,0.0017069161714502465,False
+standard,random_forest,Random Forest,Bot,215,211,4,0.98139534883720925,,False
+standard,random_forest,Random Forest,DDoS,2106,2103,3,0.99857549857549854,,False
+standard,random_forest,Random Forest,DoS GoldenEye,340,340,0,1,,False
+standard,random_forest,Random Forest,DoS Hulk,2777,2774,3,0.99891969751530429,,False
+standard,random_forest,Random Forest,DoS Slowhttptest,264,264,0,1,,False
+standard,random_forest,Random Forest,DoS slowloris,266,266,0,1,,False
+standard,random_forest,Random Forest,FTP-Patator,274,274,0,1,,False
+standard,random_forest,Random Forest,Heartbleed,2,2,0,1,,False
+standard,random_forest,Random Forest,Infiltration,7,6,1,0.8571428571428571,,False
+standard,random_forest,Random Forest,PortScan,1540,1540,0,1,,False
+standard,random_forest,Random Forest,SSH-Patator,234,234,0,1,,False
+standard,random_forest,Random Forest,Web Attack - Brute Force,207,206,1,0.99516908212560384,,False
+standard,random_forest,Random Forest,Web Attack - Sql Injection,4,3,1,0.75,,False
+standard,random_forest,Random Forest,Web Attack - XSS,131,129,2,0.98473282442748089,,False
+standard,xgboost,XGBoost,BENIGN,31636,40,0,,0.0012643823492224048,False
+standard,xgboost,XGBoost,Bot,215,206,9,0.95813953488372094,,False
+standard,xgboost,XGBoost,DDoS,2106,2102,4,0.99810066476733139,,False
+standard,xgboost,XGBoost,DoS GoldenEye,340,338,2,0.99411764705882355,,False
+standard,xgboost,XGBoost,DoS Hulk,2777,2775,2,0.9992797983435362,,False
+standard,xgboost,XGBoost,DoS Slowhttptest,264,264,0,1,,False
+standard,xgboost,XGBoost,DoS slowloris,266,266,0,1,,False
+standard,xgboost,XGBoost,FTP-Patator,274,273,1,0.9963503649635036,,False
+standard,xgboost,XGBoost,Heartbleed,2,2,0,1,,False
+standard,xgboost,XGBoost,Infiltration,7,6,1,0.8571428571428571,,False
+standard,xgboost,XGBoost,PortScan,1540,1540,0,1,,False
+standard,xgboost,XGBoost,SSH-Patator,234,233,1,0.99572649572649574,,False
+standard,xgboost,XGBoost,Web Attack - Brute Force,207,206,1,0.99516908212560384,,False
+standard,xgboost,XGBoost,Web Attack - Sql Injection,4,4,0,1,,False
+standard,xgboost,XGBoost,Web Attack - XSS,131,129,2,0.98473282442748089,,False
+standard,isolation_forest,Isolation Forest,BENIGN,31636,2017,0,,0.063756479959539758,False
+standard,isolation_forest,Isolation Forest,Bot,215,2,213,0.0093023255813953487,,False
+standard,isolation_forest,Isolation Forest,DDoS,2106,1209,897,0.57407407407407407,,False
+standard,isolation_forest,Isolation Forest,DoS GoldenEye,340,189,151,0.55588235294117649,,False
+standard,isolation_forest,Isolation Forest,DoS Hulk,2777,2453,324,0.88332733165286281,,False
+standard,isolation_forest,Isolation Forest,DoS Slowhttptest,264,214,50,0.81060606060606055,,False
+standard,isolation_forest,Isolation Forest,DoS slowloris,266,156,110,0.5864661654135338,,False
+standard,isolation_forest,Isolation Forest,FTP-Patator,274,0,274,0,,False
+standard,isolation_forest,Isolation Forest,Heartbleed,2,2,0,1,,False
+standard,isolation_forest,Isolation Forest,Infiltration,7,7,0,1,,False
+standard,isolation_forest,Isolation Forest,PortScan,1540,4,1536,0.0025974025974025974,,False
+standard,isolation_forest,Isolation Forest,SSH-Patator,234,0,234,0,,False
+standard,isolation_forest,Isolation Forest,Web Attack - Brute Force,207,11,196,0.053140096618357488,,False
+standard,isolation_forest,Isolation Forest,Web Attack - Sql Injection,4,0,4,0,,False
+standard,isolation_forest,Isolation Forest,Web Attack - XSS,131,2,129,0.015267175572519083,,False
+standard,autoencoder,Autoencoder,BENIGN,31636,1688,0,,0.053356935137185486,False
+standard,autoencoder,Autoencoder,Bot,215,2,213,0.0093023255813953487,,False
+standard,autoencoder,Autoencoder,DDoS,2106,1302,804,0.61823361823361822,,False
+standard,autoencoder,Autoencoder,DoS GoldenEye,340,241,99,0.70882352941176474,,False
+standard,autoencoder,Autoencoder,DoS Hulk,2777,2442,335,0.87936622254231189,,False
+standard,autoencoder,Autoencoder,DoS Slowhttptest,264,252,12,0.95454545454545459,,False
+standard,autoencoder,Autoencoder,DoS slowloris,266,161,105,0.60526315789473684,,False
+standard,autoencoder,Autoencoder,FTP-Patator,274,0,274,0,,False
+standard,autoencoder,Autoencoder,Heartbleed,2,2,0,1,,False
+standard,autoencoder,Autoencoder,Infiltration,7,5,2,0.7142857142857143,,False
+standard,autoencoder,Autoencoder,PortScan,1540,139,1401,0.090259740259740262,,False
+standard,autoencoder,Autoencoder,SSH-Patator,234,1,233,0.0042735042735042739,,False
+standard,autoencoder,Autoencoder,Web Attack - Brute Force,207,11,196,0.053140096618357488,,False
+standard,autoencoder,Autoencoder,Web Attack - Sql Injection,4,0,4,0,,False
+standard,autoencoder,Autoencoder,Web Attack - XSS,131,4,127,0.030534351145038167,,False
+standard,rf_if,Random Forest + Isolation Forest,BENIGN,31636,42,0,,0.001327601466683525,False
+standard,rf_if,Random Forest + Isolation Forest,Bot,215,203,12,0.94418604651162785,,False
+standard,rf_if,Random Forest + Isolation Forest,DDoS,2106,2102,4,0.99810066476733139,,False
+standard,rf_if,Random Forest + Isolation Forest,DoS GoldenEye,340,340,0,1,,False
+standard,rf_if,Random Forest + Isolation Forest,DoS Hulk,2777,2772,5,0.99819949585884049,,False
+standard,rf_if,Random Forest + Isolation Forest,DoS Slowhttptest,264,264,0,1,,False
+standard,rf_if,Random Forest + Isolation Forest,DoS slowloris,266,266,0,1,,False
+standard,rf_if,Random Forest + Isolation Forest,FTP-Patator,274,273,1,0.9963503649635036,,False
+standard,rf_if,Random Forest + Isolation Forest,Heartbleed,2,2,0,1,,False
+standard,rf_if,Random Forest + Isolation Forest,Infiltration,7,6,1,0.8571428571428571,,False
+standard,rf_if,Random Forest + Isolation Forest,PortScan,1540,1540,0,1,,False
+standard,rf_if,Random Forest + Isolation Forest,SSH-Patator,234,233,1,0.99572649572649574,,False
+standard,rf_if,Random Forest + Isolation Forest,Web Attack - Brute Force,207,206,1,0.99516908212560384,,False
+standard,rf_if,Random Forest + Isolation Forest,Web Attack - Sql Injection,4,3,1,0.75,,False
+standard,rf_if,Random Forest + Isolation Forest,Web Attack - XSS,131,129,2,0.98473282442748089,,False
+standard,xgb_if,XGBoost + Isolation Forest,BENIGN,31636,39,0,,0.0012327727904918448,False
+standard,xgb_if,XGBoost + Isolation Forest,Bot,215,206,9,0.95813953488372094,,False
+standard,xgb_if,XGBoost + Isolation Forest,DDoS,2106,2102,4,0.99810066476733139,,False
+standard,xgb_if,XGBoost + Isolation Forest,DoS GoldenEye,340,339,1,0.99705882352941178,,False
+standard,xgb_if,XGBoost + Isolation Forest,DoS Hulk,2777,2775,2,0.9992797983435362,,False
+standard,xgb_if,XGBoost + Isolation Forest,DoS Slowhttptest,264,264,0,1,,False
+standard,xgb_if,XGBoost + Isolation Forest,DoS slowloris,266,266,0,1,,False
+standard,xgb_if,XGBoost + Isolation Forest,FTP-Patator,274,273,1,0.9963503649635036,,False
+standard,xgb_if,XGBoost + Isolation Forest,Heartbleed,2,2,0,1,,False
+standard,xgb_if,XGBoost + Isolation Forest,Infiltration,7,6,1,0.8571428571428571,,False
+standard,xgb_if,XGBoost + Isolation Forest,PortScan,1540,1540,0,1,,False
+standard,xgb_if,XGBoost + Isolation Forest,SSH-Patator,234,233,1,0.99572649572649574,,False
+standard,xgb_if,XGBoost + Isolation Forest,Web Attack - Brute Force,207,206,1,0.99516908212560384,,False
+standard,xgb_if,XGBoost + Isolation Forest,Web Attack - Sql Injection,4,4,0,1,,False
+standard,xgb_if,XGBoost + Isolation Forest,Web Attack - XSS,131,129,2,0.98473282442748089,,False
+standard,rf_ae,Random Forest + Autoencoder,BENIGN,31636,43,0,,0.0013592110254140853,False
+standard,rf_ae,Random Forest + Autoencoder,Bot,215,208,7,0.96744186046511627,,False
+standard,rf_ae,Random Forest + Autoencoder,DDoS,2106,2102,4,0.99810066476733139,,False
+standard,rf_ae,Random Forest + Autoencoder,DoS GoldenEye,340,340,0,1,,False
+standard,rf_ae,Random Forest + Autoencoder,DoS Hulk,2777,2772,5,0.99819949585884049,,False
+standard,rf_ae,Random Forest + Autoencoder,DoS Slowhttptest,264,264,0,1,,False
+standard,rf_ae,Random Forest + Autoencoder,DoS slowloris,266,266,0,1,,False
+standard,rf_ae,Random Forest + Autoencoder,FTP-Patator,274,273,1,0.9963503649635036,,False
+standard,rf_ae,Random Forest + Autoencoder,Heartbleed,2,2,0,1,,False
+standard,rf_ae,Random Forest + Autoencoder,Infiltration,7,6,1,0.8571428571428571,,False
+standard,rf_ae,Random Forest + Autoencoder,PortScan,1540,1540,0,1,,False
+standard,rf_ae,Random Forest + Autoencoder,SSH-Patator,234,233,1,0.99572649572649574,,False
+standard,rf_ae,Random Forest + Autoencoder,Web Attack - Brute Force,207,206,1,0.99516908212560384,,False
+standard,rf_ae,Random Forest + Autoencoder,Web Attack - Sql Injection,4,3,1,0.75,,False
+standard,rf_ae,Random Forest + Autoencoder,Web Attack - XSS,131,129,2,0.98473282442748089,,False
+unseen_attack,random_forest,Random Forest,BENIGN,31636,53,0,,0.0016753066127196865,False
+unseen_attack,random_forest,Random Forest,Bot,215,213,2,0.99069767441860468,,False
+unseen_attack,random_forest,Random Forest,DDoS,10530,6702,3828,0.63646723646723646,,True
+unseen_attack,random_forest,Random Forest,DoS GoldenEye,340,337,3,0.99117647058823533,,False
+unseen_attack,random_forest,Random Forest,DoS Hulk,2777,2773,4,0.99855959668707239,,False
+unseen_attack,random_forest,Random Forest,DoS Slowhttptest,264,262,2,0.99242424242424243,,False
+unseen_attack,random_forest,Random Forest,DoS slowloris,266,264,2,0.99248120300751874,,False
+unseen_attack,random_forest,Random Forest,FTP-Patator,274,274,0,1,,False
+unseen_attack,random_forest,Random Forest,Heartbleed,2,2,0,1,,False
+unseen_attack,random_forest,Random Forest,Infiltration,7,5,2,0.7142857142857143,,False
+unseen_attack,random_forest,Random Forest,PortScan,1540,1539,1,0.99935064935064932,,False
+unseen_attack,random_forest,Random Forest,SSH-Patator,234,234,0,1,,False
+unseen_attack,random_forest,Random Forest,Web Attack - Brute Force,207,207,0,1,,False
+unseen_attack,random_forest,Random Forest,Web Attack - Sql Injection,4,4,0,1,,False
+unseen_attack,random_forest,Random Forest,Web Attack - XSS,131,130,1,0.99236641221374045,,False
+unseen_attack,xgboost,XGBoost,BENIGN,31636,34,0,,0.001074724996839044,False
+unseen_attack,xgboost,XGBoost,Bot,215,212,3,0.98604651162790702,,False
+unseen_attack,xgboost,XGBoost,DDoS,10530,6441,4089,0.61168091168091165,,True
+unseen_attack,xgboost,XGBoost,DoS GoldenEye,340,337,3,0.99117647058823533,,False
+unseen_attack,xgboost,XGBoost,DoS Hulk,2777,2774,3,0.99891969751530429,,False
+unseen_attack,xgboost,XGBoost,DoS Slowhttptest,264,263,1,0.99621212121212122,,False
+unseen_attack,xgboost,XGBoost,DoS slowloris,266,266,0,1,,False
+unseen_attack,xgboost,XGBoost,FTP-Patator,274,274,0,1,,False
+unseen_attack,xgboost,XGBoost,Heartbleed,2,2,0,1,,False
+unseen_attack,xgboost,XGBoost,Infiltration,7,3,4,0.42857142857142855,,False
+unseen_attack,xgboost,XGBoost,PortScan,1540,1537,3,0.99805194805194808,,False
+unseen_attack,xgboost,XGBoost,SSH-Patator,234,232,2,0.99145299145299148,,False
+unseen_attack,xgboost,XGBoost,Web Attack - Brute Force,207,207,0,1,,False
+unseen_attack,xgboost,XGBoost,Web Attack - Sql Injection,4,3,1,0.75,,False
+unseen_attack,xgboost,XGBoost,Web Attack - XSS,131,131,0,1,,False
+unseen_attack,isolation_forest,Isolation Forest,BENIGN,31636,1555,0,,0.049152863826020986,False
+unseen_attack,isolation_forest,Isolation Forest,Bot,215,2,213,0.0093023255813953487,,False
+unseen_attack,isolation_forest,Isolation Forest,DDoS,10530,5296,5234,0.50294396961063625,,True
+unseen_attack,isolation_forest,Isolation Forest,DoS GoldenEye,340,138,202,0.40588235294117647,,False
+unseen_attack,isolation_forest,Isolation Forest,DoS Hulk,2777,2406,371,0.86640259272596332,,False
+unseen_attack,isolation_forest,Isolation Forest,DoS Slowhttptest,264,213,51,0.80681818181818177,,False
+unseen_attack,isolation_forest,Isolation Forest,DoS slowloris,266,156,110,0.5864661654135338,,False
+unseen_attack,isolation_forest,Isolation Forest,FTP-Patator,274,0,274,0,,False
+unseen_attack,isolation_forest,Isolation Forest,Heartbleed,2,2,0,1,,False
+unseen_attack,isolation_forest,Isolation Forest,Infiltration,7,5,2,0.7142857142857143,,False
+unseen_attack,isolation_forest,Isolation Forest,PortScan,1540,1,1539,0.00064935064935064935,,False
+unseen_attack,isolation_forest,Isolation Forest,SSH-Patator,234,0,234,0,,False
+unseen_attack,isolation_forest,Isolation Forest,Web Attack - Brute Force,207,13,194,0.06280193236714976,,False
+unseen_attack,isolation_forest,Isolation Forest,Web Attack - Sql Injection,4,0,4,0,,False
+unseen_attack,isolation_forest,Isolation Forest,Web Attack - XSS,131,6,125,0.045801526717557252,,False
+unseen_attack,autoencoder,Autoencoder,BENIGN,31636,790,0,,0.024971551397142498,False
+unseen_attack,autoencoder,Autoencoder,Bot,215,2,213,0.0093023255813953487,,False
+unseen_attack,autoencoder,Autoencoder,DDoS,10530,6275,4255,0.59591642924976262,,True
+unseen_attack,autoencoder,Autoencoder,DoS GoldenEye,340,206,134,0.60588235294117643,,False
+unseen_attack,autoencoder,Autoencoder,DoS Hulk,2777,2399,378,0.86388188692833989,,False
+unseen_attack,autoencoder,Autoencoder,DoS Slowhttptest,264,251,13,0.9507575757575758,,False
+unseen_attack,autoencoder,Autoencoder,DoS slowloris,266,169,97,0.63533834586466165,,False
+unseen_attack,autoencoder,Autoencoder,FTP-Patator,274,0,274,0,,False
+unseen_attack,autoencoder,Autoencoder,Heartbleed,2,2,0,1,,False
+unseen_attack,autoencoder,Autoencoder,Infiltration,7,5,2,0.7142857142857143,,False
+unseen_attack,autoencoder,Autoencoder,PortScan,1540,6,1534,0.0038961038961038961,,False
+unseen_attack,autoencoder,Autoencoder,SSH-Patator,234,0,234,0,,False
+unseen_attack,autoencoder,Autoencoder,Web Attack - Brute Force,207,13,194,0.06280193236714976,,False
+unseen_attack,autoencoder,Autoencoder,Web Attack - Sql Injection,4,0,4,0,,False
+unseen_attack,autoencoder,Autoencoder,Web Attack - XSS,131,7,124,0.053435114503816793,,False
+unseen_attack,rf_if,Random Forest + Isolation Forest,BENIGN,31636,38,0,,0.0012011632317612845,False
+unseen_attack,rf_if,Random Forest + Isolation Forest,Bot,215,208,7,0.96744186046511627,,False
+unseen_attack,rf_if,Random Forest + Isolation Forest,DDoS,10530,6699,3831,0.63618233618233622,,True
+unseen_attack,rf_if,Random Forest + Isolation Forest,DoS GoldenEye,340,337,3,0.99117647058823533,,False
+unseen_attack,rf_if,Random Forest + Isolation Forest,DoS Hulk,2777,2768,9,0.99675909254591288,,False
+unseen_attack,rf_if,Random Forest + Isolation Forest,DoS Slowhttptest,264,262,2,0.99242424242424243,,False
+unseen_attack,rf_if,Random Forest + Isolation Forest,DoS slowloris,266,264,2,0.99248120300751874,,False
+unseen_attack,rf_if,Random Forest + Isolation Forest,FTP-Patator,274,274,0,1,,False
+unseen_attack,rf_if,Random Forest + Isolation Forest,Heartbleed,2,2,0,1,,False
+unseen_attack,rf_if,Random Forest + Isolation Forest,Infiltration,7,5,2,0.7142857142857143,,False
+unseen_attack,rf_if,Random Forest + Isolation Forest,PortScan,1540,1538,2,0.99870129870129876,,False
+unseen_attack,rf_if,Random Forest + Isolation Forest,SSH-Patator,234,232,2,0.99145299145299148,,False
+unseen_attack,rf_if,Random Forest + Isolation Forest,Web Attack - Brute Force,207,207,0,1,,False
+unseen_attack,rf_if,Random Forest + Isolation Forest,Web Attack - Sql Injection,4,3,1,0.75,,False
+unseen_attack,rf_if,Random Forest + Isolation Forest,Web Attack - XSS,131,130,1,0.99236641221374045,,False
+unseen_attack,xgb_if,XGBoost + Isolation Forest,BENIGN,31636,38,0,,0.0012011632317612845,False
+unseen_attack,xgb_if,XGBoost + Isolation Forest,Bot,215,212,3,0.98604651162790702,,False
+unseen_attack,xgb_if,XGBoost + Isolation Forest,DDoS,10530,6620,3910,0.62867996201329535,,True
+unseen_attack,xgb_if,XGBoost + Isolation Forest,DoS GoldenEye,340,337,3,0.99117647058823533,,False
+unseen_attack,xgb_if,XGBoost + Isolation Forest,DoS Hulk,2777,2775,2,0.9992797983435362,,False
+unseen_attack,xgb_if,XGBoost + Isolation Forest,DoS Slowhttptest,264,263,1,0.99621212121212122,,False
+unseen_attack,xgb_if,XGBoost + Isolation Forest,DoS slowloris,266,266,0,1,,False
+unseen_attack,xgb_if,XGBoost + Isolation Forest,FTP-Patator,274,274,0,1,,False
+unseen_attack,xgb_if,XGBoost + Isolation Forest,Heartbleed,2,2,0,1,,False
+unseen_attack,xgb_if,XGBoost + Isolation Forest,Infiltration,7,4,3,0.5714285714285714,,False
+unseen_attack,xgb_if,XGBoost + Isolation Forest,PortScan,1540,1537,3,0.99805194805194808,,False
+unseen_attack,xgb_if,XGBoost + Isolation Forest,SSH-Patator,234,232,2,0.99145299145299148,,False
+unseen_attack,xgb_if,XGBoost + Isolation Forest,Web Attack - Brute Force,207,207,0,1,,False
+unseen_attack,xgb_if,XGBoost + Isolation Forest,Web Attack - Sql Injection,4,4,0,1,,False
+unseen_attack,xgb_if,XGBoost + Isolation Forest,Web Attack - XSS,131,131,0,1,,False
+unseen_attack,rf_ae,Random Forest + Autoencoder,BENIGN,31636,40,0,,0.0012643823492224048,False
+unseen_attack,rf_ae,Random Forest + Autoencoder,Bot,215,209,6,0.97209302325581393,,False
+unseen_attack,rf_ae,Random Forest + Autoencoder,DDoS,10530,6699,3831,0.63618233618233622,,True
+unseen_attack,rf_ae,Random Forest + Autoencoder,DoS GoldenEye,340,337,3,0.99117647058823533,,False
+unseen_attack,rf_ae,Random Forest + Autoencoder,DoS Hulk,2777,2770,7,0.99747929420237669,,False
+unseen_attack,rf_ae,Random Forest + Autoencoder,DoS Slowhttptest,264,262,2,0.99242424242424243,,False
+unseen_attack,rf_ae,Random Forest + Autoencoder,DoS slowloris,266,264,2,0.99248120300751874,,False
+unseen_attack,rf_ae,Random Forest + Autoencoder,FTP-Patator,274,274,0,1,,False
+unseen_attack,rf_ae,Random Forest + Autoencoder,Heartbleed,2,2,0,1,,False
+unseen_attack,rf_ae,Random Forest + Autoencoder,Infiltration,7,5,2,0.7142857142857143,,False
+unseen_attack,rf_ae,Random Forest + Autoencoder,PortScan,1540,1538,2,0.99870129870129876,,False
+unseen_attack,rf_ae,Random Forest + Autoencoder,SSH-Patator,234,232,2,0.99145299145299148,,False
+unseen_attack,rf_ae,Random Forest + Autoencoder,Web Attack - Brute Force,207,207,0,1,,False
+unseen_attack,rf_ae,Random Forest + Autoencoder,Web Attack - Sql Injection,4,3,1,0.75,,False
+unseen_attack,rf_ae,Random Forest + Autoencoder,Web Attack - XSS,131,130,1,0.99236641221374045,,False

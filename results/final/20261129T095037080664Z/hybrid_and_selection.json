@@ -1,0 +1,70 @@
+{
+  "hybrids": {
+    "standard/rf_if": {
+      "passed": true,
+      "configurations_verified": 5,
+      "all_prediction_ids_scores_metrics_recomputed": true,
+      "normalization_validation_only": true,
+      "continuous_or_and_boundaries_verified": true,
+      "selection_validation_only": true,
+      "artifact_hashes_verified": true,
+      "combined_inference_measured": true
+    },
+    "standard/xgb_if": {
+      "passed": true,
+      "configurations_verified": 5,
+      "all_prediction_ids_scores_metrics_recomputed": true,
+      "normalization_validation_only": true,
+      "continuous_or_and_boundaries_verified": true,
+      "selection_validation_only": true,
+      "artifact_hashes_verified": true,
+      "combined_inference_measured": true
+    },
+    "standard/rf_ae": {
+      "passed": true,
+      "configurations_verified": 5,
+      "all_prediction_ids_scores_metrics_recomputed": true,
+      "normalization_validation_only": true,
+      "continuous_or_and_boundaries_verified": true,
+      "selection_validation_only": true,
+      "artifact_hashes_verified": true,
+      "combined_inference_measured": true
+    },
+    "unseen_attack/rf_if": {
+      "passed": true,
+      "configurations_verified": 5,
+      "all_prediction_ids_scores_metrics_recomputed": true,
+      "normalization_validation_only": true,
+      "continuous_or_and_boundaries_verified": true,
+      "selection_validation_only": true,
+      "artifact_hashes_verified": true,
+      "combined_inference_measured": true
+    },
+    "unseen_attack/xgb_if": {
+      "passed": true,
+      "configurations_verified": 5,
+      "all_prediction_ids_scores_metrics_recomputed": true,
+      "normalization_validation_only": true,
+      "continuous_or_and_boundaries_verified": true,
+      "selection_validation_only": true,
+      "artifact_hashes_verified": true,
+      "combined_inference_measured": true
+    },
+    "unseen_attack/rf_ae": {
+      "passed": true,
+      "configurations_verified": 5,
+      "all_prediction_ids_scores_metrics_recomputed": true,
+      "normalization_validation_only": true,
+      "continuous_or_and_boundaries_verified": true,
+      "selection_validation_only": true,
+      "artifact_hashes_verified": true,
+      "combined_inference_measured": true
+    }
+  },
+  "seven_model_comparison_verified": true,
+  "held_out_category": "DDoS",
+  "unseen_counts_and_recalls_recomputed": true,
+  "final_selection_recomputed_from_validation_only": true,
+  "figures_300_dpi_verified": 79,
+  "all_experiments_complete": true
+}

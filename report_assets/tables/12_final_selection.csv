@@ -1,0 +1,8 @@
+model,model_display_name,validation_f1_score,validation_false_positive_rate,validation_recall,component_count,final_recommended,best_supervised_model,best_unsupervised_model,best_hybrid_model
+random_forest,Random Forest,0.99569841080176846,0.0013908205841446453,0.99665111828728625,1,False,False,False,False
+xgboost,XGBoost,0.99749073963436496,0.00091667720318624351,0.99844516206195433,1,False,True,False,False
+isolation_forest,Isolation Forest,0.58329381478219633,0.066222025540523449,0.51489056332974525,1,False,False,False,False
+autoencoder,Autoencoder,0.62638032653614251,0.056170185864205337,0.55292429135270904,1,False,False,True,False
+rf_if,Random Forest + Isolation Forest,0.99544964674889236,0.00088506764445568339,0.99425905992106212,2,False,False,False,False
+xgb_if,XGBoost + Isolation Forest,0.99755033757543166,0.00088506764445568339,0.99844516206195433,2,True,False,False,True
+rf_ae,Random Forest + Autoencoder,0.99539225659745079,0.001043115438108484,0.99473747159430692,2,False,False,False,False

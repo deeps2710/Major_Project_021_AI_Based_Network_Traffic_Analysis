@@ -139,6 +139,9 @@ class DashboardInteractionTests(unittest.TestCase):
         app.button(key="analyze").click().run()
         self.assert_clean(app)
         output, metrics, _ = app.session_state["analysis"]
+        direct, _, _ = predict(validate_csv(SAMPLE.read_bytes(), FEATURES), load_detector("xgb_if"))
+        np.testing.assert_allclose(output.model_score, direct.model_score, rtol=0, atol=1e-12)
+        np.testing.assert_array_equal(output.predicted_binary_label, direct.predicted_binary_label)
         self.assertEqual(len(output), 200)
         self.assertIsNone(metrics)
         self.assertEqual(len(app.get("download_button")), 2)
@@ -175,6 +178,18 @@ class DashboardInteractionTests(unittest.TestCase):
         self.assertFalse(app.exception)
         self.assertIn("Restore the local trained model", app.error[0].value)
         self.assertNotIn("analysis", app.session_state)
+
+    def test_dashboard_research_metrics_match_sources(self):
+        app = self.fresh()
+        stored = json.loads((ROOT / "results/hybrid/xgb_if/metrics.json").read_text())
+        displayed = {m.label: m.value for m in app.metric}
+        for key in ("accuracy", "precision", "recall", "f1_score"):
+            self.assertEqual(displayed[key.replace("_", " ").title()], f"{stored[key]:.2%}")
+        app.radio(key="page").set_value("Model Comparison").run()
+        shown = app.dataframe[0].value
+        saved = pd.read_csv(ROOT / "results/comparison/phase4/model_comparison.csv")
+        for display, source in [("Accuracy %", "accuracy"), ("Precision %", "precision"), ("Recall %", "recall"), ("F1 %", "f1_score"), ("FPR %", "false_positive_rate")]:
+            np.testing.assert_allclose(shown[display], saved[source] * 100, rtol=0, atol=1e-10)
 
 
 if __name__ == "__main__":
