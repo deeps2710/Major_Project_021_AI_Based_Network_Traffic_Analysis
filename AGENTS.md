@@ -3,18 +3,17 @@
 Work in this existing repository. Preserve unrelated changes and historical evidence.
 Follow the user's current phase scope; do not advance into another phase automatically.
 
-Start every remaining phase from the latest fetched main branch. Before starting the
-next phase, verify that remote main contains all completed phase changes. Preserve
-existing work when updating the checkout; never reset or discard it to switch branches.
+Continue on `codex/phase-1-cleanup`, preserving completed phases and unrelated work.
+The user's latest instruction overrides the former automatic-main integration policy:
+push project changes ONLY to `codex/phase-1-cleanup`. The user will manually merge into
+main. Do not push to main, create/merge pull requests, or require completed phases to
+be on main before continuing. Never reset or discard work to switch branches.
 
 After each successfully completed phase, verify implementation and outputs, review Git
 status/diffs, stage relevant code, actual metrics, figures and documentation, then commit
-and push. If using a separate branch, automatically create a pull request targeting main
-and merge it after successful verification when GitHub permissions and branch protection
-allow. Verify the resulting remote main, then update the local checkout for the next phase.
-Do not leave completed phases only on separate branches. If merging is unavailable,
-report the pull request link and the exact action required; do not bypass protection.
-The user authorizes these operations without repeated confirmation for all remaining phases.
+and push only to `codex/phase-1-cleanup`. Verify the remote branch contains the commit
+and provide its hash and repository link for the user's manual integration into main.
+The user authorizes branch-only commits and pushes without repeated confirmation.
 
 Use commit email `deepshikhrani297@gmail.com`. Verify push success and report commit hash,
 branch and GitHub repository link. Never force-push, rewrite history, discard existing

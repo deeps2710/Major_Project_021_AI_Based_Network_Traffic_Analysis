@@ -1,0 +1,25 @@
+{
+  "dpi": 300,
+  "source_sha256": {
+    "results/dataset/dataset_summary.json": "aa2a4229a76476c7e3915ac83e2542fe5f3f1fc646eea63ea1f8ab31f2be55fb",
+    "results/comparison/phase4/model_comparison.csv": "641b71517eb0cab5d69a4f1f955bd758b58bf0e04ec7d89d3e7b91d8ad3f399b",
+    "results/comparison/phase4/unseen_attack_comparison.csv": "eec6ba0d472f31f814568547f8238ef7854d7c7879bb098c7506a966672cf277",
+    "results/individual/random_forest/roc_curve_data.csv": "ee6de49dc25ccd91b0ffc2d04cae2257afe6db98d36287d57d411c4aa5b15f9a",
+    "results/individual/random_forest/precision_recall_curve_data.csv": "e32e82958f66b0883c68f88c0a7039e5e06c2058d993b912939411dd90a4825c",
+    "results/individual/xgboost/roc_curve_data.csv": "0471c563e3678ab41be59ea844b5111a85f2536460a9b263ba26e0006c11dabe",
+    "results/individual/xgboost/precision_recall_curve_data.csv": "c556435b39975b1e94b5324ecfdcc3d9f715f9a11647c630af554c221ae7837d",
+    "results/individual/isolation_forest/roc_curve_data.csv": "2ff3ee6f5d2d11f3769cf8e06a213c375b7909a2f78ab858994b0a2842fcdbce",
+    "results/individual/isolation_forest/precision_recall_curve_data.csv": "18744434e14d0045155bb0994ad644d7c439ad4184b2b4fff990eb8d45f1ac24",
+    "results/individual/autoencoder/roc_curve_data.csv": "583b4701fb91b0eb4d6628ec526a1a1d325f28bbc85d9c983deeb16ea6bde0b6",
+    "results/individual/autoencoder/precision_recall_curve_data.csv": "0cd4b27501e7662c91934841b316cb4ce3a158c439d3a6f7363413ea0dc324e5",
+    "results/hybrid/rf_if/roc_curve_data.csv": "c933443316d786fe2e99cb6c75eaa04cc9cdaea3554362a948e8d032a69a507d",
+    "results/hybrid/rf_if/precision_recall_curve_data.csv": "b958f16e4cbd1d9dfc9b42c2852a0561b0f1555f326270710c415b9bc6794c27",
+    "results/hybrid/xgb_if/roc_curve_data.csv": "9399fc77a955e361b6e23b6e42aac84d757738fda359c02f7acf35c778be531f",
+    "results/hybrid/xgb_if/precision_recall_curve_data.csv": "1d0bd3f57e27ea9e2fef197d7fcf8682ff918e50585d19275bc3e44a0cead86c",
+    "results/hybrid/rf_ae/roc_curve_data.csv": "3ed752e1f921e669329487e702ef01486ad01dd7dc1852e8b9a476716eabf449",
+    "results/hybrid/rf_ae/precision_recall_curve_data.csv": "243d0bbafd805c90da4bb0df8213bdd30bab8def84b2bb9eef330a2b48e92169",
+    "results/dashboard/phase5/20261129T050339620504Z/sample_predictions/xgb_if.csv": "07c8fabfd26160cf14e6b57f96b328bfbd5e50d174018e0b09d5300fdde0b9a6"
+  },
+  "renderer": "dashboard/charts.py",
+  "training_required": false
+}

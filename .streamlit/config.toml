@@ -1,0 +1,34 @@
+[server]
+headless = true
+address = "127.0.0.1"
+maxUploadSize = 20
+maxMessageSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#176B87"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#17212B"
+borderColor = "#DCE3E9"
+baseRadius = "0.25rem"
+buttonRadius = "0.25rem"
+font = "Segoe UI, sans-serif"
+baseFontSize = 16
+headingFontSizes = ["1.8rem", "1.5rem", "1.15rem"]
+metricValueFontSize = "1.75rem"
+showWidgetBorder = true
+chartCategoricalColors = ["#176B87", "#27805B", "#B7791F", "#C24141", "#172B3A", "#64748B", "#408A96"]
+
+[theme.sidebar]
+backgroundColor = "#172B3A"
+secondaryBackgroundColor = "#233F51"
+textColor = "#F8FAFC"
+primaryColor = "#84CDD8"
+borderColor = "#415766"

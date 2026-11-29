@@ -148,3 +148,25 @@ does not influence standard model selection. See `final_model_selection.json`,
 `research_findings.md`, `experimental_protocol.md`, and `phase4_verification.json`
 in the Phase 4 comparison directory. Nine unit tests and full artifact/metric audits
 passed; none of the requested experiments remain incomplete.
+
+## Phase 5 dashboard verification (not new training experiments)
+
+| ID | Purpose | Evidence |
+| --- | --- | --- |
+| DASH-PIPELINE | All seven standard detectors reproduce saved sample scores and labels | `tests/test_dashboard.py`; immutable `verification_log.txt` runs |
+| DASH-UI | Five pages, valid/invalid uploads, label evaluation, filters, downloads and errors | Streamlit AppTest; `results/dashboard/phase5/browser_qa.md` |
+| DASH-DEMO | Input-only 200-record sample; separate per-model predictions and settings | `results/dashboard/phase5/<run>/sample_predictions/` |
+| DASH-FIGURES | Ten original 300-DPI dashboard figures with source hashes | `results/dashboard/phase5/<run>/figures/` |
+
+Resolve the latest successful `<run>` using `results/dashboard/phase5/LATEST.json`.
+Each verification JSON preserves actual counts, inference timings, thresholds,
+artifact hashes, test outcomes, server-health response and (when supplied) the
+browser-downloaded CSV hash. No upload labels or metrics are invented. Demo counts
+are predictions, not test performance estimates; the separate sample label manifest
+is used only by the score-parity test. Historic phase evidence remains unchanged.
+
+Redisplay `verification_log.txt` / `verification.json` without running models.
+Regenerate all ten figures with `.\.venv\Scripts\python.exe -m scripts.export_dashboard_figures`;
+this reads saved tables and demo scores only, creates a new export directory and
+does not load or fit models. The actual benchmark metrics remain in the Phase 3/4
+directories. The dashboard entry point and input contract are in `dashboard/README.md`.

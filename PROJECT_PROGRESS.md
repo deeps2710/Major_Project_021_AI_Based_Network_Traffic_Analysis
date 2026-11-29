@@ -89,7 +89,7 @@ No experiments are incomplete. No dashboard was implemented in Phase 4.
 
 ## Remaining work
 
-Stop after Phase 4. Dashboard and final integration/report work await their phase
+Stop after Phase 5. Final integration/report work awaits Phase 6
 instructions. The user will collect screenshots after Phase 6; no intermediate
 screenshots are requested. The accumulating guide supplies exact saved logs, paths,
 original figures, captions, expected output, chapter and essential/optional status.
@@ -141,3 +141,38 @@ Rows appear after outputs are saved; standard Phase 3 evidence is preserved sepa
 
 Full configuration and prediction evidence is in each experiment directory. Only validation selects operating settings.
 <!-- PHASE4_RESULTS_END -->
+
+## Phase 5: offline dashboard completed
+
+Implemented the five requested Streamlit pages with the restrained light/navy theme.
+The dashboard reuses the standard fitted preprocessing, four individual models and
+three frozen hybrids. XGBoost + Isolation Forest is the default. It never trains on
+startup, fits upload statistics, infers named attack categories or persists uploads.
+CSV validation, optional ground-truth evaluation, score interpretation, row/size
+limits, suspicious-record filters and all/filtered CSV downloads are implemented.
+
+Launch: `.\.venv\Scripts\python.exe -m streamlit run dashboard/app.py --server.port 8501`.
+Entry: `dashboard/app.py`. Sample: `data/samples/dashboard_sample.csv`.
+
+Verification: 20 project tests passed, including all seven score/prediction parity
+checks against saved Phase 3/4 evidence, all five pages, valid/invalid file-uploader
+inputs, labeled/unlabeled analysis, filters, downloads and missing artifacts.
+The server was actually launched locally. Browser layout checks used 1366×768 and
+1920×1080. The real browser sample run and CSV download produced 200 rows, 132 benign
+and 68 malicious. Browser file-picker automation failed; upload behavior was tested
+through Streamlit AppTest and manual instructions are supplied. No browser-upload
+success is claimed.
+
+Immutable verification logs, compact sample predictions for each model, frozen
+configuration references, hashes and ten 300-DPI original chart exports are in
+`results/dashboard/phase5/`; `LATEST.json` identifies the successful current run.
+Graphs regenerate from saved numerical results without inference or retraining.
+Earlier experimental evidence is unchanged. The screenshot guide includes all 11
+requested dashboard views; collection remains deferred until Phase 6.
+
+Publishing policy: only `codex/phase-1-cleanup`, commit email
+`deepshikhrani297@gmail.com`. At the initial check Phase 4 had not reached remote
+`main`, so no revert or history rewrite was necessary. A later fetch observed the
+external PR #4 merge into main (`8775eac`); that existing merge is preserved.
+Phase 5 is pushed only to the requested branch for the user's manual integration.
+Stop after Phase 5; Phase 6 has not been started.

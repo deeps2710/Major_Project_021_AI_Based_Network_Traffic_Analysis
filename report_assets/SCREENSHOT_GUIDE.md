@@ -257,3 +257,77 @@ This command loads neither raw data nor trained models. Full per-record predicti
 and large fitted models remain local and Git-ignored. Preserve the workspace for report
 collection; committed source, hashes and compact evidence support reproducibility.
 The final sequential guide will be completed after Phase 6, including dashboard evidence.
+
+## Phase 5: dashboard collection after Phase 6
+
+No screenshots are needed now. Keep the local fitted models and evidence folders.
+Launch from the repository root and open `http://127.0.0.1:8501`:
+
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run dashboard/app.py --server.port 8501
+```
+
+Use a desktop browser, preferably 1920×1080; 1366×768 was also inspected. Scroll to
+the relevant section rather than shrinking text. Original graph images below should
+be inserted into the report directly. The screenshots document the application UI.
+Sample inference is inexpensive and does not retrain; all research results already
+exist on disk. The final guide will integrate these entries into one Phase 6 sequence.
+
+| Number and title | Exact navigation / action | Expected visible output | Suggested filename | Suggested caption | Chapter | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| P5-01 Dashboard overview | Sidebar → Overview; show the two summary panels | 2,830,743 source rows, 69 retained features, 2,273,097 benign and 557,646 malicious; selected XGBoost + IF with saved test metrics | `phase5_01_overview.png` | NetSentinels overview showing source dataset statistics and the validation-selected model's saved standard test results. | Implementation | Essential |
+| P5-02 CSV upload interface | Sidebar → Traffic Analysis → Upload CSV; capture before selecting a file | Upload control, default model, score definition and schema expander | `phase5_02_upload_interface.png` | Offline network-flow CSV input with the selected hybrid detector and compatibility requirements. | Implementation | Essential |
+| P5-03 Selected model and preview | Upload `data/samples/dashboard_sample.csv`; keep XGBoost + Isolation Forest selected; expand Input preview | Successful 200-row validation, 77 input columns, input values and threshold 0.55 | `phase5_03_csv_preview.png` | Validation and preview of compatible CICIDS2017 flow features before inference. | Implementation | Essential |
+| P5-04 Completed prediction | On the same page click Analyze traffic; scroll to Prediction results | 200 analyzed, 132 benign, 68 malicious, 34.00% malicious; actual execution time; no ground-truth metrics for unlabeled sample | `phase5_04_prediction_summary.png` | Actual binary inference using the frozen XGBoost–Isolation Forest configuration. | Results and Discussion | Essential |
+| P5-05 Suspicious flow records | Scroll to Flow records; Predicted label = Malicious; clear Search; retain the default minimum score | 68 matching malicious predictions, raw model scores and selected source fields | `phase5_05_suspicious_records.png` | Filtered suspicious flow records with model scores and original network features. | Implementation | Essential |
+| P5-06 Prediction CSV export | Click Download all predictions; open `netsentinels_xgb_if_predictions.csv` in a CSV viewer, or use the PowerShell command below | 200 exported rows; predicted labels, scores, threshold, model ID and prefixed source fields | `phase5_06_prediction_export.png` | Downloadable per-flow inference output preserving scores, operating threshold and source data. | Implementation | Essential |
+| P5-07 Seven-model comparison | Sidebar → Model Comparison; show the comparison table | Seven saved standard test configurations and all nine requested metrics | `phase5_07_model_comparison.png` | Standard test comparison of four individual and three hybrid detection configurations. | Results and Discussion | Essential |
+| P5-08 Selected confusion matrix | Model Comparison → Detailed model results = XGBoost + Isolation Forest; scroll to confusion matrix | Original saved confusion matrix and selected detector metrics; use original PNG for report figure | `phase5_08_confusion_matrix_ui.png` | Dashboard access to the selected model's standard test confusion matrix. | Results and Discussion | Optional UI capture; original image essential |
+| P5-09 Hybrid configurations | Sidebar → Hybrid Analysis; show configuration and OR/AND/weighted tables | Three component pairs, selected weights/thresholds, all 15 standard fusion candidates with real outcomes | `phase5_09_hybrid_analysis.png` | Frozen hybrid configurations and validation-selected fusion comparisons. | Results and Discussion | Essential |
+| P5-10 Held-out attack comparison | Hybrid Analysis → scroll to Held-out DDoS experiment | 10,530 DDoS records, detections/misses and recall/FPR trade-offs from separately fitted models | `phase5_10_heldout_comparison.png` | Held-out DDoS detection and false-positive trade-offs, separate from standard inference. | Results and Discussion | Essential |
+| P5-11 Dataset insights | Sidebar → Dataset Insights; capture source table and split summary; optional second capture of cleaning/features | Eight source filenames, original/eligible/sample counts, six split sizes and saved cleaning/feature information | `phase5_11_dataset_insights.png` | Dataset provenance, preprocessing summaries and experimental split sizes used by NetSentinels. | Dataset and Methodology | Essential |
+
+For P5-06, display the real browser export in PowerShell:
+
+```powershell
+$predictionExport = Join-Path $env:USERPROFILE 'Downloads/netsentinels_xgb_if_predictions.csv'
+Import-Csv -LiteralPath $predictionExport | Select-Object -First 12 row_number,predicted_label,model_score,threshold,model | Format-Table
+(Import-Csv -LiteralPath $predictionExport).Count
+```
+
+Use the browser's actual saved filename if it adds a duplicate-download suffix.
+The Provided sample option is an equivalent input-only demo when file upload is
+inconvenient; P5-03 specifically documents upload. Valid/invalid uploads were tested
+through Streamlit AppTest. Browser picker automation failed during development;
+that limitation is recorded honestly in `results/dashboard/phase5/browser_qa.md`.
+
+Redisplay saved verification and sample predictions without inference:
+
+```powershell
+$phase5Run = (Get-Content results/dashboard/phase5/LATEST.json | ConvertFrom-Json).run
+Get-Content "$phase5Run/verification_log.txt"
+Get-Content "$phase5Run/verification.json"
+Import-Csv "$phase5Run/sample_predictions/xgb_if.csv" | Select-Object -First 12 | Format-Table
+Get-ChildItem "$phase5Run/figures" -Filter '*.png'
+```
+
+Original dashboard PNGs are in `$phase5Run/figures/`: `01_original_classes.png`,
+`02_original_attack_categories.png`, `03_standard_performance.png`,
+`04_standard_fpr.png`, `05_standard_roc.png`, `06_standard_pr.png`,
+`07_heldout_recall.png`, `08_heldout_tradeoff.png`,
+`09_sample_prediction_distribution.png`, `10_sample_score_distribution.png`.
+All ten are 300 DPI. Their source manifest identifies saved tables and sample scores.
+The sample graphs describe predictions, not known true traffic classes.
+Use `results/hybrid/xgb_if/confusion_matrix.png` for the selected original matrix;
+individual matrices are `results/individual/<model>/confusion_matrix.png`.
+Use existing `results/dataset/figures/` images for cleaning and dataset figures.
+
+Regenerate the ten dashboard graphs into a new timestamped directory, without
+preprocessing, model loading, inference or retraining:
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.export_dashboard_figures
+```
+
+Earlier exports and experiments are retained. No fabricated terminal output,
+screenshots or research values are needed for these captures.

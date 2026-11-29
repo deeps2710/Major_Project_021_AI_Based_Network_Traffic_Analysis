@@ -1,14 +1,28 @@
 # NetSentinels: A Hybrid AI-Based Network Intrusion Detection System
 
 Development continues in the [existing repository](https://github.com/deeps2710/Major_Project_021_AI_Based_Network_Traffic_Analysis).
-Phases 1–4 are complete. Four individual detectors and three hybrids have been evaluated on standard and held-out DDoS splits. Validation recommends XGBoost + Isolation Forest for the future offline dashboard; the dashboard is not implemented.
+Phases 1–5 are complete. Four individual detectors and three hybrids have been evaluated on standard and held-out DDoS splits. The local Streamlit dashboard performs real CSV inference with the validation-selected XGBoost + Isolation Forest by default, and supports all seven configurations.
 Project deadline: 29 November 2026, afternoon (Asia/Kolkata).
+
+## Launch the offline dashboard
+
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run dashboard/app.py --server.port 8501
+```
+
+Open `http://127.0.0.1:8501`. Choose **Traffic Analysis → Provided sample → Analyze traffic**
+for a 200-record demonstration, or upload `data/samples/dashboard_sample.csv`.
+The five pages are Overview, Traffic Analysis, Model Comparison, Hybrid Analysis and
+Dataset Insights. See [dashboard setup and input requirements](dashboard/README.md).
+The existing local fitted models are required for inference and remain Git-ignored.
+Current publishing target is **`codex/phase-1-cleanup` only**; the user manually merges
+into `main`. Phase 6 is not started.
 
 ## Scope
 
 - Individual models: Random Forest, XGBoost, Isolation Forest, Autoencoder.
 - Hybrids: Random Forest + Isolation Forest; XGBoost + Isolation Forest; Random Forest + Autoencoder.
-- Subsequent work: offline CSV Streamlit dashboard and final project/report integration, when requested.
+- Subsequent work: Phase 6 final project/report integration, when requested.
 - K-Means, LOF, browser extensions, live monitoring and XAI are outside the revised implementation.
 
 ## Prepared CICIDS2017 data

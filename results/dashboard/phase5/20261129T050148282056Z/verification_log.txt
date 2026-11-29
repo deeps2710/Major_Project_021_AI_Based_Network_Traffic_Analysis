@@ -1,0 +1,151 @@
+test_label_absence_unknown_and_conflict (test_dashboard.CSVValidationTests.test_label_absence_unknown_and_conflict) ... ok
+test_missing_artifact_message (test_dashboard.CSVValidationTests.test_missing_artifact_message) ... ok
+test_missing_infinite_and_invalid (test_dashboard.CSVValidationTests.test_missing_infinite_and_invalid) ... ok
+test_order_extra_columns_and_labels (test_dashboard.CSVValidationTests.test_order_extra_columns_and_labels) ... ok
+test_schema_and_resource_limits (test_dashboard.CSVValidationTests.test_schema_and_resource_limits) ... ok
+test_all_pages_render (test_dashboard.DashboardInteractionTests.test_all_pages_render) ... 2026-11-29 10:31:49.333 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_missing_model_is_actionable (test_dashboard.DashboardInteractionTests.test_missing_model_is_actionable) ... 2026-11-29 10:31:54.282 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_sample_inference_filters_and_downloads (test_dashboard.DashboardInteractionTests.test_sample_inference_filters_and_downloads) ... 2026-11-29 10:31:55.016 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_valid_and_invalid_uploads (test_dashboard.DashboardInteractionTests.test_valid_and_invalid_uploads) ... 2026-11-29 10:32:00.217 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_all_seven_match_saved_predictions (test_dashboard.SavedPredictionParityTests.test_all_seven_match_saved_predictions) ... ok
+test_labeled_evaluation_and_export_preserve_source (test_dashboard.SavedPredictionParityTests.test_labeled_evaluation_and_export_preserve_source) ... ok
+test_full_inspection_sampling_and_isolated_preprocessing (test_dataset_preparation.DatasetPreparationTests.test_full_inspection_sampling_and_isolated_preprocessing) ... Inspected Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv: 46 records
+Inspected Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv: 46 records
+Loaded sample rows from Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+Loaded sample rows from Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+Loaded sample rows from Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+Loaded sample rows from Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+ok
+test_minority_quotas (test_dataset_preparation.DatasetPreparationTests.test_minority_quotas) ... ok
+test_numeric_quality_and_canonical_hashes (test_dataset_preparation.DatasetPreparationTests.test_numeric_quality_and_canonical_hashes) ... ok
+test_frozen_normalization_does_not_depend_on_test_distribution (test_hybrid.HybridTests.test_frozen_normalization_does_not_depend_on_test_distribution) ... ok
+test_margins_preserve_rules_at_boundary_and_outside_validation_range (test_hybrid.HybridTests.test_margins_preserve_rules_at_boundary_and_outside_validation_range) ... ok
+test_confusion_metrics_and_continuous_auc (test_model_evaluation.EvaluationTests.test_confusion_metrics_and_continuous_auc) ... ok
+test_mse_not_sum_and_batch_alignment (test_model_evaluation.EvaluationTests.test_mse_not_sum_and_batch_alignment) ... ok
+test_nonfinite_scores_rejected (test_model_evaluation.EvaluationTests.test_nonfinite_scores_rejected) ... ok
+test_small_validation_search_and_reference (test_model_evaluation.EvaluationTests.test_small_validation_search_and_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 14.354s
+
+OK
+{
+  "started_at_utc": "2026-11-29T05:01:48.282056+00:00",
+  "python": "3.12.10",
+  "scope": "Phase 5 dashboard verification, not a new training experiment",
+  "training_performed": false,
+  "tests_run": 20,
+  "failures": 0,
+  "errors": 0,
+  "test_seconds": 15.020758600003319,
+  "local_server": {
+    "url": "http://127.0.0.1:8501",
+    "status": 200,
+    "body": "ok"
+  },
+  "sample_sha256": "6debf05186e2e0392b36358990d4f33f1c5a282e463db880fe1cc6b591c7f842",
+  "sample_results": [
+    {
+      "model": "random_forest",
+      "records": 200,
+      "benign": 132,
+      "malicious": 68,
+      "inference_seconds": 0.04194209999695886,
+      "threshold": 0.35,
+      "metrics": null
+    },
+    {
+      "model": "isolation_forest",
+      "records": 200,
+      "benign": 155,
+      "malicious": 45,
+      "inference_seconds": 0.013120100004016422,
+      "threshold": 0.47561700352905595,
+      "metrics": null
+    },
+    {
+      "model": "xgboost",
+      "records": 200,
+      "benign": 132,
+      "malicious": 68,
+      "inference_seconds": 0.007388600002741441,
+      "threshold": 0.7,
+      "metrics": null
+    },
+    {
+      "model": "autoencoder",
+      "records": 200,
+      "benign": 149,
+      "malicious": 51,
+      "inference_seconds": 0.007641000003786758,
+      "threshold": 0.05916343928661262,
+      "metrics": null
+    },
+    {
+      "model": "rf_if",
+      "records": 200,
+      "benign": 132,
+      "malicious": 68,
+      "inference_seconds": 0.05335580000246409,
+      "threshold": 0.39999999999999997,
+      "metrics": null
+    },
+    {
+      "model": "xgb_if",
+      "records": 200,
+      "benign": 132,
+      "malicious": 68,
+      "inference_seconds": 0.018758299993351102,
+      "threshold": 0.5499999999999999,
+      "metrics": null
+    },
+    {
+      "model": "rf_ae",
+      "records": 200,
+      "benign": 132,
+      "malicious": 68,
+      "inference_seconds": 0.0456045000028098,
+      "threshold": 0.35,
+      "metrics": null
+    }
+  ],
+  "browser_download": {
+    "verified": true,
+    "rows": 200,
+    "columns": 83,
+    "sha256": "2b72d6dd789c99152e89a57cfac272334915e509aca97812d71b1f5918f7c6bb"
+  },
+  "artifact_sha256": {
+    "models/preprocessing/standard.joblib": "36d068ab432ad716437bee142965461b87dbd51b13feff805c1604c54e5b22f3",
+    "results/dataset/standard_feature_schema.json": "82e970061496af48eeb4d0dfcaf63f8ad5b3116bb7dd905c2bf20e19fd7496ae",
+    "results/individual/random_forest/frozen_threshold.json": "3aed65bd92d6cd297f2eba6d00d6592929c6a21625b87a9f3597c839460946bc",
+    "models/individual/random_forest/model.joblib": "d9925263d4440a4f9d2cd7ffc0dc27b669f9d7dc18bb80cca0296857dd448f81",
+    "results/individual/isolation_forest/frozen_threshold.json": "f70283399e7413c10d4d84906ceec8eba27ccb10f26b8f6a3854b2ad61d79421",
+    "models/individual/isolation_forest/model.joblib": "7767a805e4a9cb8ecbc2258d639dd99fbbf80652d2668c66107f4c3df314413d",
+    "results/individual/xgboost/frozen_threshold.json": "a714b5f0c962778a844aec5e018d7433bb756e605cfba7454d24641303990a2c",
+    "models/individual/xgboost/model.joblib": "dd2ee6660019233b4129a8ce0686ba26bab7cc21258bb0a96582110c76467129",
+    "results/individual/autoencoder/frozen_threshold.json": "77e75f3fbb73465ff174a08f3ed4a1a0a0e8b629bce1f9d362eb65dcc51ff4c6",
+    "models/individual/autoencoder/model.joblib": "20aad0c30b1bb7f4e47dd99fa42f95b486d1e967b3c8ad4420db09dd891fa45d",
+    "results/hybrid/rf_if/frozen_configuration.json": "b72d28d49581ea44813afad9c11e90fd3536c8997ee50d7e45c504ae69a60ae6",
+    "results/hybrid/xgb_if/frozen_configuration.json": "4a510ce930c3e4b71aa27d8e93a91dc7a660417b3f528a93a6683b7c51647a4c",
+    "results/hybrid/rf_ae/frozen_configuration.json": "3e07c760792baac68d02d7937e2d939ce2057510aa911021df66dd173f2f9afc"
+  },
+  "figure_files": [
+    "01_original_classes.png",
+    "02_original_attack_categories.png",
+    "03_standard_performance.png",
+    "04_standard_fpr.png",
+    "05_standard_roc.png",
+    "06_standard_pr.png",
+    "07_heldout_recall.png",
+    "08_heldout_tradeoff.png",
+    "09_sample_prediction_distribution.png",
+    "10_sample_score_distribution.png"
+  ],
+  "png_300_dpi_verified": 10,
+  "status": "passed"
+}
