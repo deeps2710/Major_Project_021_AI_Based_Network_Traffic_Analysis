@@ -12,6 +12,9 @@ raw dataset access, preprocessing refit or model training is needed at startup.
 Use Python 3.12 and the pinned `requirements-lock.txt` when restoring the environment.
 
 Entry point: `dashboard/app.py`. Sample: `data/samples/dashboard_sample.csv`.
+Presentation styles are in `dashboard/style.css`: the sidebar, page headers, metric
+panels and controls share a restrained navy/teal design. The styles do not alter saved
+metrics, model scores or CSV exports.
 The sample contains 200 input-only standard-test rows; its separate label manifest
 is used by verification, never silently joined into uploaded-data evaluation.
 

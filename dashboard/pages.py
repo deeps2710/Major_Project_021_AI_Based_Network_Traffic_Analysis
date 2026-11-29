@@ -5,7 +5,7 @@ import pandas as pd
 import streamlit as st
 
 from dashboard.charts import SHORT, chart
-from dashboard.shared import read, detector, saved_chart, table, metrics_panel, original_image
+from dashboard.shared import read, detector, saved_chart, table, metrics_panel, original_image, page_intro
 from src.inference import MODELS, HYBRIDS, InputError, result_dir, score_description, validate_csv, predict, prediction_csv
 from src.paths import ROOT
 
@@ -29,8 +29,7 @@ def comparison_table(frame, metrics=METRICS):
 
 
 def overview():
-    st.header("Overview")
-    st.caption("Saved CICIDS2017 research data and standard test experiments · offline analysis")
+    page_intro("Overview", "Saved CICIDS2017 research data and standard test experiments · offline analysis", "Research overview")
     summary = read("results/dataset/dataset_summary.json")
     selected = selection()
     comparison = read(COMPARISON + "model_comparison.csv")
@@ -58,8 +57,7 @@ def overview():
 
 
 def traffic():
-    st.header("Traffic Analysis")
-    st.caption("Offline CSV inference · no training · files remain in session memory")
+    page_intro("Traffic Analysis", "Offline CSV inference · no training · files remain in session memory", "Analyze traffic")
     source = st.radio("Traffic source", ["Upload CSV", "Provided sample"], horizontal=True, key="source")
     payload = None
     if source == "Upload CSV":
@@ -158,8 +156,7 @@ def traffic():
 
 
 def model_comparison():
-    st.header("Model Comparison")
-    st.caption("Standard experiment · identical 40,003 test records · frozen validation-selected settings")
+    page_intro("Model Comparison", "Standard experiment · identical 40,003 test records · frozen validation-selected settings", "Compare detectors")
     frame = read(COMPARISON + "model_comparison.csv")
     st.write("Validation-selected model: **" + MODELS[selection()] + "**")
     comparison_table(frame)
@@ -188,8 +185,7 @@ def model_comparison():
 
 
 def hybrid_analysis():
-    st.header("Hybrid Analysis")
-    st.caption("Three frozen configurations · standard and held-out protocols reported separately")
+    page_intro("Hybrid Analysis", "Three frozen configurations · standard and held-out protocols reported separately", "Fusion experiments")
     rows = []
     for model, components in HYBRIDS.items():
         cfg = read(f"results/hybrid/{model}/hyperparameters.json")
@@ -230,7 +226,7 @@ def hybrid_analysis():
 
 
 def dataset_insights():
-    st.header("Dataset Insights")
+    page_intro("Dataset Insights", "Source files, cleaning decisions and reproducible experimental splits", "Explore the dataset")
     summary = read("results/dataset/dataset_summary.json")
     st.caption(summary["source"])
     with st.container(border=True, key="dataset_counts"):
