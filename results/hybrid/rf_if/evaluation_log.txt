@@ -1,0 +1,3 @@
+2026-11-28T23:11:43.642951+00:00 START Random Forest + Isolation Forest (standard); reuse ('random_forest', 'isolation_forest'); validation=39,997
+2026-11-28T23:11:47.931854+00:00 FROZEN weighted_075; validation F1=99.5450%; configuration search=4.277s
+2026-11-28T23:11:53.817912+00:00 COMPLETE rf_if: weighted_075, test F1=99.5820%, recall=99.6654%, FPR=0.1328%, combined scoring=0.254445s; results/hybrid/rf_if

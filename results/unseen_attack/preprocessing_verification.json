@@ -1,0 +1,11 @@
+{
+  "fresh_phase4_training_only_fit": true,
+  "held_out_category": "DDoS",
+  "held_out_train_records": 0,
+  "held_out_validation_records": 0,
+  "training_records": 113682,
+  "training_record_ids_sha256": "e92610c829b993a4373ecb7f30d874f115481283b941aa290b6beb0e603da76b",
+  "sha256": "b09ef1a3b3ee45f76000c03b045a523098e05f766c4337faddc9846480223ef5",
+  "matches_independent_phase2_statistics": true,
+  "cross_split_feature_overlap": 0
+}

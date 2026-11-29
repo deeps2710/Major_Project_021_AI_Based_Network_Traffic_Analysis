@@ -83,3 +83,8 @@ Desktop.ini
 results/individual/*/validation_predictions.csv
 results/individual/*/test_predictions.csv
 results/individual/*/benign_training_reconstruction_errors.npz
+results/hybrid/**/validation_predictions.csv
+results/hybrid/**/test_predictions.csv
+results/unseen_attack/**/validation_predictions.csv
+results/unseen_attack/**/test_predictions.csv
+results/unseen_attack/**/benign_training_reconstruction_errors.npz

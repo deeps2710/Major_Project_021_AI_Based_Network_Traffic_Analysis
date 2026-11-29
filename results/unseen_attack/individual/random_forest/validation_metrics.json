@@ -1,0 +1,40 @@
+{
+  "optimized": {
+    "accuracy": 0.9984429020083925,
+    "precision": 0.9934692577253903,
+    "recall": 0.9971223021582734,
+    "f1_score": 0.9952924279901061,
+    "specificity": 0.9987040080920471,
+    "balanced_accuracy": 0.9979131551251602,
+    "roc_auc": 0.999883196237295,
+    "average_precision": 0.9995290361147091,
+    "false_positive_rate": 0.001295991907952965,
+    "false_negative_rate": 0.0028776978417266188,
+    "true_positives": 6237,
+    "true_negatives": 31595,
+    "false_positives": 41,
+    "false_negatives": 18,
+    "selected_threshold": 0.35,
+    "records": 37891
+  },
+  "reference": {
+    "accuracy": 0.9982845530600934,
+    "precision": 0.9959935897435898,
+    "recall": 0.9936051159072742,
+    "f1_score": 0.994797919167667,
+    "specificity": 0.999209761031736,
+    "balanced_accuracy": 0.9964074384695051,
+    "roc_auc": 0.999883196237295,
+    "average_precision": 0.9995290361147091,
+    "false_positive_rate": 0.000790238968264003,
+    "false_negative_rate": 0.006394884092725819,
+    "true_positives": 6215,
+    "true_negatives": 31611,
+    "false_positives": 25,
+    "false_negatives": 40,
+    "selected_threshold": 0.5,
+    "records": 37891
+  },
+  "reference_name": "default",
+  "selection_rule": "Validation F1 maximum; ties: lower false-positive rate, higher attack recall, then lower threshold. All predictions use score >= threshold. At most 73 candidates."
+}

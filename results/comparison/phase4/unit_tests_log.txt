@@ -1,0 +1,20 @@
+Inspected Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv: 46 records
+Inspected Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv: 46 records
+Loaded sample rows from Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+Loaded sample rows from Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+Loaded sample rows from Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+Loaded sample rows from Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+test_full_inspection_sampling_and_isolated_preprocessing (test_dataset_preparation.DatasetPreparationTests.test_full_inspection_sampling_and_isolated_preprocessing) ... ok
+test_minority_quotas (test_dataset_preparation.DatasetPreparationTests.test_minority_quotas) ... ok
+test_numeric_quality_and_canonical_hashes (test_dataset_preparation.DatasetPreparationTests.test_numeric_quality_and_canonical_hashes) ... ok
+test_frozen_normalization_does_not_depend_on_test_distribution (test_hybrid.HybridTests.test_frozen_normalization_does_not_depend_on_test_distribution) ... ok
+test_margins_preserve_rules_at_boundary_and_outside_validation_range (test_hybrid.HybridTests.test_margins_preserve_rules_at_boundary_and_outside_validation_range) ... ok
+test_confusion_metrics_and_continuous_auc (test_model_evaluation.EvaluationTests.test_confusion_metrics_and_continuous_auc) ... ok
+test_mse_not_sum_and_batch_alignment (test_model_evaluation.EvaluationTests.test_mse_not_sum_and_batch_alignment) ... ok
+test_nonfinite_scores_rejected (test_model_evaluation.EvaluationTests.test_nonfinite_scores_rejected) ... ok
+test_small_validation_search_and_reference (test_model_evaluation.EvaluationTests.test_small_validation_search_and_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.351s
+
+OK

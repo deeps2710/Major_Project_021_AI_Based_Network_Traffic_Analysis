@@ -1,0 +1,26 @@
+{
+  "normalization": {
+    "fitted_on": "validation scores only",
+    "quantiles": [
+      0.01,
+      0.99
+    ],
+    "supervised": {
+      "lower": 3.6626195651479065e-05,
+      "scale": 0.9999323793890653
+    },
+    "anomaly": {
+      "lower": 0.31365909787098617,
+      "scale": 0.3487760151720602
+    },
+    "weighted_normalization": "clip((anomaly-lower)/scale, 0, 1); supervised probability unchanged",
+    "rule_margin": "(score-component_threshold)/validation_1st_to_99th_percentile_range; no clipping"
+  },
+  "supervised_threshold": 0.7,
+  "anomaly_threshold": 0.47561700352905595,
+  "configuration_id": "weighted_025",
+  "strategy": "weighted",
+  "supervised_weight": 0.25,
+  "anomaly_weight": 0.75,
+  "selected_threshold": 0.2731493230756185
+}

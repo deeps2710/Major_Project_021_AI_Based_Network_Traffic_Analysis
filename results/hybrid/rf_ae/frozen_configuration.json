@@ -1,0 +1,167 @@
+{
+  "experiment": "standard",
+  "model": "rf_ae",
+  "components": [
+    "random_forest",
+    "autoencoder"
+  ],
+  "normalization": {
+    "fitted_on": "validation scores only",
+    "quantiles": [
+      0.01,
+      0.99
+    ],
+    "supervised": {
+      "lower": 0.0,
+      "scale": 1.0
+    },
+    "anomaly": {
+      "lower": 0.0002240327032995533,
+      "scale": 1.9756458689537
+    },
+    "weighted_normalization": "clip((anomaly-lower)/scale, 0, 1); supervised probability unchanged",
+    "rule_margin": "(score-component_threshold)/validation_1st_to_99th_percentile_range; no clipping"
+  },
+  "configurations": {
+    "or": {
+      "normalization": {
+        "fitted_on": "validation scores only",
+        "quantiles": [
+          0.01,
+          0.99
+        ],
+        "supervised": {
+          "lower": 0.0,
+          "scale": 1.0
+        },
+        "anomaly": {
+          "lower": 0.0002240327032995533,
+          "scale": 1.9756458689537
+        },
+        "weighted_normalization": "clip((anomaly-lower)/scale, 0, 1); supervised probability unchanged",
+        "rule_margin": "(score-component_threshold)/validation_1st_to_99th_percentile_range; no clipping"
+      },
+      "supervised_threshold": 0.35,
+      "anomaly_threshold": 0.05916343928661262,
+      "configuration_id": "or",
+      "strategy": "or",
+      "supervised_weight": null,
+      "anomaly_weight": null,
+      "selected_threshold": 0.0
+    },
+    "and": {
+      "normalization": {
+        "fitted_on": "validation scores only",
+        "quantiles": [
+          0.01,
+          0.99
+        ],
+        "supervised": {
+          "lower": 0.0,
+          "scale": 1.0
+        },
+        "anomaly": {
+          "lower": 0.0002240327032995533,
+          "scale": 1.9756458689537
+        },
+        "weighted_normalization": "clip((anomaly-lower)/scale, 0, 1); supervised probability unchanged",
+        "rule_margin": "(score-component_threshold)/validation_1st_to_99th_percentile_range; no clipping"
+      },
+      "supervised_threshold": 0.35,
+      "anomaly_threshold": 0.05916343928661262,
+      "configuration_id": "and",
+      "strategy": "and",
+      "supervised_weight": null,
+      "anomaly_weight": null,
+      "selected_threshold": 0.0
+    },
+    "weighted_025": {
+      "normalization": {
+        "fitted_on": "validation scores only",
+        "quantiles": [
+          0.01,
+          0.99
+        ],
+        "supervised": {
+          "lower": 0.0,
+          "scale": 1.0
+        },
+        "anomaly": {
+          "lower": 0.0002240327032995533,
+          "scale": 1.9756458689537
+        },
+        "weighted_normalization": "clip((anomaly-lower)/scale, 0, 1); supervised probability unchanged",
+        "rule_margin": "(score-component_threshold)/validation_1st_to_99th_percentile_range; no clipping"
+      },
+      "supervised_threshold": 0.35,
+      "anomaly_threshold": 0.05916343928661262,
+      "configuration_id": "weighted_025",
+      "strategy": "weighted",
+      "supervised_weight": 0.25,
+      "anomaly_weight": 0.75,
+      "selected_threshold": 0.2
+    },
+    "weighted_050": {
+      "normalization": {
+        "fitted_on": "validation scores only",
+        "quantiles": [
+          0.01,
+          0.99
+        ],
+        "supervised": {
+          "lower": 0.0,
+          "scale": 1.0
+        },
+        "anomaly": {
+          "lower": 0.0002240327032995533,
+          "scale": 1.9756458689537
+        },
+        "weighted_normalization": "clip((anomaly-lower)/scale, 0, 1); supervised probability unchanged",
+        "rule_margin": "(score-component_threshold)/validation_1st_to_99th_percentile_range; no clipping"
+      },
+      "supervised_threshold": 0.35,
+      "anomaly_threshold": 0.05916343928661262,
+      "configuration_id": "weighted_050",
+      "strategy": "weighted",
+      "supervised_weight": 0.5,
+      "anomaly_weight": 0.5,
+      "selected_threshold": 0.3
+    },
+    "weighted_075": {
+      "normalization": {
+        "fitted_on": "validation scores only",
+        "quantiles": [
+          0.01,
+          0.99
+        ],
+        "supervised": {
+          "lower": 0.0,
+          "scale": 1.0
+        },
+        "anomaly": {
+          "lower": 0.0002240327032995533,
+          "scale": 1.9756458689537
+        },
+        "weighted_normalization": "clip((anomaly-lower)/scale, 0, 1); supervised probability unchanged",
+        "rule_margin": "(score-component_threshold)/validation_1st_to_99th_percentile_range; no clipping"
+      },
+      "supervised_threshold": 0.35,
+      "anomaly_threshold": 0.05916343928661262,
+      "configuration_id": "weighted_075",
+      "strategy": "weighted",
+      "supervised_weight": 0.75,
+      "anomaly_weight": 0.25,
+      "selected_threshold": 0.35
+    }
+  },
+  "selected_configuration": "weighted_075",
+  "selection_rule": "Validation F1 descending, FPR ascending, recall descending, then fixed configuration ID. No test metrics enter selection.",
+  "validation_record_ids_sha256": "d7c08b1003d4d583dc9b12157507f5566dcd4028fa64ffb6be6ade6df1c94a9d",
+  "configuration_time_seconds": 4.307629700007965,
+  "frozen_at_utc": "2026-11-28T23:12:08.547292+00:00",
+  "frozen_before_hybrid_test_scoring": true,
+  "component_completion_sha256": {
+    "random_forest": "10792c8c5d15a8cfd9cd15347a49c0e3659fcb9004ebdbb08f0237f771ffee3a",
+    "autoencoder": "613e094cbd3784ab746728a68461b176ad5777ebd9e2831e5e49086e1af345a3"
+  }
+}

@@ -1,0 +1,229 @@
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:40: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  table=pd.read_csv(directory/'validation_configurations.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  primary=pd.read_csv(directory/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  primary=pd.read_csv(directory/f'{split}_predictions.csv',float_precision='round_trip')
+PASS standard/rf_if: all 5 configurations, scores, thresholds, metrics, rule equivalence and artifact hashes
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:40: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  table=pd.read_csv(directory/'validation_configurations.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  primary=pd.read_csv(directory/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  primary=pd.read_csv(directory/f'{split}_predictions.csv',float_precision='round_trip')
+PASS standard/xgb_if: all 5 configurations, scores, thresholds, metrics, rule equivalence and artifact hashes
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:40: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  table=pd.read_csv(directory/'validation_configurations.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  primary=pd.read_csv(directory/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  primary=pd.read_csv(directory/f'{split}_predictions.csv',float_precision='round_trip')
+PASS standard/rf_ae: all 5 configurations, scores, thresholds, metrics, rule equivalence and artifact hashes
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:40: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  table=pd.read_csv(directory/'validation_configurations.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  primary=pd.read_csv(directory/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  primary=pd.read_csv(directory/f'{split}_predictions.csv',float_precision='round_trip')
+PASS unseen_attack/rf_if: all 5 configurations, scores, thresholds, metrics, rule equivalence and artifact hashes
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:40: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  table=pd.read_csv(directory/'validation_configurations.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  primary=pd.read_csv(directory/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  primary=pd.read_csv(directory/f'{split}_predictions.csv',float_precision='round_trip')
+PASS unseen_attack/xgb_if: all 5 configurations, scores, thresholds, metrics, rule equivalence and artifact hashes
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:40: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  table=pd.read_csv(directory/'validation_configurations.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  primary=pd.read_csv(directory/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:44: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pair=[pd.read_csv(individual_dir(experiment,n)/f'{split}_predictions.csv',float_precision='round_trip') for n in names]
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  saved=pd.read_csv(directory/'configurations'/config_id/f'{split}_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  primary=pd.read_csv(directory/f'{split}_predictions.csv',float_precision='round_trip')
+PASS unseen_attack/rf_ae: all 5 configurations, scores, thresholds, metrics, rule equivalence and artifact hashes
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:87: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  comparison=pd.read_csv(output/'model_comparison.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:89: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  unseen=pd.read_csv(output/'unseen_attack_comparison.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame=pd.read_csv(result_dir('unseen_attack',name)/'test_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame=pd.read_csv(result_dir('unseen_attack',name)/'test_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame=pd.read_csv(result_dir('unseen_attack',name)/'test_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame=pd.read_csv(result_dir('unseen_attack',name)/'test_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame=pd.read_csv(result_dir('unseen_attack',name)/'test_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame=pd.read_csv(result_dir('unseen_attack',name)/'test_predictions.csv',float_precision='round_trip')
+C:\Users\deeps\OneDrive\Pictures\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\ChatGPT\NetSentinels\scripts\verify_phase4.py:96: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  frame=pd.read_csv(result_dir('unseen_attack',name)/'test_predictions.csv',float_precision='round_trip')
+PASS seven-model comparison, 10,530 held-out DDoS records per model, validation-only final selection and 79 300-DPI figures.

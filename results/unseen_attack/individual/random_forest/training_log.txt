@@ -1,0 +1,4 @@
+2026-11-28T23:08:18.194788+00:00 START Random Forest: fit rows=113,682; validation=37,891; features=69; seed=42; workers=4
+2026-11-28T23:08:41.693935+00:00 Training checkpoint saved after 21.211 seconds
+2026-11-28T23:08:44.282801+00:00 FROZEN threshold=0.35; validation F1=99.5292%; no test metrics used
+2026-11-28T23:08:51.745044+00:00 COMPLETE Random Forest (unseen_attack): precision=99.5923%; recall=77.1008%; F1=86.9151%; FPR=0.1675%; threshold=0.35; fit=21.211s; inference=0.308594s; saved results/unseen_attack/individual/random_forest/

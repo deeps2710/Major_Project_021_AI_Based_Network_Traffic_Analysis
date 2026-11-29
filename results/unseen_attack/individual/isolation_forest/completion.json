@@ -1,0 +1,121 @@
+{
+  "signature": "61e386edf1494a48f828ffbdd5b64712e03495180ccf77f832fcf7e2113fee75",
+  "model": "isolation_forest",
+  "artifacts": [
+    {
+      "path": "models/unseen_attack/individual/isolation_forest/model.joblib",
+      "bytes": 424006,
+      "sha256": "7767a805e4a9cb8ecbc2258d639dd99fbbf80652d2668c66107f4c3df314413d"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/anomaly_score_distribution.png",
+      "bytes": 105173,
+      "sha256": "efda85d4f6e020c5649310f68309f1b3efa1598e6f47c7c0312820dfa6351c8e"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/classification_report.csv",
+      "bytes": 352,
+      "sha256": "6c40642f2ea9e30c2b12212d2adb8ecf9f3e1073c2cb43f1a29b7f157910a0c0"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/classification_report.txt",
+      "bytes": 334,
+      "sha256": "ee4190227fdd1ee3c125550ab82c9bc3fc7d8169c50fa5f541fcdaa1d47e0dae"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/confusion_matrix.png",
+      "bytes": 88504,
+      "sha256": "a28b12a1c5cae211ab8bb4b323aef2d9aaa500b58ddf2bee7ec063c10d4a0db2"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/experiment_summary.md",
+      "bytes": 2513,
+      "sha256": "43ae9cf01e46f3a3d36d171d174e8413797282e7a6aed8e8265c231012c218c2"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/frozen_threshold.json",
+      "bytes": 499,
+      "sha256": "f26800cce0d6b8d7d9a747bb8688ca0f2f2fb5f015c5db1c281da202703c8f4e"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/hyperparameters.json",
+      "bytes": 334,
+      "sha256": "74d25991f24c42c2eccc2b0d1cb5d1e7c60a825caac85f98fb2f7b1ef832b8e9"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/metrics.csv",
+      "bytes": 1343,
+      "sha256": "1d3c05a2ca22dd5c4304ceb60a37a83384b09c18b3462a23731ffdb623e5c5a5"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/metrics.json",
+      "bytes": 3137,
+      "sha256": "7c54342d16db977a99607ecdbe8541a9dea29db35281d8537bebc64df2582e74"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/performance_metrics.png",
+      "bytes": 124627,
+      "sha256": "c312bd781b5c6ebbab14ddcd6e2650e10b02e188d64a7faa6c286e9c663543c4"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/precision_recall_curve.png",
+      "bytes": 120006,
+      "sha256": "5f4abcb84a38221165a8ed50ee1ae9819a6e84ae51eb5d00428eb6100384e799"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/precision_recall_curve_data.csv",
+      "bytes": 1286368,
+      "sha256": "da21de930cec892c1414f02d413f99c8953a5a92dd5c6c86a64fdf32ffa35c9d"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/provenance.json",
+      "bytes": 4533,
+      "sha256": "436cb606c92b19acfbb6f66b824ae972536a389dbc59a0cf2c75094b378f592b"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/roc_curve.png",
+      "bytes": 133924,
+      "sha256": "ca27e5b5174b88ccb29dbb0df7c02d2da27fc7190df2b19f3d47a47d1da5af04"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/roc_curve_data.csv",
+      "bytes": 588680,
+      "sha256": "80cb53be634980cafe703017fa8e58a962b3f3aa67ccbc3bcc74316d622b8a1b"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/score_histogram.csv",
+      "bytes": 6684,
+      "sha256": "608c090805befa89dfd331f617041ce3db3ac467c04b7f3bf86d5dde53f84abf"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/test_predictions.csv",
+      "bytes": 4260532,
+      "sha256": "49302eb37240e5cbb2ffb464af492ba6349d54ad5d1c0b7a213d689704174a57"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/threshold_analysis.csv",
+      "bytes": 13274,
+      "sha256": "8090f9bb4df7bb1cf5b01f8d7590767fb99000acd82248483985480ed57be79b"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/threshold_analysis.png",
+      "bytes": 191538,
+      "sha256": "710d08466da63be12756c309c4fc7e8bfbcbb3927aeb3052deee210fa33d2052"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/training_state.json",
+      "bytes": 389,
+      "sha256": "0dce8e3363f561b85a6e3d73ab36ad923a680e79f1dafc2bee4775cb3e8f97b7"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/validation_metrics.json",
+      "bytes": 1458,
+      "sha256": "2756e9d46fdbe58faefdc796742de480f9a6434fe8c1fe29581b4877cd80136a"
+    },
+    {
+      "path": "results/unseen_attack/individual/isolation_forest/validation_predictions.csv",
+      "bytes": 3319747,
+      "sha256": "3ccdfe74597c5d27b15f88fce2973bf913424bf51ca67896ec7f749f2939edf1"
+    }
+  ]
+}

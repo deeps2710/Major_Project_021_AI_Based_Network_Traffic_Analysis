@@ -1,0 +1,42 @@
+2026-11-28T23:13:11.494428+00:00 SEVEN-MODEL STANDARD COMPARISON
+| Model | Precision | Recall | F1 | FPR | Fusion |
+| --- | --- | --- | --- | --- | --- |
+| Random Forest | 99.36% | 99.82% | 99.59% | 0.17% | individual |
+| XGBoost | 99.52% | 99.73% | 99.62% | 0.13% | individual |
+| Isolation Forest | 67.81% | 50.78% | 58.07% | 6.38% | individual |
+| Autoencoder | 72.99% | 54.52% | 62.42% | 5.34% | individual |
+| Random Forest + Isolation Forest | 99.50% | 99.67% | 99.58% | 0.13% | weighted_075 |
+| XGBoost + Isolation Forest | 99.53% | 99.74% | 99.64% | 0.12% | weighted_075 |
+| Random Forest + Autoencoder | 99.49% | 99.73% | 99.61% | 0.14% | weighted_075 |
+HELD-OUT DDOS COMPARISON
+| Model | Detected | Missed | DDoS recall | Known recall | Overall F1 | FPR |
+| --- | --- | --- | --- | --- | --- | --- |
+| Random Forest | 6702 | 3828 | 63.65% | 99.73% | 86.92% | 0.17% |
+| XGBoost | 6441 | 4089 | 61.17% | 99.68% | 85.96% | 0.11% |
+| Isolation Forest | 5296 | 5234 | 50.29% | 46.99% | 61.98% | 4.92% |
+| Autoencoder | 6275 | 4255 | 59.59% | 48.87% | 69.36% | 2.50% |
+| Random Forest + Isolation Forest | 6699 | 3831 | 63.62% | 99.50% | 86.89% | 0.12% |
+| XGBoost + Isolation Forest | 6620 | 3910 | 62.87% | 99.73% | 86.65% | 0.12% |
+| Random Forest + Autoencoder | 6699 | 3831 | 63.62% | 99.55% | 86.90% | 0.13% |
+Recommended dashboard model: XGBoost + Isolation Forest; dashboard not implemented.
+2026-11-28T23:15:42.213953+00:00 SEVEN-MODEL STANDARD COMPARISON
+| Model | Precision | Recall | F1 | FPR | Fusion |
+| --- | --- | --- | --- | --- | --- |
+| Random Forest | 99.36% | 99.82% | 99.59% | 0.17% | individual |
+| XGBoost | 99.52% | 99.73% | 99.62% | 0.13% | individual |
+| Isolation Forest | 67.81% | 50.78% | 58.07% | 6.38% | individual |
+| Autoencoder | 72.99% | 54.52% | 62.42% | 5.34% | individual |
+| Random Forest + Isolation Forest | 99.50% | 99.67% | 99.58% | 0.13% | weighted_075 |
+| XGBoost + Isolation Forest | 99.53% | 99.74% | 99.64% | 0.12% | weighted_075 |
+| Random Forest + Autoencoder | 99.49% | 99.73% | 99.61% | 0.14% | weighted_075 |
+HELD-OUT DDOS COMPARISON
+| Model | Detected | Missed | DDoS recall | Known recall | Overall F1 | FPR |
+| --- | --- | --- | --- | --- | --- | --- |
+| Random Forest | 6702 | 3828 | 63.65% | 99.73% | 86.92% | 0.17% |
+| XGBoost | 6441 | 4089 | 61.17% | 99.68% | 85.96% | 0.11% |
+| Isolation Forest | 5296 | 5234 | 50.29% | 46.99% | 61.98% | 4.92% |
+| Autoencoder | 6275 | 4255 | 59.59% | 48.87% | 69.36% | 2.50% |
+| Random Forest + Isolation Forest | 6699 | 3831 | 63.62% | 99.50% | 86.89% | 0.12% |
+| XGBoost + Isolation Forest | 6620 | 3910 | 62.87% | 99.73% | 86.65% | 0.12% |
+| Random Forest + Autoencoder | 6699 | 3831 | 63.62% | 99.55% | 86.90% | 0.13% |
+Recommended dashboard model: XGBoost + Isolation Forest; dashboard not implemented.

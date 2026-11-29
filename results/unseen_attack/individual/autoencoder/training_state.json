@@ -1,0 +1,12 @@
+{
+  "training_time_seconds": 19.964396900002612,
+  "epochs_completed": 20,
+  "best_epoch": 19,
+  "best_benign_validation_mse": 0.018411863366917143,
+  "early_stopping_validation_records": 31636,
+  "signature": "6f1663421a98938190560128441722168be5d9e2b7dcbf516ef8e688f0ab6923",
+  "model_sha256": "6d12eea20eb0734ad33b9a1b0fe5b2064ca08e50fdde253fdf34b2f440da9018",
+  "fitted_record_ids_sha256": "b45c7da89472626b476794b66a04677271524a5eb3d82381892eb9ab8383b559",
+  "num_training_records": 94909,
+  "benign_training_only": true
+}

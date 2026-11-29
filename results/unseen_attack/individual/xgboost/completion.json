@@ -1,0 +1,116 @@
+{
+  "signature": "eec0f9f4f3fc1be8f51cd8fe04135d7abb047420ae35af7862bfa348f79bac58",
+  "model": "xgboost",
+  "artifacts": [
+    {
+      "path": "models/unseen_attack/individual/xgboost/model.joblib",
+      "bytes": 99480,
+      "sha256": "308c46e353b19acd193a3c9dc260e459a28cf094d8d08e586816b5b4d9fb3bb2"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/classification_report.csv",
+      "bytes": 351,
+      "sha256": "441b33a3701398b9dd0753f25118e789ddecc3953da9037684eda96aed5c82d6"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/classification_report.txt",
+      "bytes": 334,
+      "sha256": "ff87865dfd54a71e6cadc3116bbb5cccd24a846fd28746ca7c1393b76afa4d04"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/confusion_matrix.png",
+      "bytes": 90212,
+      "sha256": "69aa8b92a7b594c61107968ebe682c2bfdca07799faf59ac5ad4f7defec85100"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/experiment_summary.md",
+      "bytes": 2503,
+      "sha256": "cb8aedba5a26ac4b6bba79e60aee89cc75a566ea15f145effda2ea611a6d121f"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/frozen_threshold.json",
+      "bytes": 484,
+      "sha256": "cc228e66f2d3dede7a41743bbb090e9f7e1086e55d199288f660d3c3933e6842"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/hyperparameters.json",
+      "bytes": 496,
+      "sha256": "b96ff3c6c5c3c8e51d38dd254d1468cfd8036968acb253ef8d8a5468e02967f1"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/metrics.csv",
+      "bytes": 1330,
+      "sha256": "160578383cf8f4aea9f53cb7fc3c3e613a20834333ede77564f2914aaf8bb650"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/metrics.json",
+      "bytes": 3119,
+      "sha256": "eec48d23cf2879e2a86dfc109e18216f9c5174ac5e5f4912da7ab4e73346487e"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/performance_metrics.png",
+      "bytes": 122531,
+      "sha256": "5b557b222f014aa9a168b1956c3608578087fc1f160e0c5185d0b680d614f1e3"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/precision_recall_curve.png",
+      "bytes": 102133,
+      "sha256": "d4d5ed9407e033f6441e7030f90b67ace671689f725e3160007a95182bfc243b"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/precision_recall_curve_data.csv",
+      "bytes": 817261,
+      "sha256": "4966090be7bae585c14a92ed1bfc7cbd3879855751e2f053703cd0776c7ecff6"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/provenance.json",
+      "bytes": 4538,
+      "sha256": "ed6c27cb7c4282099dbbd19424f7ea4732f3f2e2f43fa1ee6ace03168af2d9a6"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/roc_curve.png",
+      "bytes": 118903,
+      "sha256": "5785ac47beeb7b23a2e391cd2c948348023fc81019bfbeacc9c6b4e24af62a9d"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/roc_curve_data.csv",
+      "bytes": 387017,
+      "sha256": "d8a0900c1b0e44b12b230822741df990d558e7e5433cc3160dc81d7ea34992b9"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/test_predictions.csv",
+      "bytes": 4348549,
+      "sha256": "abcf0db73f1121ebdbbbf6b5ef8193ceed97938d01802fdcfd65d65d5e5602b1"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/threshold_analysis.csv",
+      "bytes": 17140,
+      "sha256": "f9005ab4dc192d2741fc0b4e2939ab12e068a03dd63173a16d1f8e9705b1cf47"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/threshold_analysis.png",
+      "bytes": 128129,
+      "sha256": "d542bfa4eef50d6343246767e5f5d7cdbadfcb7307ed5ab0ca6d88c7e15fa489"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/training_history.csv",
+      "bytes": 3888,
+      "sha256": "3618581d6d36d44645bc88d1cd080e10bd2c855bab9e76d430dad2ce2076334e"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/training_state.json",
+      "bytes": 468,
+      "sha256": "b0a8dbeb38f90210f312b3f0cb12aaaa9f75d4b2dd13ab10caf67c61396b1633"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/validation_metrics.json",
+      "bytes": 1442,
+      "sha256": "1bc9925fec14ef78232da4b92e487b2c531306428593ee85f21f69b628147cf1"
+    },
+    {
+      "path": "results/unseen_attack/individual/xgboost/validation_predictions.csv",
+      "bytes": 3404740,
+      "sha256": "8aefb2e5c27918dcb8c361530acdfd0f254df7b3fc372713f01719e311afd741"
+    }
+  ]
+}

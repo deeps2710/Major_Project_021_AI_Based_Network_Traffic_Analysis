@@ -1,0 +1,24 @@
+2026-11-28T23:09:24.219658+00:00 START Autoencoder: fit rows=94,909; validation=37,891; features=69; seed=42; workers=4
+2026-11-28T23:09:25.535720+00:00 Epoch 01/20: train MSE=0.26242971; benign validation MSE=0.22531367; best=1
+2026-11-28T23:09:26.335786+00:00 Epoch 02/20: train MSE=0.22117568; benign validation MSE=0.15884124; best=2
+2026-11-28T23:09:27.072993+00:00 Epoch 03/20: train MSE=0.11220582; benign validation MSE=0.064329652; best=3
+2026-11-28T23:09:28.013550+00:00 Epoch 04/20: train MSE=0.16931584; benign validation MSE=0.10559378; best=3
+2026-11-28T23:09:29.016870+00:00 Epoch 05/20: train MSE=0.084227976; benign validation MSE=0.042483952; best=5
+2026-11-28T23:09:29.992454+00:00 Epoch 06/20: train MSE=0.071038032; benign validation MSE=0.045336985; best=5
+2026-11-28T23:09:30.981190+00:00 Epoch 07/20: train MSE=0.065384697; benign validation MSE=0.050111621; best=5
+2026-11-28T23:09:31.977319+00:00 Epoch 08/20: train MSE=0.06400746; benign validation MSE=0.040484891; best=8
+2026-11-28T23:09:32.976105+00:00 Epoch 09/20: train MSE=0.053858378; benign validation MSE=0.044424599; best=8
+2026-11-28T23:09:34.013286+00:00 Epoch 10/20: train MSE=0.046243583; benign validation MSE=0.037113702; best=10
+2026-11-28T23:09:35.197652+00:00 Epoch 11/20: train MSE=0.061290918; benign validation MSE=0.049594949; best=10
+2026-11-28T23:09:36.221258+00:00 Epoch 12/20: train MSE=0.035094142; benign validation MSE=0.027881321; best=12
+2026-11-28T23:09:37.211899+00:00 Epoch 13/20: train MSE=0.033901717; benign validation MSE=0.026123959; best=13
+2026-11-28T23:09:38.231813+00:00 Epoch 14/20: train MSE=0.048805955; benign validation MSE=0.047660783; best=13
+2026-11-28T23:09:39.234462+00:00 Epoch 15/20: train MSE=0.048199738; benign validation MSE=0.044500498; best=13
+2026-11-28T23:09:40.227816+00:00 Epoch 16/20: train MSE=0.02398059; benign validation MSE=0.019679121; best=16
+2026-11-28T23:09:41.203284+00:00 Epoch 17/20: train MSE=0.049839588; benign validation MSE=0.037036995; best=16
+2026-11-28T23:09:42.161326+00:00 Epoch 18/20: train MSE=0.03355651; benign validation MSE=0.023512164; best=16
+2026-11-28T23:09:43.164671+00:00 Epoch 19/20: train MSE=0.022240588; benign validation MSE=0.018411863; best=19
+2026-11-28T23:09:44.201864+00:00 Epoch 20/20: train MSE=0.028353857; benign validation MSE=0.024538885; best=19
+2026-11-28T23:09:44.249106+00:00 Training checkpoint saved after 19.964 seconds
+2026-11-28T23:09:45.756826+00:00 FROZEN threshold=0.122644254; validation F1=59.6516%; no test metrics used
+2026-11-28T23:09:49.127856+00:00 COMPLETE Autoencoder (unseen_attack): precision=92.1975%; recall=55.5953%; F1=69.3639%; FPR=2.4972%; threshold=0.12264425; fit=19.964s; inference=0.091992s; saved results/unseen_attack/individual/autoencoder/
