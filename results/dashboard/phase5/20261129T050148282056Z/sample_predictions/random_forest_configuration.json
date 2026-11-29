@@ -1,0 +1,14 @@
+{
+  "model": "random_forest",
+  "configuration": {
+    "selected_threshold": 0.35,
+    "reference_threshold": 0.5,
+    "reference_name": "default",
+    "selection_rule": "Validation F1 maximum; ties: lower false-positive rate, higher attack recall, then lower threshold. All predictions use score >= threshold. At most 73 candidates.",
+    "validation_record_ids_sha256": "d7c08b1003d4d583dc9b12157507f5566dcd4028fa64ffb6be6ade6df1c94a9d",
+    "frozen_before_test_scoring": true,
+    "frozen_at_utc": "2026-11-28T18:38:26.547824+00:00"
+  },
+  "input_schema": "results/dataset/standard_feature_schema.json",
+  "preprocessor": "models/preprocessing/standard.joblib"
+}

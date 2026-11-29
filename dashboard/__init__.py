@@ -1,0 +1,1 @@
+"""NetSentinels offline Streamlit application."""
