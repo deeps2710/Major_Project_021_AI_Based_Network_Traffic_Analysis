@@ -223,3 +223,12 @@ to that merge without changing or discarding Phase 6 work. Phase 6 is published 
 to the requested branch, leaving its main integration to the user.
 The Phase 6 commit hash is supplied in the completion message and Git history, avoiding
 a self-referential hash in this file. No automatic next phase or additional scope follows.
+
+## Dataset storage follow-up
+
+At the user's request after Phase 6, the eight original CICIDS2017 source CSVs were
+copied into `data/raw/`, and the four already generated Phase 2 processed files in
+`data/processed/phase2/` were added for repository storage. All 12 files matched the
+sizes and SHA-256 hashes in `results/dataset/dataset_manifest.json`. They are tracked
+through Git LFS because multiple files exceed GitHub's ordinary Git file limit.
+The original external source files and prior experimental evidence remain intact.

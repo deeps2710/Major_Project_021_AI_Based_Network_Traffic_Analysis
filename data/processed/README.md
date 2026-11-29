@@ -8,8 +8,10 @@ are in `phase2/metadata.csv.gz`, in exactly the same row order.
 `phase2/standard_split_indices.npz` and `phase2/unseen_attack_split_indices.npz` contain
 int32 `train`, `validation` and `test` row indices. The two experiments have separate
 preprocessing objects under `models/preprocessing/` and must not exchange them.
-These arrays and metadata are local and Git-ignored; rerun `python -m scripts.prepare_dataset`
-to reconstruct them using the parameters and raw hashes in `results/dataset/dataset_manifest.json`.
+These four files are tracked through Git LFS at the user's request. Run `git lfs pull`
+if a clone contains only LFS pointers. The parameters and raw hashes in
+`results/dataset/dataset_manifest.json` also allow reconstruction with
+`python -m scripts.prepare_dataset` in a separate checkout.
 Run `python -m scripts.verify_dataset --check-raw` to check the persisted artifacts.
 
 The temporary SQLite duplicate index stores coordinates and counts only and is removed
