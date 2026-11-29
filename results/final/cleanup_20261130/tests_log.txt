@@ -1,0 +1,38 @@
+test_label_absence_unknown_and_conflict (test_dashboard.CSVValidationTests.test_label_absence_unknown_and_conflict) ... ok
+test_missing_artifact_message (test_dashboard.CSVValidationTests.test_missing_artifact_message) ... ok
+test_missing_infinite_and_invalid (test_dashboard.CSVValidationTests.test_missing_infinite_and_invalid) ... ok
+test_order_extra_columns_and_labels (test_dashboard.CSVValidationTests.test_order_extra_columns_and_labels) ... ok
+test_schema_and_resource_limits (test_dashboard.CSVValidationTests.test_schema_and_resource_limits) ... ok
+test_all_pages_render (test_dashboard.DashboardInteractionTests.test_all_pages_render) ... 2026-11-30 00:07:39.741 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+findfont: Failed to find font weight medium for DejaVu Sans, now using 400.
+ok
+test_dashboard_research_metrics_match_sources (test_dashboard.DashboardInteractionTests.test_dashboard_research_metrics_match_sources) ... 2026-11-30 00:07:59.074 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_missing_model_is_actionable (test_dashboard.DashboardInteractionTests.test_missing_model_is_actionable) ... 2026-11-30 00:08:03.287 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_sample_inference_filters_and_downloads (test_dashboard.DashboardInteractionTests.test_sample_inference_filters_and_downloads) ... 2026-11-30 00:08:06.187 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_valid_and_invalid_uploads (test_dashboard.DashboardInteractionTests.test_valid_and_invalid_uploads) ... 2026-11-30 00:08:21.044 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_all_seven_match_saved_predictions (test_dashboard.SavedPredictionParityTests.test_all_seven_match_saved_predictions) ... ok
+test_labeled_evaluation_and_export_preserve_source (test_dashboard.SavedPredictionParityTests.test_labeled_evaluation_and_export_preserve_source) ... ok
+Inspected Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv: 46 records
+Inspected Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv: 46 records
+Loaded sample rows from Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+Loaded sample rows from Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+Loaded sample rows from Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+Loaded sample rows from Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+test_full_inspection_sampling_and_isolated_preprocessing (test_dataset_preparation.DatasetPreparationTests.test_full_inspection_sampling_and_isolated_preprocessing) ... ok
+test_minority_quotas (test_dataset_preparation.DatasetPreparationTests.test_minority_quotas) ... ok
+test_numeric_quality_and_canonical_hashes (test_dataset_preparation.DatasetPreparationTests.test_numeric_quality_and_canonical_hashes) ... ok
+test_frozen_normalization_does_not_depend_on_test_distribution (test_hybrid.HybridTests.test_frozen_normalization_does_not_depend_on_test_distribution) ... ok
+test_margins_preserve_rules_at_boundary_and_outside_validation_range (test_hybrid.HybridTests.test_margins_preserve_rules_at_boundary_and_outside_validation_range) ... ok
+test_confusion_metrics_and_continuous_auc (test_model_evaluation.EvaluationTests.test_confusion_metrics_and_continuous_auc) ... ok
+test_mse_not_sum_and_batch_alignment (test_model_evaluation.EvaluationTests.test_mse_not_sum_and_batch_alignment) ... ok
+test_nonfinite_scores_rejected (test_model_evaluation.EvaluationTests.test_nonfinite_scores_rejected) ... ok
+test_small_validation_search_and_reference (test_model_evaluation.EvaluationTests.test_small_validation_search_and_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 52.607s
+
+OK

@@ -106,7 +106,7 @@ The browser sample analysis and prediction CSV download were verified end to end
 For manual upload verification, choose Upload CSV, select the provided sample via
 Upload, and click Analyze traffic; expect 200 records, 132 benign and 68 malicious
 with the default model. Upload a CSV with `wrong,columns` instead to see the missing
-feature error. Use `report_assets/SCREENSHOT_GUIDE.md` after Phase 6.
+feature error. The report screenshots have already been collected; the retired guides are available in Git history.
 
 Implementation uses supported [Streamlit theme configuration](https://docs.streamlit.io/develop/api-reference/configuration/config.toml)
 and [AppTest controls](https://docs.streamlit.io/develop/api-reference/app-testing/testing-element-classes).
