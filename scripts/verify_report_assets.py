@@ -33,7 +33,7 @@ def verify(regenerated=None):
             assert path.read_bytes() == (ROOT / record["source"]).read_bytes()
     for kind in ["architecture", "preprocessing", "hybrid"]:
         assert (assets / "figures" / f"system_{kind}.svg").is_file()
-    documents = [ROOT / p for p in ["README.md", "FINAL_RESULTS.md", "RESEARCH_FINDINGS.md", "EXPERIMENT_INDEX.md", "report_assets/README.md", "report_assets/SCREENSHOT_GUIDE.md"]]
+    documents = [ROOT / p for p in ["README.md", "FINAL_RESULTS.md", "RESEARCH_FINDINGS.md", "EXPERIMENT_INDEX.md", "report_assets/README.md"]]
     documents += list((assets / "tables").glob("*.md"))
     links = 0
     for path in documents:
@@ -44,12 +44,6 @@ def verify(regenerated=None):
             target = unquote(target.split("#", 1)[0].strip("<>"))
             assert (path.parent / target).exists(), f"Broken relative link: {path.relative_to(ROOT)} -> {target}"
             links += 1
-    guide = (assets / "SCREENSHOT_GUIDE.md").read_text(encoding="utf-8")
-    captures = re.findall(r"^### (\d+)\. .* — (Essential|Optional)$", guide, re.M)
-    assert [int(n) for n, _ in captures] == list(range(1, 25))
-    assert sum(status == "Essential" for _, status in captures) == 15
-    for section in re.split(r"^### \d+\.", guide, flags=re.M)[1:]:
-        assert all(label in section for label in ["Expected:", "Filename:", "Caption:", "Report section:"])
     if regenerated:
         regenerated = Path(regenerated).resolve()
         new = json.loads((regenerated / "ASSET_MANIFEST.json").read_text(encoding="utf-8"))
@@ -63,7 +57,6 @@ def verify(regenerated=None):
         for record in manifest["figures"]:
             assert digest(regenerated / "figures" / record["figure"]) == record["sha256"]
     print(f"PASS report package: 14 CSV/Markdown tables, 30 original 300-DPI PNGs, 3 SVGs, {links} local links.")
-    print("PASS screenshot guide: 24 sequential entries; 15 essential / 9 optional; captions, commands/pages and chapters recorded.")
     print(f"PASS source hashes and preservation of original figures. Regeneration compared: {regenerated is not None}.")
 
 

@@ -1,5 +1,23 @@
 # Phase 1 repository cleanup summary
 
+## Post-project cleanup — 30 November 2026
+
+With explicit user approval, removed the obsolete dashboard, old environment lock,
+legacy Random Forest trainer/loader, and both screenshot guides. The report, paper
+and screenshot collection are complete. Removed files remain recoverable through
+Git history; see `archive/README.md`. Current code, datasets, fitted models,
+experimental evidence, academic documents and actual screenshots are preserved.
+The earlier cleanup also removed seven Python cache directories and 14 temporary
+figure-review collages, retaining the original figures and logs.
+
+Verification: all 21 project tests passed. All 14 CSV/Markdown tables and 30 PNGs
+matched a regenerated asset package; 344 current documentation links resolved.
+Logs are in `results/final/cleanup_20261130/`. No experiment was retrained.
+
+The historical phase descriptions below record the state at that time; their old
+file mappings and screenshot-guide requirements are not current instructions.
+
+
 Completed: 28 November 2026 (Asia/Kolkata). Scope ends at preparation; no model fitting,
 new evaluation experiments or dashboard implementation was performed.
 

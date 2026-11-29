@@ -1,5 +1,19 @@
 # NetSentinels project progress
 
+## Post-project cleanup — 30 November 2026
+
+With explicit user approval, removed the obsolete dashboard, old environment lock,
+legacy Random Forest trainer/loader, and both screenshot guides. The report, paper
+and screenshot collection are complete. Removed files remain recoverable through
+Git history; see `archive/README.md`. Current code, datasets, fitted models,
+experimental evidence, academic documents and actual screenshots are preserved.
+The earlier cleanup also removed seven Python cache directories and 14 temporary
+figure-review collages, retaining the original figures and logs.
+
+The historical phase descriptions below record the state at that time; their old
+file mappings and screenshot-guide requirements are not current instructions.
+
+
 Updated: 29 November 2026 (Asia/Kolkata). Deadline: 29 November 2026, afternoon.
 
 ## Phase 1: completed and pushed

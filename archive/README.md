@@ -1,16 +1,16 @@
-# Historical reference only
+# Historical recovery references
 
-`legacy_dashboard/app.py` is the original Streamlit + Plotly dashboard, preserved
-byte-for-byte. Its old model/report paths and root-level training instruction are
-historical and are not active commands for this layout. Do not launch it as the
-NetSentinels final dashboard. Future reuse is limited to CSV upload, schema alignment,
-metrics display and export ideas after the shared inference protocol is implemented.
+The obsolete dashboard and dependency snapshot were removed after project completion
+with the user's approval. Their copies remain recoverable from commit
+`9547cca318a4d0bd5213335070efec441e2760a2` at these paths:
 
-`legacy_environment/requirements-lock.txt` preserves the original full environment
-snapshot, including Plotly. The root requirements files describe the installed
-environment; native-library policy restrictions are documented in the root README.
-The original top-level `requirements.txt` remains in Git history.
+- `archive/legacy_dashboard/app.py`
+- `archive/legacy_environment/requirements-lock.txt`
+- `src/models/random_forest.py`
+- `src/preprocessing/cicids2017.py`
+- `report_assets/archive/SCREENSHOT_GUIDE_PHASES_1_TO_5.md`
+- `report_assets/SCREENSHOT_GUIDE.md`
 
-For the exact old source tree, inspect commit
-`bad77971d75ec770412a40e8b4c01cbe678e321c` in this repository's Git history.
-Nothing here is imported by active code.
+Use `dashboard/app.py` and `scripts/train_individual.py` for the current system.
+Historical academic documents remain under `report_assets/archive/`; historical models
+and results remain in their evidence directories. No Git history was rewritten.

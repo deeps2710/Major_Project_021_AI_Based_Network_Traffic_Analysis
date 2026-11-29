@@ -29,7 +29,8 @@ hashes and reproducible generation code where practical.
 Preserve readable training/evaluation logs, predictions, hyperparameters, thresholds,
 loss histories and 300-DPI figures separately for every experiment. Never overwrite
 previous experimental evidence. Keep figure source tables and commands to redisplay
-results/regenerate images without retraining. Update report_assets/SCREENSHOT_GUIDE.md
-throughout all phases. The user will collect screenshots after Phase 6; do not require
-intermediate screenshots. The final guide must include number/title, command/path/page,
-expected output, suggested filename/caption, report chapter and essential/optional status.
+results/regenerate images without retraining. The user has completed the report, paper
+and screenshot collection and explicitly authorized removing both screenshot guides
+and the obsolete legacy dashboard, environment lock, baseline trainer and loader.
+Do not recreate those guides. Preserve actual screenshots and current research evidence;
+removed historical files remain recoverable through Git history.

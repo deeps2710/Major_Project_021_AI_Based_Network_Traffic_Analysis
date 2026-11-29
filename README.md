@@ -33,8 +33,8 @@ CSV → validation → saved training-fitted selection/imputation → individual
 | [data](data/) | Setup, sample input and raw/processed Phase 2 data in Git LFS |
 | [models](models/) | Small fitted preprocessing bundles; ignored detectors |
 | [results](results/) | Actual metrics, numerical source tables, logs and figures |
-| [report_assets](report_assets/README.md) | Fourteen CSV/Markdown table pairs, 30 original 300-DPI PNGs, three SVG diagrams and screenshot guide |
-| [archive](archive/) | Preserved historical implementation and project material |
+| [report_assets](report_assets/README.md) | Fourteen CSV/Markdown table pairs, 30 original 300-DPI PNGs, three SVG diagrams |
+| [archive](archive/) | Recovery references for obsolete code retained in Git history |
 
 [Experiment index](EXPERIMENT_INDEX.md) directly links metrics, graphs, predictions, configuration and logs. [Progress](PROJECT_PROGRESS.md) preserves phase history. Historical scores are separate from the current protocol.
 
@@ -107,7 +107,7 @@ Get-Content "$audit/functional_tests_log.txt" -Tail 8
 .\.venv\Scripts\python.exe -m scripts.export_dashboard_figures
 ```
 
-The comparison/individual replot commands replace their PNGs with renders of the same saved data. Finalized originals are also preserved under `report_assets/figures/`. The report builder refuses to replace an existing package; dashboard exports use timestamped directories. [Source hashes](report_assets/ASSET_MANIFEST.json) and [screenshot collection sequence](report_assets/SCREENSHOT_GUIDE.md) support report preparation without retraining.
+The comparison/individual replot commands replace their PNGs with renders of the same saved data. Finalized originals are also preserved under `report_assets/figures/`. The report builder refuses to replace an existing package; dashboard exports use timestamped directories. [Source hashes](report_assets/ASSET_MANIFEST.json) support research-asset verification without retraining. The completed screenshot guides were removed at the user's request; actual screenshots are preserved.
 
 ## Evidence and verification
 

@@ -1,0 +1,2 @@
+PASS report package: 14 CSV/Markdown tables, 30 original 300-DPI PNGs, 3 SVGs, 344 local links.
+PASS source hashes and preservation of original figures. Regeneration compared: True.
