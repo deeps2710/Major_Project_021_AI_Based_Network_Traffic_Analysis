@@ -3,6 +3,7 @@
 import argparse
 import json
 import sys
+from pathlib import Path
 
 import joblib
 import numpy as np
@@ -25,6 +26,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", choices=(*MODELS, "all"), default="all")
     parser.add_argument("--experiment", choices=("standard", "unseen_attack"), default="standard")
+    parser.add_argument("--output", type=Path, help="Write a separate audit without replacing historical verification")
+    parser.add_argument("--all-scores", action="store_true", help="Independently score every test row instead of a fixed subset")
     args = parser.parse_args()
     names = MODELS if args.model == "all" else (args.model,)
     data = StandardData(args.experiment)
@@ -76,10 +79,10 @@ def main():
         assert metrics["inference_time_seconds"] == float(np.median(metrics["inference_repetition_seconds"]))
         assert metrics["training_time_seconds"] > 0 and metrics["inference_time_seconds"] > 0
         assert np.isclose(metrics["inference_throughput_records_per_second"], len(frames["test"]) / metrics["inference_time_seconds"])
-        # Independently score a fixed subset from the fitted artifact; no fitting.
+        # Independently score the full test set or a fixed subset; no fitting.
         model = joblib.load(ROOT / model_root / name / "model.joblib")
         values, _, _, _ = data.split("test", scaled=name == "autoencoder")
-        positions = np.linspace(0, len(values) - 1, 257, dtype=int)
+        positions = np.arange(len(values)) if args.all_scores else np.linspace(0, len(values) - 1, 257, dtype=int)
         with threadpool_limits(limits=4):
             if name == "isolation_forest":
                 actual = -model.score_samples(values[positions])
@@ -101,13 +104,18 @@ def main():
         results[name] = {"passed": True, "test_records": len(frames["test"]), "test_ids_sha256": data.split_hashes["test"],
                          "predictions_and_all_metrics_recomputed": True, "threshold_selection_recomputed_from_validation_only": True,
                          "fit_population_verified": True, "model_scores_independently_checked": True,
+                         "independently_scored_test_records": len(positions),
                          "saved_artifact_hashes_verified": True, "figures_300_dpi": len(figures)}
         print(f"PASS {name}: saved hashes, identical test IDs, metrics, validation threshold, fit population, model scoring, and {len(figures)} figures.", flush=True)
     if args.model == "all":
         assert len({row["test_ids_sha256"] for row in results.values()}) == 1
         (ROOT / "results/comparison").mkdir(exist_ok=True)
         destination = "results/comparison/phase3_verification.json" if args.experiment == "standard" else "results/unseen_attack/individual_verification.json"
-        (ROOT / destination).write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
+        destination = args.output or ROOT / destination
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        if args.output and destination.exists():
+            raise FileExistsError("Audit output already exists; choose a new destination")
+        destination.write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

@@ -1,145 +1,127 @@
 # NetSentinels: A Hybrid AI-Based Network Intrusion Detection System
 
-Development continues in the [existing repository](https://github.com/deeps2710/Major_Project_021_AI_Based_Network_Traffic_Analysis).
-Phases 1–5 are complete. Four individual detectors and three hybrids have been evaluated on standard and held-out DDoS splits. The local Streamlit dashboard performs real CSV inference with the validation-selected XGBoost + Isolation Forest by default, and supports all seven configurations.
-Project deadline: 29 November 2026, afternoon (Asia/Kolkata).
+NetSentinels evaluates offline binary intrusion detection on CICIDS2017 flow CSVs and provides a local Streamlit dashboard for compatible CSV analysis. All six implementation phases are complete. Individual models: Random Forest, XGBoost, Isolation Forest and Autoencoder. Hybrids: RF+IF, XGBoost+IF and RF+AE.
 
-## Launch the offline dashboard
+**XGBoost + Isolation Forest is the validation-selected default.** Standard-test F1 is 99.6358%, recall 99.7371% and FPR 0.1233% on 40,003 records. Its improvement over XGBoost alone is small. Random Forest has the highest observed held-out DDoS recall (63.6467%). See [complete results](FINAL_RESULTS.md), [concise findings](RESEARCH_FINDINGS.md), and [final verification](results/final/20261129T095037080664Z/verification.json).
+
+## Run the dashboard
+
+From the repository root, using the existing environment and fitted artifacts:
 
 ```powershell
 .\.venv\Scripts\python.exe -m streamlit run dashboard/app.py --server.port 8501
 ```
 
-Open `http://127.0.0.1:8501`. Choose **Traffic Analysis → Provided sample → Analyze traffic**
-for a 200-record demonstration, or upload `data/samples/dashboard_sample.csv`.
-The five pages are Overview, Traffic Analysis, Model Comparison, Hybrid Analysis and
-Dataset Insights. See [dashboard setup and input requirements](dashboard/README.md).
-The existing local fitted models are required for inference and remain Git-ignored.
-Current publishing target is **`codex/phase-1-cleanup` only**; the user manually merges
-into `main`. Phase 6 is not started.
+Open <http://127.0.0.1:8501>. Choose **Traffic Analysis → Provided sample → Analyze traffic**. The 200-row sample produces 132 benign and 68 malicious predictions with the default model. For upload, select **Upload CSV** and choose [dashboard_sample.csv](data/samples/dashboard_sample.csv). All seven detectors are selectable.
 
-## Scope
+Pages: **Overview**, **Traffic Analysis**, **Model Comparison**, **Hybrid Analysis**, **Dataset Insights**. The interface provides saved experimental evidence, real inference, filters and CSV downloads. Optional evaluation requires valid labels in the uploaded file. See [dashboard setup, schema, restoration and manual tests](dashboard/README.md).
 
-- Individual models: Random Forest, XGBoost, Isolation Forest, Autoencoder.
-- Hybrids: Random Forest + Isolation Forest; XGBoost + Isolation Forest; Random Forest + Autoencoder.
-- Subsequent work: Phase 6 final project/report integration, when requested.
-- K-Means, LOF, browser extensions, live monitoring and XAI are outside the revised implementation.
+Inference requires trusted local fitted models, excluded from Git. A clean clone contains research evidence but needs restored models or executed experiments for inference. Inputs require 77 named flow features; saved preprocessing selects 69. Limits are 20 MiB and 50,000 rows. The application does not persist uploads.
 
-## Prepared CICIDS2017 data
+## Architecture and repository
 
-All eight local CSVs were inspected: **2,830,743 records**, including
-2,273,097 BENIGN and 557,646 ATTACK records.
-The sampled pool contains **200,000 unique records** across 15 categories
-(BENIGN plus 14 attack categories). Original and sampled distributions are reported separately.
+CSV → validation → saved training-fitted selection/imputation → individual scorer or hybrid components → frozen fusion/threshold → binary predictions, filters and downloads. AE additionally uses the saved scaler. Research pages read saved results; startup and inference never train detectors.
 
-| Experiment | Train | Validation | Test | Features |
-| --- | ---: | ---: | ---: | ---: |
-| standard | 120,000 | 39,997 | 40,003 | 69 |
-| unseen_attack | 113,682 | 37,891 | 48,427 | 69 |
+![Implemented local system](report_assets/figures/system_architecture.png)
 
-**DDoS** is excluded entirely from unseen training and validation.
-The two experiments have separate fitted preprocessing objects and split manifests.
-Original labels and source coordinates are excluded from model inputs. No test data
-is used to fit imputation, scaling or feature selection.
+| Location | Purpose |
+| --- | --- |
+| [src](src/) | Paths, preprocessing, models, evaluation and shared inference |
+| [scripts](scripts/) | Preparation, experiments, audits and asset regeneration |
+| [dashboard](dashboard/) | Five Streamlit pages and presentation helpers |
+| [tests](tests/) | Dataset, metric, fusion, inference and dashboard checks |
+| [data](data/) | Setup, sample input and ignored processed arrays |
+| [models](models/) | Small fitted preprocessing bundles; ignored detectors |
+| [results](results/) | Actual metrics, numerical source tables, logs and figures |
+| [report_assets](report_assets/README.md) | Fourteen CSV/Markdown table pairs, 30 original 300-DPI PNGs, three SVG diagrams and screenshot guide |
+| [archive](archive/) | Preserved historical implementation and project material |
 
-## Reproduce and verify (PowerShell, repository root)
+[Experiment index](EXPERIMENT_INDEX.md) directly links metrics, graphs, predictions, configuration and logs. [Progress](PROJECT_PROGRESS.md) preserves phase history. Historical scores are separate from the current protocol.
+
+## Installation and data setup
+
+Python 3.12 was used. For a fresh checkout:
 
 ```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-lock.txt
+```
+
+Use the eight CICIDS2017 **MachineLearningCSV** files listed in [the manifest](results/dataset/dataset_manifest.json). Keep raw data outside Git. Configure `--data-dir`, `NETSENTINELS_DATA_DIR`, or ignored `config/local.json`, in that priority order; otherwise `data/raw/` is used. Replace this example path with your own:
+
+```powershell
+$env:NETSENTINELS_DATA_DIR = 'D:\datasets\MachineLearningCSV\MachineLearningCVE'
+.\.venv\Scripts\python.exe -m scripts.inspect_data
+```
+
+See [data setup](data/README.md) and [inventory](DATASET_INVENTORY.md). All eight files were already available; no other dataset was used. The raw scan contains 2,830,743 rows, conflict removal/deduplication leaves 2,520,966 eligible rows, and category-aware sampling retains 200,000 unique rows across BENIGN and 14 attack categories.
+
+| Protocol | Train | Validation | Test | Features |
+| --- | ---: | ---: | ---: | ---: |
+| Standard | 120,000 | 39,997 | 40,003 | 69 |
+| Held-out DDoS | 113,682 | 37,891 | 48,427 | 69 |
+
+Each protocol has separate fitted preprocessing. DDoS is absent from held-out training/validation; 10,530 DDoS records occur only in its test set. Labels/source metadata are not features. [Preprocessing and split controls](results/dataset/preprocessing_summary.md).
+
+## Reproduce or reuse experiments
+
+Run commands from the repository root. **Retain this completed workspace for evidence collection.** Preparation writes fixed Phase 2 destinations: use a separate checkout/archive for fresh preprocessing when preserving existing results. Model commands verify completed artifact hashes and skip fitting; investigate incompatible/incomplete evidence rather than deleting it.
+
+```powershell
+# Fresh setup only: prepare the configured raw data.
 .\.venv\Scripts\python.exe -m scripts.prepare_dataset --sample-size 200000 --category-floor 1000
-.\.venv\Scripts\python.exe -m scripts.verify_dataset --check-raw
-.\.venv\Scripts\python.exe -m unittest discover -s tests -v
-```
-
-For a fresh Python 3.12 environment, create `.venv` and install `requirements-lock.txt`.
-The current Windows `python` app alias does not execute; use the virtual-environment
-interpreter directly. See [data configuration](data/README.md) for the external raw path.
-Raw files are referenced in place, and large processed arrays stay local and Git-ignored.
-
-All required imports now pass, including XGBoost; no Windows security settings were changed.
-The historical Phase 2 restriction is preserved in its original environment report.
-Current evidence: `results/comparison/environment_phase3.json`.
-
-## Phase 3 results
-
-| Model | Precision | Recall | F1 | False positive rate |
-| --- | ---: | ---: | ---: | ---: |
-| Random Forest | 99.36% | 99.82% | 99.59% | 0.171% |
-| XGBoost | 99.52% | 99.73% | 99.62% | 0.126% |
-| Isolation Forest | 67.81% | 50.78% | 58.07% | 6.376% |
-| Autoencoder | 72.99% | 54.52% | 62.42% | 5.336% |
-
-All thresholds were selected on 39,997 validation records before scoring the same
-40,003 test records. Supervised detectors fit 120,000 training records; anomaly
-detectors fit 94,909 benign records. The Autoencoder completed 20 epochs and restored
-epoch 19 using independent benign-validation MSE. XGBoost's best round was 160 of 160;
-early stopping was configured but did not shorten this run.
-XGBoost and Autoencoder lead their respective groups by observed test F1; no final
-project model is selected in Phase 3. These are standard-split results, not unseen-attack evidence.
-
-```powershell
-.\.venv\Scripts\python.exe -m scripts.train_individual --model all
-.\.venv\Scripts\python.exe -m scripts.verify_individual
+# Train/evaluate one individual, or all four; complete fits are reused.
+.\.venv\Scripts\python.exe -m scripts.train_individual --model random_forest --experiment standard
+.\.venv\Scripts\python.exe -m scripts.train_individual --model all --experiment standard
 .\.venv\Scripts\python.exe -m scripts.compare_individual
-.\.venv\Scripts\python.exe -m scripts.train_individual --model all --regenerate-figures
-Get-Content results/comparison/individual_model_comparison.md
+# Standard hybrid candidates reuse fitted component predictions.
+.\.venv\Scripts\python.exe -m scripts.evaluate_hybrids --experiment standard --model all
+# Separate held-out DDoS fits and hybrid candidates.
+.\.venv\Scripts\python.exe -m scripts.train_individual --model all --experiment unseen_attack
+.\.venv\Scripts\python.exe -m scripts.evaluate_hybrids --experiment unseen_attack --model all
+.\.venv\Scripts\python.exe -m scripts.compare_phase4
 ```
 
-Completed runs verify and skip fitting. Figure regeneration needs only the tracked compact
-tables; full prediction verification needs the local arrays and fitted models.
-Individual evidence is in `results/individual/<model>/`; comparison tables and figures
-are in `results/comparison/`. Large predictions and fitted models remain locally available
-under the experiment and `models/individual/<model>/` directories, excluded from Git.
-Each result includes hashes, actual logs, validation/default/optimized metrics, thresholds,
-hyperparameters, classification reports and continuous-score curve data.
-
-## Outputs
-
-- [Phase 4 seven-model and held-out results](results/comparison/phase4/phase4_summary.md), [final recommendation](results/comparison/phase4/final_model_selection.md), and [research findings](results/comparison/phase4/research_findings.md).
-- [Phase 4 research figures](results/comparison/phase4/figures/), [standard hybrids](results/hybrid/), and [separate held-out experiments](results/unseen_attack/).
-
-- [Preprocessing report](results/dataset/preprocessing_summary.md), [dataset summary](results/dataset/dataset_summary.json), and [verification](results/dataset/phase2_verification.json).
-- [EDA figures](results/dataset/figures/) and corresponding `eda_*.csv` source tables.
-- Small fitted bundles in `models/preprocessing/`; schemas and protocols in `results/dataset/`.
-- Local numeric pool and manifests in `data/processed/phase2/`; compatible sample in `data/samples/dashboard_sample.csv`.
-- [Progress](PROJECT_PROGRESS.md), [experiment index](EXPERIMENT_INDEX.md), [dataset inventory](DATASET_INVENTORY.md), [cleanup audit](CLEANUP_SUMMARY.md), and [screenshot guide](report_assets/SCREENSHOT_GUIDE.md).
-
-Exact duplicate groups are kept apart across splits, but file/day-related flow correlation
-may remain. Rare-category test supports are small. The retained historical Random Forest
-trainer and scores are separate from this new protocol and are not Phase 2 performance results.
-
-## Phase 4 execution and evidence
-
-All three hybrids selected weighted fusion with **0.75 supervised / 0.25 anomaly**
-weight using validation only. Every OR, AND and weighted candidate is retained,
-including unfavorable outcomes. XGBoost + Isolation Forest achieved **99.6358%**
-standard-test F1. Its validation F1 exceeds XGBoost alone by only **0.00596 percentage
-points**; this is a small observed difference, not evidence of statistical significance.
-Measured combined scoring took **0.212087 s** for 40,003 records, approximately **8.91x**
-the earlier XGBoost-only measurement. Preprocessing is excluded from both timings.
-
-The separate experiment freshly fitted preprocessing and four detectors on 113,682
-training records, with DDoS absent from training and validation. On 10,530 held-out
-DDoS records, Random Forest had the highest observed recall (**63.65%**). XGB + IF
-recalled **62.87%**, compared with XGBoost's **61.17%**. This is held-out category
-evaluation; it does not establish real-world zero-day detection. The held-out result
-did not change the standard validation-based recommendation.
+Training also evaluates and saves validation/test predictions and metrics. For independent evaluation without retraining, the final audit checks every individual test score, all hybrid candidates/metrics, source hashes, training-only preprocessing and functional tests. It creates a timestamped directory and updates `results/final/LATEST.json` only after success. Full audits require local raw data, arrays, models and per-record predictions.
 
 ```powershell
-# Execute/resume; completed experiments verify and skip fitting.
-.\.venv\Scripts\python.exe -m scripts.train_individual --model all --experiment unseen_attack
-.\.venv\Scripts\python.exe -m scripts.evaluate_hybrids --experiment standard
-.\.venv\Scripts\python.exe -m scripts.evaluate_hybrids --experiment unseen_attack
-.\.venv\Scripts\python.exe -m scripts.compare_phase4
-# Verify local artifacts and independently recompute evaluation.
-.\.venv\Scripts\python.exe -m scripts.verify_individual --experiment unseen_attack
-.\.venv\Scripts\python.exe -m scripts.verify_phase4
-# Report use: no experiments or models required.
-Get-Content results/comparison/phase4/phase4_summary.md
-.\.venv\Scripts\python.exe -m scripts.regenerate_phase4_figures
+.\.venv\Scripts\python.exe -m scripts.verify_final
+# Optional narrower saved-model check:
+.\.venv\Scripts\python.exe -m scripts.verify_individual --model xgboost --experiment standard --all-scores
 ```
 
-Phase 3 results are preserved; Phase 4 comparisons use the separate `phase4/` directory.
-Full prediction files and fitted models remain local and Git-ignored. Keep this workspace
-for report collection after Phase 6. The [screenshot guide](report_assets/SCREENSHOT_GUIDE.md)
-lists commands, original PNGs, expected outputs, captions and report chapters; no screenshots
-are needed during implementation. No Phase 4 experiments are incomplete.
+Redisplay evidence and regenerate plots without training:
+
+```powershell
+Get-Content FINAL_RESULTS.md
+Import-Csv results/comparison/phase4/model_comparison.csv | Format-Table model,accuracy,precision,recall,f1_score,false_positive_rate
+Import-Csv results/comparison/phase4/unseen_attack_comparison.csv | Format-Table model,unseen_attacks_detected,unseen_attack_recall,false_positive_rate
+$audit = (Get-Content results/final/LATEST.json -Raw | ConvertFrom-Json).run
+Get-Content "$audit/functional_tests_log.txt" -Tail 8
+# Replot from tracked numerical tables, without loading models.
+.\.venv\Scripts\python.exe -m scripts.regenerate_phase4_figures
+.\.venv\Scripts\python.exe -m scripts.train_individual --model all --regenerate-figures
+# Separate report package; choose a new destination on each run.
+.\.venv\Scripts\python.exe -m scripts.build_report_assets --output tmp/report_assets_regenerated
+# Dashboard charts use saved metrics and compact demo predictions.
+.\.venv\Scripts\python.exe -m scripts.export_dashboard_figures
+```
+
+The comparison/individual replot commands replace their PNGs with renders of the same saved data. Finalized originals are also preserved under `report_assets/figures/`. The report builder refuses to replace an existing package; dashboard exports use timestamped directories. [Source hashes](report_assets/ASSET_MANIFEST.json) and [screenshot collection sequence](report_assets/SCREENSHOT_GUIDE.md) support report preparation without retraining.
+
+## Evidence and verification
+
+- [results/dataset](results/dataset/): summaries, schemas and EDA numerical tables.
+- [results/individual](results/individual/) and [results/hybrid](results/hybrid/): standard experiments.
+- [results/unseen_attack](results/unseen_attack/): separate held-out individuals and hybrids.
+- [results/comparison/phase4](results/comparison/phase4/): complete comparisons, selection and plots.
+- [results/dashboard/phase5](results/dashboard/phase5/): demo predictions, figures and logs; [results/final](results/final/): immutable final audits.
+- Full validation/test prediction CSVs stay in experiment folders but are Git-ignored. Detectors stay under `models/individual/` and `models/unseen_attack/individual/`; completion manifests retain hashes.
+
+The final audit passed 21 tests, all individual test scores in both protocols, all 30 hybrid configurations, source hashes and metric/selection recomputation. Dashboard sample scores and labels match direct inference. All five pages and valid/invalid uploads were tested through Streamlit AppTest. Browser layout and sample-download checks passed; browser file-picker automation failed, as recorded in [browser QA](results/dashboard/phase5/browser_qa.md).
+
+## Limits
+
+This is offline academic evaluation with flow-feature CSV input and binary output. Live monitoring, packet feature extraction, browser extensions, XAI, cloud services and backend APIs are outside scope. Exact-duplicate separation does not eliminate related-flow/day correlation. Sampling changes prevalence, rare categories have small supports, and one seed/withheld category cannot establish significance or real-world zero-day detection. Fusion/anomaly scores are not calibrated probabilities. Batch timings exclude preprocessing/loading/I/O. [Full limitations and tradeoffs](FINAL_RESULTS.md).
+
+Changes are published to **`codex/phase-1-cleanup`** for the user's manual integration into `main`, without force-push or history rewriting. Development stops after Phase 6.

@@ -1,0 +1,38 @@
+{
+  "started_at_utc": "2026-11-29T09:50:37.080664+00:00",
+  "scope": "Saved experiments and final functionality; no detector training",
+  "steps": [
+    {
+      "name": "dataset",
+      "exit_code": 0,
+      "seconds": 22.733279099993524,
+      "log": "dataset_log.txt"
+    },
+    {
+      "name": "standard_individual",
+      "exit_code": 0,
+      "seconds": 26.595859799999744,
+      "log": "standard_individual_log.txt"
+    },
+    {
+      "name": "heldout_individual",
+      "exit_code": 0,
+      "seconds": 29.74128550000023,
+      "log": "heldout_individual_log.txt"
+    },
+    {
+      "name": "hybrid_and_selection",
+      "exit_code": 0,
+      "seconds": 120.12748719999217,
+      "log": "hybrid_and_selection_log.txt"
+    },
+    {
+      "name": "functional_tests",
+      "exit_code": 0,
+      "seconds": 56.82432699999481,
+      "log": "functional_tests_log.txt"
+    }
+  ],
+  "status": "passed",
+  "completed_at_utc": "2026-11-29T09:54:53.116872+00:00"
+}

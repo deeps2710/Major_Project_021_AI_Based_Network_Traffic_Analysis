@@ -1,0 +1,46 @@
+stage,attack_category,attack_family,binary_label,records,fraction
+original,BENIGN,BENIGN,0,2273097,0.80300366370242726
+original,Bot,Bot,1,1966,0.00069451730517394196
+original,DDoS,DDoS,1,128027,0.045227348438201559
+original,DoS GoldenEye,DoS,1,10293,0.0036361478240871741
+original,DoS Hulk,DoS,1,231073,0.08162980531966342
+original,DoS Slowhttptest,DoS,1,5499,0.0019425995224575314
+original,DoS slowloris,DoS,1,5796,0.0020475189729339612
+original,FTP-Patator,Brute force,1,7938,0.0028042107672791206
+original,Heartbleed,Heartbleed,1,11,3.8859055732010993e-06
+original,Infiltration,Infiltration,1,36,1.2717509148658144e-05
+original,PortScan,PortScan,1,158930,0.056144270249895524
+original,SSH-Patator,Brute force,1,5897,0.0020831986513788077
+original,Web Attack - Brute Force,Web attacks,1,1507,0.00053236906352855068
+original,Web Attack - Sql Injection,Web attacks,1,21,7.4185470033839174e-06
+original,Web Attack - XSS,Web attacks,1,652,0.00023032822124791972
+eligible_unique,BENIGN,BENIGN,0,2095786,0.83134242984633666
+eligible_unique,Bot,Bot,1,1953,0.00077470303050497307
+eligible_unique,DDoS,DDoS,1,128013,0.050779344108567909
+eligible_unique,DoS GoldenEye,DoS,1,10286,0.0040801819619939337
+eligible_unique,DoS Hulk,DoS,1,172719,0.068513022389036587
+eligible_unique,DoS Slowhttptest,DoS,1,5228,0.0020738082147875063
+eligible_unique,DoS slowloris,DoS,1,5384,0.0021356892556266128
+eligible_unique,FTP-Patator,Brute force,1,5933,0.002353462918579624
+eligible_unique,Heartbleed,Heartbleed,1,11,4.3634067258344614e-06
+eligible_unique,Infiltration,Infiltration,1,36,1.4280240193640057e-05
+eligible_unique,PortScan,PortScan,1,90255,0.035801752185471762
+eligible_unique,SSH-Patator,Brute force,1,3219,0.0012768914773146484
+eligible_unique,Web Attack - Brute Force,Web attacks,1,1470,0.00058310980790696903
+eligible_unique,Web Attack - Sql Injection,Web attacks,1,21,8.3301401129566999e-06
+eligible_unique,Web Attack - XSS,Web attacks,1,652,0.00025863101684036992
+sampled,BENIGN,BENIGN,0,158181,0.79090499999999997
+sampled,Bot,Bot,1,1072,0.0053600000000000002
+sampled,DDoS,DDoS,1,10530,0.052650000000000002
+sampled,DoS GoldenEye,DoS,1,1697,0.0084849999999999995
+sampled,DoS Hulk,DoS,1,13885,0.069425000000000001
+sampled,DoS Slowhttptest,DoS,1,1317,0.0065849999999999997
+sampled,DoS slowloris,DoS,1,1329,0.0066449999999999999
+sampled,FTP-Patator,Brute force,1,1370,0.0068500000000000002
+sampled,Heartbleed,Heartbleed,1,11,5.5000000000000002e-05
+sampled,Infiltration,Infiltration,1,36,0.00018000000000000001
+sampled,PortScan,PortScan,1,7697,0.038484999999999998
+sampled,SSH-Patator,Brute force,1,1167,0.0058349999999999999
+sampled,Web Attack - Brute Force,Web attacks,1,1035,0.0051749999999999999
+sampled,Web Attack - Sql Injection,Web attacks,1,21,0.000105
+sampled,Web Attack - XSS,Web attacks,1,652,0.0032599999999999999

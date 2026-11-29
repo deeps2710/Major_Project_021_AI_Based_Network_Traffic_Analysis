@@ -1,0 +1,4 @@
+Command: python -u -m scripts.verify_dataset --check-raw
+PASS standard: sizes={'train': 120000, 'validation': 39997, 'test': 40003}; features=69; train-only statistics and zero cross-split overlap
+PASS unseen_attack: sizes={'train': 113682, 'validation': 37891, 'test': 48427}; features=69; train-only statistics and zero cross-split overlap
+PASS artifacts, source-code hashes, accounting, category counts, schema, sample CSV and six 300-DPI figures. Raw hashes checked: True

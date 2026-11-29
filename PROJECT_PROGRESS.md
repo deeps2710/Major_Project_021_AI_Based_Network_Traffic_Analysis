@@ -175,4 +175,51 @@ Publishing policy: only `codex/phase-1-cleanup`, commit email
 `main`, so no revert or history rewrite was necessary. A later fetch observed the
 external PR #4 merge into main (`8775eac`); that existing merge is preserved.
 Phase 5 is pushed only to the requested branch for the user's manual integration.
-Stop after Phase 5; Phase 6 has not been started.
+Phase 5 was committed and its remote push verified as
+`eb5b63e03873b6025d34102c8f763eeac7be059b` on `codex/phase-1-cleanup`.
+
+## Phase 6: final implementation and evidence completed
+
+The dashboard refinement requested before Phase 6 improved typography, spacing,
+navigation, metric panels and chart labels while preserving its five-page scope.
+Phase 5's committed implementation and experimental results are preserved.
+
+The final audit completed successfully on 29 November 2026. It checked all raw hashes,
+train-only preprocessing statistics, split counts and zero exact-feature overlap;
+independently rescored every individual test record in both protocols; recomputed
+metrics/thresholds and all 30 hybrid configurations; confirmed held-out DDoS exclusion
+and validation-only final selection. All 21 tests passed, including displayed metrics
+against saved sources and dashboard/direct-inference sample parity. No detector was
+retrained and no experimental metric was edited. The actual default sample produces
+132 benign and 68 malicious predictions among 200 records.
+
+Immutable audit evidence: [final run](results/final/20261129T095037080664Z/verification.json)
+and its separate dataset, standard/held-out model, hybrid and functional-test logs.
+Previous Phase 2–5 verification outputs remain untouched. Browser file-picker automation
+remains an honestly recorded limitation; valid/invalid uploads passed through AppTest.
+
+Research outputs include 14 CSV/Markdown table pairs, 30 original 300-DPI PNGs including
+three implemented-system diagrams, three diagram SVGs, and source hashes. Regeneration
+checks compare the saved tables/PNGs without fitting. The final screenshot guide provides
+24 sequential entries (15 essential and nine optional), exact commands/pages, expected
+output, filenames, captions and chapters. Original graphs/diagrams are inserted directly.
+The earlier screenshot instructions are archived. No user screenshots were required.
+
+[FINAL_RESULTS.md](FINAL_RESULTS.md), [RESEARCH_FINDINGS.md](RESEARCH_FINDINGS.md),
+[README.md](README.md), [EXPERIMENT_INDEX.md](EXPERIMENT_INDEX.md) and the
+[asset index](report_assets/README.md) provide final results, limitations, direct evidence
+links and commands to redisplay/regenerate results without expensive training.
+
+All requested standard/held-out experiments and feasible Phase 6 checks are complete.
+The final selected detector remains XGBoost + Isolation Forest; Random Forest has the
+highest observed held-out DDoS recall. Small hybrid gains do not establish statistical
+significance or real-world zero-day detection. Large arrays, per-record predictions and
+detectors remain local and Git-ignored; keep this workspace for report collection.
+
+Publishing target remains `codex/phase-1-cleanup` for manual integration into main.
+The final fetch observed the user's Phase 5 merge (PR #5, remote main `8343b88`).
+Its tracked tree matched the Phase 5 branch exactly; the working branch fast-forwarded
+to that merge without changing or discarding Phase 6 work. Phase 6 is published only
+to the requested branch, leaving its main integration to the user.
+The Phase 6 commit hash is supplied in the completion message and Git history, avoiding
+a self-referential hash in this file. No automatic next phase or additional scope follows.

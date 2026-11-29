@@ -1,0 +1,38 @@
+{
+  "checked_at_utc": "2026-11-29T10:10:10.584499+00:00",
+  "dashboard_figure_regeneration": {
+    "count": 10,
+    "all_png_hashes_identical": true,
+    "dpi": 300,
+    "training_or_inference_performed": false
+  },
+  "research_source_blobs_matching_pre_phase6_commit": 54,
+  "earlier_experimental_and_inference_directories_unchanged": [
+    "results/dataset",
+    "results/individual",
+    "results/hybrid",
+    "results/unseen_attack",
+    "results/comparison",
+    "models",
+    "data",
+    "dashboard",
+    "src"
+  ],
+  "gitignore_checks_passed": [
+    "config/local.json",
+    ".venv/pyvenv.cfg",
+    "data/processed/phase2/features.npy",
+    "models/individual/xgboost/model.joblib",
+    "results/individual/xgboost/test_predictions.csv",
+    ".env",
+    ".streamlit/secrets.toml"
+  ],
+  "new_files_over_5MB": [],
+  "new_files_reviewed": 81,
+  "report_package_audit": "report_assets_verification_log.txt",
+  "diagram_visual_review": "All three diagrams inspected; architecture text wrapped to fit its boxes.",
+  "remaining_limitations": [
+    "Browser file-picker automation failed; uploads verified through Streamlit AppTest.",
+    "Large arrays, models and full predictions are intentionally local-only."
+  ]
+}
